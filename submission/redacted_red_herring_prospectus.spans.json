@@ -1,0 +1,9312 @@
+{
+ "schema_version": "1.0.0",
+ "run_id": "e9c10085ae23",
+ "source_sha256": "707fb2db94fa243ebe2c755a20436e68a808e61f2a1df4d34317ba34bc4574fe",
+ "config_fingerprint": "e482ceb9a77c881c",
+ "spans": [
+  {
+   "segment_id": "p67",
+   "start": 0,
+   "end": 11,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p82",
+   "start": 0,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p85",
+   "start": 100,
+   "end": 116,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p90",
+   "start": 0,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p91",
+   "start": 44,
+   "end": 84,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p91",
+   "start": 316,
+   "end": 356,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p91",
+   "start": 362,
+   "end": 395,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p91",
+   "start": 1529,
+   "end": 1554,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p93",
+   "start": 0,
+   "end": 115,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "p94",
+   "start": 0,
+   "end": 117,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "p95",
+   "start": 16,
+   "end": 33,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p95",
+   "start": 88,
+   "end": 105,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p96",
+   "start": 8,
+   "end": 39,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p98",
+   "start": 100,
+   "end": 116,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p113",
+   "start": 82,
+   "end": 358,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "p113",
+   "start": 367,
+   "end": 486,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "p130",
+   "start": 17,
+   "end": 48,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p147",
+   "start": 63,
+   "end": 92,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p147",
+   "start": 165,
+   "end": 185,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p152",
+   "start": 185,
+   "end": 202,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p152",
+   "start": 409,
+   "end": 426,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p152",
+   "start": 801,
+   "end": 818,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p152",
+   "start": 1309,
+   "end": 1326,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p152",
+   "start": 2338,
+   "end": 2355,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p154",
+   "start": 258,
+   "end": 301,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p154",
+   "start": 304,
+   "end": 321,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p154",
+   "start": 700,
+   "end": 717,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p154",
+   "start": 855,
+   "end": 872,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p172",
+   "start": 13,
+   "end": 27,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "p200",
+   "start": 0,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p200",
+   "start": 23,
+   "end": 42,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p200",
+   "start": 44,
+   "end": 63,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p200",
+   "start": 65,
+   "end": 83,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p200",
+   "start": 106,
+   "end": 129,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p200",
+   "start": 131,
+   "end": 151,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p200",
+   "start": 153,
+   "end": 172,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p200",
+   "start": 174,
+   "end": 192,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p200",
+   "start": 194,
+   "end": 216,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p200",
+   "start": 218,
+   "end": 243,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "p200",
+   "start": 248,
+   "end": 291,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p206",
+   "start": 227,
+   "end": 246,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p222",
+   "start": 248,
+   "end": 260,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p235",
+   "start": 538,
+   "end": 599,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p238",
+   "start": 114,
+   "end": 140,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p238",
+   "start": 238,
+   "end": 251,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p238",
+   "start": 302,
+   "end": 311,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p239",
+   "start": 20,
+   "end": 32,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p239",
+   "start": 196,
+   "end": 218,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p249",
+   "start": 31,
+   "end": 52,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p249",
+   "start": 54,
+   "end": 73,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p249",
+   "start": 75,
+   "end": 93,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p250",
+   "start": 30,
+   "end": 45,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "p250",
+   "start": 52,
+   "end": 62,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "p250",
+   "start": 69,
+   "end": 86,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "p276",
+   "start": 41,
+   "end": 63,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p276",
+   "start": 162,
+   "end": 175,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p276",
+   "start": 206,
+   "end": 218,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p276",
+   "start": 229,
+   "end": 241,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p277",
+   "start": 20,
+   "end": 40,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "p277",
+   "start": 69,
+   "end": 87,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p284",
+   "start": 31,
+   "end": 44,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p285",
+   "start": 35,
+   "end": 48,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p293",
+   "start": 16,
+   "end": 36,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "p293",
+   "start": 65,
+   "end": 83,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p305",
+   "start": 37,
+   "end": 50,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p305",
+   "start": 116,
+   "end": 128,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p309",
+   "start": 17,
+   "end": 30,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p309",
+   "start": 253,
+   "end": 266,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p309",
+   "start": 553,
+   "end": 566,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p309",
+   "start": 1047,
+   "end": 1060,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p309",
+   "start": 1689,
+   "end": 1702,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p314",
+   "start": 254,
+   "end": 297,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p314",
+   "start": 1053,
+   "end": 1093,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p323",
+   "start": 35,
+   "end": 58,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "p323",
+   "start": 61,
+   "end": 82,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p323",
+   "start": 84,
+   "end": 125,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p323",
+   "start": 127,
+   "end": 168,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "p323",
+   "start": 170,
+   "end": 201,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p323",
+   "start": 203,
+   "end": 252,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p323",
+   "start": 254,
+   "end": 279,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p323",
+   "start": 297,
+   "end": 333,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p333",
+   "start": 55,
+   "end": 73,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "p333",
+   "start": 75,
+   "end": 101,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p333",
+   "start": 103,
+   "end": 130,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p333",
+   "start": 132,
+   "end": 150,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "p333",
+   "start": 152,
+   "end": 189,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p333",
+   "start": 217,
+   "end": 248,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "p368",
+   "start": 204,
+   "end": 217,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p368",
+   "start": 759,
+   "end": 772,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p369",
+   "start": 332,
+   "end": 345,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p369",
+   "start": 374,
+   "end": 387,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p369",
+   "start": 695,
+   "end": 708,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p390",
+   "start": 39,
+   "end": 71,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p390",
+   "start": 280,
+   "end": 313,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p394",
+   "start": 201,
+   "end": 214,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p394",
+   "start": 458,
+   "end": 471,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p394",
+   "start": 500,
+   "end": 513,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p401",
+   "start": 103,
+   "end": 143,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p401",
+   "start": 149,
+   "end": 182,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p402",
+   "start": 87,
+   "end": 106,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p403",
+   "start": 99,
+   "end": 117,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p404",
+   "start": 95,
+   "end": 113,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p410",
+   "start": 139,
+   "end": 157,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p410",
+   "start": 169,
+   "end": 184,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p410",
+   "start": 187,
+   "end": 205,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p410",
+   "start": 364,
+   "end": 386,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p411",
+   "start": 20,
+   "end": 33,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p411",
+   "start": 73,
+   "end": 94,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p411",
+   "start": 100,
+   "end": 113,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p411",
+   "start": 153,
+   "end": 174,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p411",
+   "start": 176,
+   "end": 193,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p411",
+   "start": 198,
+   "end": 215,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p411",
+   "start": 468,
+   "end": 480,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p415",
+   "start": 154,
+   "end": 197,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p415",
+   "start": 200,
+   "end": 217,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p416",
+   "start": 218,
+   "end": 235,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p416",
+   "start": 376,
+   "end": 393,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p419",
+   "start": 629,
+   "end": 669,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p435",
+   "start": 31,
+   "end": 52,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p435",
+   "start": 54,
+   "end": 73,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p435",
+   "start": 75,
+   "end": 93,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p436",
+   "start": 30,
+   "end": 45,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "p436",
+   "start": 52,
+   "end": 62,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "p436",
+   "start": 69,
+   "end": 86,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "p467",
+   "start": 0,
+   "end": 169,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "p471",
+   "start": 130,
+   "end": 144,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p471",
+   "start": 378,
+   "end": 391,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p471",
+   "start": 595,
+   "end": 608,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p490",
+   "start": 2,
+   "end": 24,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p491",
+   "start": 2,
+   "end": 36,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p499",
+   "start": 67,
+   "end": 80,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p510",
+   "start": 119,
+   "end": 139,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p539",
+   "start": 17,
+   "end": 37,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p540",
+   "start": 18,
+   "end": 38,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p540",
+   "start": 39,
+   "end": 60,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p540",
+   "start": 62,
+   "end": 81,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p540",
+   "start": 83,
+   "end": 102,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p540",
+   "start": 104,
+   "end": 122,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p541",
+   "start": 68,
+   "end": 88,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p552",
+   "start": 139,
+   "end": 160,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p552",
+   "start": 329,
+   "end": 350,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p552",
+   "start": 386,
+   "end": 404,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p552",
+   "start": 450,
+   "end": 468,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p559",
+   "start": 590,
+   "end": 626,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p563",
+   "start": 70,
+   "end": 101,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p563",
+   "start": 108,
+   "end": 155,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p563",
+   "start": 163,
+   "end": 195,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p563",
+   "start": 202,
+   "end": 235,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p563",
+   "start": 241,
+   "end": 272,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p563",
+   "start": 279,
+   "end": 319,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p563",
+   "start": 327,
+   "end": 372,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p563",
+   "start": 381,
+   "end": 423,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p563",
+   "start": 430,
+   "end": 473,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p563",
+   "start": 479,
+   "end": 523,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p563",
+   "start": 530,
+   "end": 573,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p563",
+   "start": 581,
+   "end": 623,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p563",
+   "start": 632,
+   "end": 675,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p563",
+   "start": 683,
+   "end": 728,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p563",
+   "start": 735,
+   "end": 778,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p563",
+   "start": 786,
+   "end": 831,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p563",
+   "start": 840,
+   "end": 885,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p563",
+   "start": 899,
+   "end": 932,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p571",
+   "start": 93,
+   "end": 125,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p571",
+   "start": 153,
+   "end": 166,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p571",
+   "start": 183,
+   "end": 209,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "p580",
+   "start": 195,
+   "end": 208,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p580",
+   "start": 651,
+   "end": 664,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p581",
+   "start": 336,
+   "end": 354,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p585",
+   "start": 135,
+   "end": 147,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p587",
+   "start": 1629,
+   "end": 1643,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p587",
+   "start": 1685,
+   "end": 1699,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p587",
+   "start": 1808,
+   "end": 1822,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p594",
+   "start": 575,
+   "end": 588,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p596",
+   "start": 47,
+   "end": 68,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p596",
+   "start": 88,
+   "end": 100,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "p604",
+   "start": 370,
+   "end": 383,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p609",
+   "start": 48,
+   "end": 64,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p609",
+   "start": 74,
+   "end": 133,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p609",
+   "start": 257,
+   "end": 284,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p609",
+   "start": 356,
+   "end": 369,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p609",
+   "start": 420,
+   "end": 433,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p609",
+   "start": 556,
+   "end": 583,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p609",
+   "start": 610,
+   "end": 635,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p609",
+   "start": 778,
+   "end": 803,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p609",
+   "start": 964,
+   "end": 989,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p609",
+   "start": 1047,
+   "end": 1072,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p609",
+   "start": 1097,
+   "end": 1124,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p609",
+   "start": 1205,
+   "end": 1218,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p609",
+   "start": 1226,
+   "end": 1251,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p609",
+   "start": 1280,
+   "end": 1293,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p610",
+   "start": 90,
+   "end": 106,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p610",
+   "start": 410,
+   "end": 452,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p610",
+   "start": 519,
+   "end": 561,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p610",
+   "start": 658,
+   "end": 700,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p610",
+   "start": 905,
+   "end": 918,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p610",
+   "start": 1205,
+   "end": 1221,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p610",
+   "start": 1410,
+   "end": 1423,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p610",
+   "start": 1573,
+   "end": 1589,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p616",
+   "start": 25,
+   "end": 58,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p617",
+   "start": 0,
+   "end": 58,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.78
+  },
+  {
+   "segment_id": "p621",
+   "start": 24,
+   "end": 57,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p622",
+   "start": 0,
+   "end": 62,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.78
+  },
+  {
+   "segment_id": "p623",
+   "start": 0,
+   "end": 31,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.78
+  },
+  {
+   "segment_id": "p630",
+   "start": 0,
+   "end": 117,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "p631",
+   "start": 0,
+   "end": 18,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p632",
+   "start": 54,
+   "end": 72,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p634",
+   "start": 46,
+   "end": 64,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p634",
+   "start": 88,
+   "end": 106,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p636",
+   "start": 0,
+   "end": 17,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.91
+  },
+  {
+   "segment_id": "p637",
+   "start": 0,
+   "end": 36,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.82
+  },
+  {
+   "segment_id": "p639",
+   "start": 11,
+   "end": 27,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p640",
+   "start": 8,
+   "end": 46,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p643",
+   "start": 49,
+   "end": 65,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p643",
+   "start": 185,
+   "end": 209,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p643",
+   "start": 273,
+   "end": 285,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p643",
+   "start": 287,
+   "end": 311,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p643",
+   "start": 389,
+   "end": 402,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p643",
+   "start": 516,
+   "end": 527,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p643",
+   "start": 599,
+   "end": 623,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p643",
+   "start": 1222,
+   "end": 1234,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p644",
+   "start": 36,
+   "end": 52,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p644",
+   "start": 153,
+   "end": 165,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p644",
+   "start": 167,
+   "end": 199,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p644",
+   "start": 248,
+   "end": 284,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p644",
+   "start": 323,
+   "end": 336,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p644",
+   "start": 383,
+   "end": 419,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p644",
+   "start": 464,
+   "end": 500,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p646",
+   "start": 0,
+   "end": 32,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p647",
+   "start": 0,
+   "end": 73,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.78
+  },
+  {
+   "segment_id": "p648",
+   "start": 0,
+   "end": 48,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.78
+  },
+  {
+   "segment_id": "p649",
+   "start": 11,
+   "end": 26,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p649",
+   "start": 34,
+   "end": 52,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p650",
+   "start": 27,
+   "end": 56,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p651",
+   "start": 16,
+   "end": 27,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p651",
+   "start": 29,
+   "end": 43,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p653",
+   "start": 0,
+   "end": 115,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "p654",
+   "start": 11,
+   "end": 27,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p654",
+   "start": 35,
+   "end": 58,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p654",
+   "start": 119,
+   "end": 151,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p655",
+   "start": 16,
+   "end": 30,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p655",
+   "start": 31,
+   "end": 44,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p662",
+   "start": 0,
+   "end": 32,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p663",
+   "start": 0,
+   "end": 51,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.78
+  },
+  {
+   "segment_id": "p664",
+   "start": 0,
+   "end": 48,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.76
+  },
+  {
+   "segment_id": "p666",
+   "start": 11,
+   "end": 28,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p667",
+   "start": 7,
+   "end": 25,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p667",
+   "start": 27,
+   "end": 53,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p667",
+   "start": 59,
+   "end": 83,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p669",
+   "start": 16,
+   "end": 31,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p671",
+   "start": 0,
+   "end": 115,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "p672",
+   "start": 11,
+   "end": 27,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p672",
+   "start": 35,
+   "end": 58,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p673",
+   "start": 27,
+   "end": 59,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p674",
+   "start": 16,
+   "end": 30,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p674",
+   "start": 31,
+   "end": 44,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p678",
+   "start": 0,
+   "end": 25,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.78
+  },
+  {
+   "segment_id": "p679",
+   "start": 0,
+   "end": 56,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.76
+  },
+  {
+   "segment_id": "p681",
+   "start": 7,
+   "end": 23,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p682",
+   "start": 11,
+   "end": 27,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p684",
+   "start": 0,
+   "end": 33,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p684",
+   "start": 35,
+   "end": 77,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p685",
+   "start": 0,
+   "end": 52,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.82
+  },
+  {
+   "segment_id": "p685",
+   "start": 86,
+   "end": 101,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p686",
+   "start": 8,
+   "end": 45,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p687",
+   "start": 27,
+   "end": 64,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p688",
+   "start": 46,
+   "end": 66,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.87
+  },
+  {
+   "segment_id": "p691",
+   "start": 11,
+   "end": 61,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p692",
+   "start": 0,
+   "end": 17,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p693",
+   "start": 0,
+   "end": 89,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "p694",
+   "start": 11,
+   "end": 26,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p694",
+   "start": 28,
+   "end": 43,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "p694",
+   "start": 48,
+   "end": 63,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "p695",
+   "start": 7,
+   "end": 36,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p695",
+   "start": 38,
+   "end": 64,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p695",
+   "start": 65,
+   "end": 88,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p695",
+   "start": 90,
+   "end": 118,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p695",
+   "start": 124,
+   "end": 149,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p696",
+   "start": 16,
+   "end": 26,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p696",
+   "start": 28,
+   "end": 41,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p696",
+   "start": 43,
+   "end": 54,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p696",
+   "start": 56,
+   "end": 72,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p696",
+   "start": 74,
+   "end": 89,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p700",
+   "start": 0,
+   "end": 18,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p701",
+   "start": 0,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p702",
+   "start": 0,
+   "end": 79,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.82
+  },
+  {
+   "segment_id": "p702",
+   "start": 91,
+   "end": 103,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p702",
+   "start": 111,
+   "end": 131,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p702",
+   "start": 175,
+   "end": 186,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p705",
+   "start": 0,
+   "end": 17,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p706",
+   "start": 0,
+   "end": 17,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p707",
+   "start": 0,
+   "end": 89,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "p708",
+   "start": 11,
+   "end": 26,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p708",
+   "start": 28,
+   "end": 43,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "p708",
+   "start": 48,
+   "end": 63,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "p709",
+   "start": 7,
+   "end": 36,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p709",
+   "start": 38,
+   "end": 64,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p709",
+   "start": 65,
+   "end": 88,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p709",
+   "start": 90,
+   "end": 118,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p709",
+   "start": 124,
+   "end": 149,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p710",
+   "start": 16,
+   "end": 26,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p710",
+   "start": 28,
+   "end": 41,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p710",
+   "start": 43,
+   "end": 54,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p710",
+   "start": 56,
+   "end": 72,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p710",
+   "start": 74,
+   "end": 89,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p714",
+   "start": 0,
+   "end": 18,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p715",
+   "start": 0,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p716",
+   "start": 0,
+   "end": 79,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.82
+  },
+  {
+   "segment_id": "p716",
+   "start": 91,
+   "end": 103,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p716",
+   "start": 111,
+   "end": 131,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p716",
+   "start": 175,
+   "end": 186,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p719",
+   "start": 0,
+   "end": 17,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p720",
+   "start": 0,
+   "end": 17,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p721",
+   "start": 0,
+   "end": 89,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "p722",
+   "start": 11,
+   "end": 26,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p722",
+   "start": 28,
+   "end": 43,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "p722",
+   "start": 48,
+   "end": 63,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "p723",
+   "start": 7,
+   "end": 36,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p723",
+   "start": 38,
+   "end": 64,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p723",
+   "start": 65,
+   "end": 88,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p723",
+   "start": 90,
+   "end": 118,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p723",
+   "start": 124,
+   "end": 149,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p724",
+   "start": 16,
+   "end": 26,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p724",
+   "start": 28,
+   "end": 41,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p724",
+   "start": 43,
+   "end": 54,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p724",
+   "start": 56,
+   "end": 72,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p724",
+   "start": 74,
+   "end": 89,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p731",
+   "start": 28,
+   "end": 48,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p731",
+   "start": 50,
+   "end": 61,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p732",
+   "start": 40,
+   "end": 56,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p732",
+   "start": 221,
+   "end": 246,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p732",
+   "start": 549,
+   "end": 574,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p734",
+   "start": 19,
+   "end": 29,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p734",
+   "start": 210,
+   "end": 220,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p742",
+   "start": 78,
+   "end": 96,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p742",
+   "start": 98,
+   "end": 114,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p742",
+   "start": 411,
+   "end": 429,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p744",
+   "start": 70,
+   "end": 84,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "p744",
+   "start": 98,
+   "end": 116,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p744",
+   "start": 370,
+   "end": 388,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p746",
+   "start": 0,
+   "end": 16,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p747",
+   "start": 0,
+   "end": 30,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.78
+  },
+  {
+   "segment_id": "p748",
+   "start": 0,
+   "end": 49,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.78
+  },
+  {
+   "segment_id": "p751",
+   "start": 8,
+   "end": 39,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p752",
+   "start": 11,
+   "end": 30,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p759",
+   "start": 0,
+   "end": 12,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "p760",
+   "start": 0,
+   "end": 37,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.78
+  },
+  {
+   "segment_id": "p761",
+   "start": 0,
+   "end": 48,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.84
+  },
+  {
+   "segment_id": "p762",
+   "start": 11,
+   "end": 27,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p763",
+   "start": 16,
+   "end": 29,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p765",
+   "start": 7,
+   "end": 29,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p766",
+   "start": 0,
+   "end": 27,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "p769",
+   "start": 0,
+   "end": 84,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "p770",
+   "start": 11,
+   "end": 27,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p770",
+   "start": 44,
+   "end": 56,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p770",
+   "start": 95,
+   "end": 115,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p771",
+   "start": 0,
+   "end": 21,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p774",
+   "start": 11,
+   "end": 26,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p774",
+   "start": 43,
+   "end": 57,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p774",
+   "start": 92,
+   "end": 119,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p775",
+   "start": 0,
+   "end": 18,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p776",
+   "start": 0,
+   "end": 10,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "p776",
+   "start": 55,
+   "end": 71,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "p777",
+   "start": 0,
+   "end": 51,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "p778",
+   "start": 11,
+   "end": 26,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p778",
+   "start": 43,
+   "end": 55,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p778",
+   "start": 90,
+   "end": 116,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p779",
+   "start": 0,
+   "end": 17,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p780",
+   "start": 0,
+   "end": 44,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.78
+  },
+  {
+   "segment_id": "p783",
+   "start": 11,
+   "end": 27,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p783",
+   "start": 44,
+   "end": 58,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p784",
+   "start": 7,
+   "end": 34,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p785",
+   "start": 0,
+   "end": 19,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "p785",
+   "start": 21,
+   "end": 46,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p789",
+   "start": 11,
+   "end": 27,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p789",
+   "start": 44,
+   "end": 58,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p790",
+   "start": 7,
+   "end": 28,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p791",
+   "start": 0,
+   "end": 37,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "p791",
+   "start": 60,
+   "end": 90,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p792",
+   "start": 11,
+   "end": 27,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p793",
+   "start": 16,
+   "end": 37,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p795",
+   "start": 7,
+   "end": 33,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p796",
+   "start": 0,
+   "end": 21,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p798",
+   "start": 0,
+   "end": 52,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "p799",
+   "start": 11,
+   "end": 27,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "p799",
+   "start": 44,
+   "end": 54,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "p799",
+   "start": 92,
+   "end": 118,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "p805",
+   "start": 137,
+   "end": 157,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "p807",
+   "start": 19,
+   "end": 32,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p809",
+   "start": 19,
+   "end": 32,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p813",
+   "start": 223,
+   "end": 243,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p815",
+   "start": 0,
+   "end": 39,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "p815",
+   "start": 54,
+   "end": 73,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "p816",
+   "start": 0,
+   "end": 69,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.84
+  },
+  {
+   "segment_id": "p821",
+   "start": 23,
+   "end": 39,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p821",
+   "start": 231,
+   "end": 242,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p821",
+   "start": 297,
+   "end": 324,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p821",
+   "start": 524,
+   "end": 551,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p821",
+   "start": 671,
+   "end": 695,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p821",
+   "start": 826,
+   "end": 842,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p822",
+   "start": 55,
+   "end": 82,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p822",
+   "start": 178,
+   "end": 191,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p822",
+   "start": 225,
+   "end": 252,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p822",
+   "start": 372,
+   "end": 388,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p822",
+   "start": 487,
+   "end": 503,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p822",
+   "start": 558,
+   "end": 574,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p823",
+   "start": 64,
+   "end": 106,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p823",
+   "start": 173,
+   "end": 215,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p823",
+   "start": 312,
+   "end": 354,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p830",
+   "start": 61,
+   "end": 74,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p830",
+   "start": 253,
+   "end": 266,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p834",
+   "start": 123,
+   "end": 141,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p835",
+   "start": 22,
+   "end": 40,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p836",
+   "start": 253,
+   "end": 266,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p841",
+   "start": 70,
+   "end": 89,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "p842",
+   "start": 175,
+   "end": 200,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p843",
+   "start": 420,
+   "end": 433,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r1c0p0",
+   "start": 0,
+   "end": 92,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "t0_r1c1p0",
+   "start": 0,
+   "end": 97,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "t0_r1c2p0",
+   "start": 0,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t0_r1c3p0",
+   "start": 7,
+   "end": 38,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "t0_r1c3p0",
+   "start": 50,
+   "end": 66,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "t0_r2c0p0",
+   "start": 15,
+   "end": 36,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r2c0p0",
+   "start": 38,
+   "end": 57,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t0_r2c0p0",
+   "start": 59,
+   "end": 78,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t0_r2c0p0",
+   "start": 86,
+   "end": 98,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t0_r2c0p0",
+   "start": 121,
+   "end": 144,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t0_r2c0p0",
+   "start": 146,
+   "end": 166,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t0_r2c0p0",
+   "start": 168,
+   "end": 187,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t0_r2c0p0",
+   "start": 189,
+   "end": 207,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t0_r2c0p0",
+   "start": 209,
+   "end": 231,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t0_r2c0p0",
+   "start": 233,
+   "end": 258,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "t0_r2c0p0",
+   "start": 263,
+   "end": 306,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t0_r5c4p0",
+   "start": 99,
+   "end": 115,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r5c4p0",
+   "start": 372,
+   "end": 403,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t0_r5c4p0",
+   "start": 404,
+   "end": 431,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r8c0p0",
+   "start": 0,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r9c0p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t0_r10c0p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t0_r11c0p0",
+   "start": 0,
+   "end": 18,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t0_r12c0p0",
+   "start": 18,
+   "end": 38,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "t0_r12c0p0",
+   "start": 67,
+   "end": 85,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r12c0p0",
+   "start": 229,
+   "end": 242,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r12c0p0",
+   "start": 328,
+   "end": 350,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t1_r2c0p0",
+   "start": 954,
+   "end": 967,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t1_r2c0p0",
+   "start": 1396,
+   "end": 1415,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t1_r4c0p0",
+   "start": 4,
+   "end": 17,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t1_r4c0p0",
+   "start": 91,
+   "end": 106,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t1_r4c0p0",
+   "start": 115,
+   "end": 159,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t1_r7c1p0",
+   "start": 0,
+   "end": 32,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t1_r7c3p0",
+   "start": 7,
+   "end": 25,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "t1_r7c3p0",
+   "start": 37,
+   "end": 53,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "t1_r8c1p0",
+   "start": 0,
+   "end": 24,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t1_r8c2p0",
+   "start": 0,
+   "end": 14,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t1_r8c2p0",
+   "start": 16,
+   "end": 29,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t1_r8c3p0",
+   "start": 7,
+   "end": 30,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "t1_r8c3p0",
+   "start": 42,
+   "end": 58,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "t1_r11c0p0",
+   "start": 0,
+   "end": 33,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t1_r11c0p0",
+   "start": 35,
+   "end": 77,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t1_r11c1p0",
+   "start": 0,
+   "end": 20,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t1_r11c2p0",
+   "start": 11,
+   "end": 26,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "t1_r11c2p0",
+   "start": 35,
+   "end": 72,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "t2_r0c0p0",
+   "start": 15,
+   "end": 36,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r0c0p0",
+   "start": 38,
+   "end": 57,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t2_r0c0p0",
+   "start": 59,
+   "end": 78,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t2_r0c0p0",
+   "start": 86,
+   "end": 98,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t2_r0c0p0",
+   "start": 121,
+   "end": 144,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t2_r0c0p0",
+   "start": 146,
+   "end": 166,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t2_r0c0p0",
+   "start": 168,
+   "end": 187,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t2_r0c0p0",
+   "start": 189,
+   "end": 207,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t2_r0c0p0",
+   "start": 209,
+   "end": 231,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t2_r0c0p0",
+   "start": 233,
+   "end": 258,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "t2_r0c0p0",
+   "start": 263,
+   "end": 306,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 37,
+   "end": 50,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 78,
+   "end": 91,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 94,
+   "end": 122,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 179,
+   "end": 191,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 231,
+   "end": 243,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 349,
+   "end": 362,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 475,
+   "end": 488,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 593,
+   "end": 606,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 635,
+   "end": 656,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 704,
+   "end": 717,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 753,
+   "end": 765,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 811,
+   "end": 824,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 853,
+   "end": 872,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 921,
+   "end": 934,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 969,
+   "end": 981,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 1090,
+   "end": 1103,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 1229,
+   "end": 1283,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 1307,
+   "end": 1320,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 1419,
+   "end": 1465,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 1746,
+   "end": 1787,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 2096,
+   "end": 2112,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 571,
+   "end": 587,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 902,
+   "end": 944,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 1011,
+   "end": 1053,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 1150,
+   "end": 1192,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 1412,
+   "end": 1425,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 1988,
+   "end": 2015,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 2018,
+   "end": 2043,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 2072,
+   "end": 2097,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 2241,
+   "end": 2266,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 2431,
+   "end": 2456,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 2518,
+   "end": 2543,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 2733,
+   "end": 2760,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 2923,
+   "end": 2939,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 3169,
+   "end": 3180,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 3345,
+   "end": 3361,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r5c0p0",
+   "start": 37,
+   "end": 50,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r5c0p0",
+   "start": 144,
+   "end": 157,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r5c0p0",
+   "start": 403,
+   "end": 416,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r5c0p0",
+   "start": 580,
+   "end": 593,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r5c0p0",
+   "start": 604,
+   "end": 617,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r5c0p0",
+   "start": 708,
+   "end": 721,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r5c0p0",
+   "start": 759,
+   "end": 772,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r9c0p0",
+   "start": 954,
+   "end": 967,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r9c0p0",
+   "start": 1395,
+   "end": 1414,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r11c0p0",
+   "start": 4,
+   "end": 17,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r11c0p0",
+   "start": 93,
+   "end": 125,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t2_r11c0p0",
+   "start": 198,
+   "end": 211,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r13c0p0",
+   "start": 0,
+   "end": 157,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "t2_r13c0p0",
+   "start": 163,
+   "end": 178,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "t2_r13c0p0",
+   "start": 187,
+   "end": 205,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "t2_r13c0p0",
+   "start": 256,
+   "end": 285,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "t2_r13c0p0",
+   "start": 302,
+   "end": 313,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r13c0p0",
+   "start": 315,
+   "end": 329,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r13c1p0",
+   "start": 0,
+   "end": 115,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "t2_r13c1p0",
+   "start": 121,
+   "end": 137,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "t2_r13c1p0",
+   "start": 146,
+   "end": 169,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "t2_r13c1p0",
+   "start": 229,
+   "end": 261,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "t2_r13c1p0",
+   "start": 278,
+   "end": 292,
+   "type": "PERSON",
+   "detector": "context_anchored",
+   "confidence": 0.93
+  },
+  {
+   "segment_id": "t2_r13c1p0",
+   "start": 293,
+   "end": 306,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t2_r13c2p0",
+   "start": 0,
+   "end": 152,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.82
+  },
+  {
+   "segment_id": "t2_r13c2p0",
+   "start": 180,
+   "end": 195,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "t2_r13c2p0",
+   "start": 204,
+   "end": 241,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "t2_r13c2p0",
+   "start": 299,
+   "end": 336,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "t2_r13c2p0",
+   "start": 353,
+   "end": 373,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.87
+  },
+  {
+   "segment_id": "t3_r1c1p0",
+   "start": 0,
+   "end": 224,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "t4_r2c0p0",
+   "start": 0,
+   "end": 15,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t4_r3c1p0",
+   "start": 12,
+   "end": 30,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t4_r3c1p0",
+   "start": 53,
+   "end": 73,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "t4_r5c1p0",
+   "start": 66,
+   "end": 79,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t4_r5c1p0",
+   "start": 114,
+   "end": 126,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t4_r5c1p0",
+   "start": 250,
+   "end": 262,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t4_r6c1p0",
+   "start": 129,
+   "end": 172,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t4_r6c1p0",
+   "start": 306,
+   "end": 349,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t4_r7c1p0",
+   "start": 58,
+   "end": 79,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t4_r7c1p0",
+   "start": 124,
+   "end": 142,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t4_r8c1p0",
+   "start": 50,
+   "end": 65,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t4_r9c1p0",
+   "start": 50,
+   "end": 60,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t4_r10c1p0",
+   "start": 67,
+   "end": 84,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t5_r1c1p0",
+   "start": 47,
+   "end": 146,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "t5_r2c1p0",
+   "start": 0,
+   "end": 43,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r3c0p0",
+   "start": 15,
+   "end": 56,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r8c1p0",
+   "start": 48,
+   "end": 60,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t5_r8c1p0",
+   "start": 65,
+   "end": 77,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 18,
+   "end": 49,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 51,
+   "end": 98,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 100,
+   "end": 132,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 134,
+   "end": 167,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 169,
+   "end": 200,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 202,
+   "end": 242,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 244,
+   "end": 289,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 291,
+   "end": 333,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 335,
+   "end": 378,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 380,
+   "end": 424,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 426,
+   "end": 469,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 471,
+   "end": 513,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 515,
+   "end": 558,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 560,
+   "end": 605,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 607,
+   "end": 650,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 652,
+   "end": 697,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 699,
+   "end": 744,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 746,
+   "end": 783,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r11c0p0",
+   "start": 0,
+   "end": 22,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r13c1p0",
+   "start": 34,
+   "end": 77,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r14c0p0",
+   "start": 0,
+   "end": 13,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r15c1p0",
+   "start": 50,
+   "end": 68,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t5_r17c1p0",
+   "start": 45,
+   "end": 64,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t5_r17c1p0",
+   "start": 113,
+   "end": 131,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r20c0p0",
+   "start": 0,
+   "end": 37,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r21c0p0",
+   "start": 0,
+   "end": 40,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t5_r22c1p0",
+   "start": 0,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r22c1p0",
+   "start": 23,
+   "end": 42,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t5_r22c1p0",
+   "start": 44,
+   "end": 62,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "t5_r22c1p0",
+   "start": 67,
+   "end": 90,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 0,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 23,
+   "end": 42,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 44,
+   "end": 63,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 65,
+   "end": 83,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 109,
+   "end": 132,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 134,
+   "end": 154,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 156,
+   "end": 175,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 177,
+   "end": 195,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 197,
+   "end": 219,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 221,
+   "end": 246,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 251,
+   "end": 294,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r25c1p0",
+   "start": 0,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r25c1p0",
+   "start": 23,
+   "end": 42,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t5_r25c1p0",
+   "start": 44,
+   "end": 63,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t5_r25c1p0",
+   "start": 68,
+   "end": 86,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t5_r26c0p0",
+   "start": 0,
+   "end": 15,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t5_r26c1p0",
+   "start": 0,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r26c1p0",
+   "start": 25,
+   "end": 45,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r26c1p0",
+   "start": 47,
+   "end": 66,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r26c1p0",
+   "start": 68,
+   "end": 86,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r26c1p0",
+   "start": 88,
+   "end": 110,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r26c1p0",
+   "start": 112,
+   "end": 141,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r27c1p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t5_r27c1p0",
+   "start": 66,
+   "end": 90,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r28c0p0",
+   "start": 0,
+   "end": 12,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t5_r28c1p0",
+   "start": 75,
+   "end": 101,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t5_r29c1p0",
+   "start": 29,
+   "end": 142,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "t6_r3c0p0",
+   "start": 0,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t6_r4c0p0",
+   "start": 0,
+   "end": 12,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t6_r4c1p0",
+   "start": 0,
+   "end": 18,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t6_r4c1p0",
+   "start": 65,
+   "end": 88,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t6_r5c1p0",
+   "start": 0,
+   "end": 22,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t6_r5c1p0",
+   "start": 69,
+   "end": 98,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t6_r6c1p0",
+   "start": 39,
+   "end": 61,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t6_r6c1p0",
+   "start": 169,
+   "end": 182,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t6_r6c1p0",
+   "start": 197,
+   "end": 209,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t6_r6c1p0",
+   "start": 345,
+   "end": 357,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t6_r9c0p0",
+   "start": 0,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t6_r11c1p0",
+   "start": 0,
+   "end": 144,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "t6_r12c1p0",
+   "start": 0,
+   "end": 134,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "t6_r13c1p0",
+   "start": 0,
+   "end": 150,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "t7_r3c1p0",
+   "start": 60,
+   "end": 73,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t7_r4c0p0",
+   "start": 0,
+   "end": 16,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t7_r4c1p0",
+   "start": 89,
+   "end": 115,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t7_r4c1p0",
+   "start": 126,
+   "end": 144,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t7_r7c1p0",
+   "start": 19,
+   "end": 32,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t7_r7c1p0",
+   "start": 54,
+   "end": 70,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t7_r8c0p0",
+   "start": 0,
+   "end": 32,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t7_r9c1p0",
+   "start": 81,
+   "end": 97,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t7_r9c1p0",
+   "start": 179,
+   "end": 195,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t7_r9c1p0",
+   "start": 215,
+   "end": 231,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r1c1p0",
+   "start": 29,
+   "end": 42,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r1c1p0",
+   "start": 62,
+   "end": 90,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t8_r2c1p0",
+   "start": 16,
+   "end": 33,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t8_r3c1p0",
+   "start": 104,
+   "end": 120,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r3c1p0",
+   "start": 424,
+   "end": 466,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r3c1p0",
+   "start": 533,
+   "end": 575,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r3c1p0",
+   "start": 672,
+   "end": 714,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r4c1p0",
+   "start": 56,
+   "end": 68,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r4c1p0",
+   "start": 199,
+   "end": 210,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r4c1p0",
+   "start": 294,
+   "end": 305,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r7c1p0",
+   "start": 61,
+   "end": 73,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r9c1p0",
+   "start": 14,
+   "end": 40,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t8_r9c1p0",
+   "start": 46,
+   "end": 57,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r10c0p0",
+   "start": 0,
+   "end": 18,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r10c1p0",
+   "start": 15,
+   "end": 28,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r11c1p0",
+   "start": 65,
+   "end": 76,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r11c1p0",
+   "start": 205,
+   "end": 241,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r11c1p0",
+   "start": 275,
+   "end": 288,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r13c1p0",
+   "start": 0,
+   "end": 36,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r15c1p0",
+   "start": 49,
+   "end": 65,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r15c1p0",
+   "start": 398,
+   "end": 439,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r15c1p0",
+   "start": 746,
+   "end": 810,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t9_r2c1p0",
+   "start": 30,
+   "end": 46,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r2c1p0",
+   "start": 452,
+   "end": 468,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r6c1p0",
+   "start": 52,
+   "end": 84,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "t9_r6c1p0",
+   "start": 89,
+   "end": 113,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t9_r7c1p0",
+   "start": 47,
+   "end": 59,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r7c1p0",
+   "start": 75,
+   "end": 85,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r7c1p0",
+   "start": 101,
+   "end": 112,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r7c1p0",
+   "start": 129,
+   "end": 139,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r8c0p0",
+   "start": 5,
+   "end": 36,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t9_r8c1p0",
+   "start": 42,
+   "end": 55,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r8c1p0",
+   "start": 64,
+   "end": 80,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r8c1p0",
+   "start": 110,
+   "end": 123,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r10c1p0",
+   "start": 236,
+   "end": 249,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r10c1p0",
+   "start": 354,
+   "end": 370,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r12c1p0",
+   "start": 270,
+   "end": 290,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t9_r13c1p0",
+   "start": 124,
+   "end": 151,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r13c1p0",
+   "start": 240,
+   "end": 256,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r13c1p0",
+   "start": 262,
+   "end": 289,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r15c1p0",
+   "start": 53,
+   "end": 69,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r15c1p0",
+   "start": 242,
+   "end": 252,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r16c1p0",
+   "start": 302,
+   "end": 320,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r16c1p0",
+   "start": 389,
+   "end": 402,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r17c1p0",
+   "start": 15,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r17c1p0",
+   "start": 39,
+   "end": 50,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r1c1p0",
+   "start": 15,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r1c1p0",
+   "start": 39,
+   "end": 50,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r1c1p0",
+   "start": 135,
+   "end": 146,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r1c1p0",
+   "start": 285,
+   "end": 295,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r2c1p0",
+   "start": 31,
+   "end": 43,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r2c1p0",
+   "start": 59,
+   "end": 69,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r2c1p0",
+   "start": 82,
+   "end": 92,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r2c1p0",
+   "start": 98,
+   "end": 108,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r8c1p0",
+   "start": 21,
+   "end": 47,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t10_r8c1p0",
+   "start": 68,
+   "end": 84,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r9c0p0",
+   "start": 0,
+   "end": 22,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t10_r9c1p0",
+   "start": 182,
+   "end": 199,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t10_r18c1p0",
+   "start": 0,
+   "end": 24,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t10_r20c1p0",
+   "start": 84,
+   "end": 104,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t10_r26c1p0",
+   "start": 33,
+   "end": 60,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r26c1p0",
+   "start": 82,
+   "end": 95,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r27c0p0",
+   "start": 0,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r27c1p0",
+   "start": 80,
+   "end": 93,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r27c1p0",
+   "start": 162,
+   "end": 189,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r1c1p0",
+   "start": 187,
+   "end": 210,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r3c1p0",
+   "start": 0,
+   "end": 32,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 55,
+   "end": 68,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 176,
+   "end": 189,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 218,
+   "end": 239,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 287,
+   "end": 300,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 329,
+   "end": 348,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 394,
+   "end": 407,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 436,
+   "end": 455,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 504,
+   "end": 517,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 546,
+   "end": 564,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t11_r7c1p0",
+   "start": 9,
+   "end": 21,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r7c1p0",
+   "start": 77,
+   "end": 90,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r7c1p0",
+   "start": 142,
+   "end": 158,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r7c1p0",
+   "start": 363,
+   "end": 376,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r7c1p0",
+   "start": 385,
+   "end": 413,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t11_r11c1p0",
+   "start": 42,
+   "end": 54,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r11c1p0",
+   "start": 103,
+   "end": 115,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r11c1p0",
+   "start": 620,
+   "end": 661,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r14c1p0",
+   "start": 173,
+   "end": 191,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t11_r16c1p0",
+   "start": 129,
+   "end": 142,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r16c1p0",
+   "start": 587,
+   "end": 603,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r17c0p0",
+   "start": 42,
+   "end": 54,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t12_r3c0p0",
+   "start": 0,
+   "end": 11,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r3c1p0",
+   "start": 153,
+   "end": 170,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t12_r4c1p0",
+   "start": 168,
+   "end": 188,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t12_r4c1p0",
+   "start": 262,
+   "end": 275,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r7c1p0",
+   "start": 0,
+   "end": 33,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t12_r7c1p0",
+   "start": 35,
+   "end": 77,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t12_r9c1p0",
+   "start": 80,
+   "end": 93,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r9c1p0",
+   "start": 148,
+   "end": 175,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r10c1p0",
+   "start": 55,
+   "end": 68,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r10c1p0",
+   "start": 132,
+   "end": 147,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t12_r10c1p0",
+   "start": 165,
+   "end": 192,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r10c1p0",
+   "start": 266,
+   "end": 279,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r10c1p0",
+   "start": 313,
+   "end": 340,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r12c0p0",
+   "start": 0,
+   "end": 29,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t12_r13c1p0",
+   "start": 81,
+   "end": 114,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t12_r13c1p0",
+   "start": 116,
+   "end": 158,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t12_r14c1p0",
+   "start": 193,
+   "end": 206,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r14c1p0",
+   "start": 238,
+   "end": 257,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r14c1p0",
+   "start": 320,
+   "end": 333,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r14c1p0",
+   "start": 395,
+   "end": 413,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r16c1p0",
+   "start": 221,
+   "end": 232,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r16c1p0",
+   "start": 301,
+   "end": 314,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r16c1p0",
+   "start": 335,
+   "end": 352,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "t12_r16c1p0",
+   "start": 357,
+   "end": 375,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t12_r19c1p0",
+   "start": 200,
+   "end": 225,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r20c1p0",
+   "start": 200,
+   "end": 232,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "t12_r20c1p0",
+   "start": 237,
+   "end": 261,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t13_r2c0p0",
+   "start": 0,
+   "end": 52,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t13_r6c0p0",
+   "start": 0,
+   "end": 12,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t13_r6c1p0",
+   "start": 47,
+   "end": 74,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t13_r6c1p0",
+   "start": 125,
+   "end": 152,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t13_r6c1p0",
+   "start": 249,
+   "end": 269,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t13_r7c1p0",
+   "start": 176,
+   "end": 196,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t14_r11c1p0",
+   "start": 0,
+   "end": 27,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t15_r17c1p0",
+   "start": 8,
+   "end": 33,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t15_r23c1p0",
+   "start": 0,
+   "end": 38,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t15_r29c1p0",
+   "start": 0,
+   "end": 40,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t15_r40c1p0",
+   "start": 0,
+   "end": 38,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "t15_r43c0p0",
+   "start": 0,
+   "end": 11,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t15_r44c1p0",
+   "start": 0,
+   "end": 38,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t16_r18c0p0",
+   "start": 5,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t16_r18c1p0",
+   "start": 5,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t16_r19c1p0",
+   "start": 40,
+   "end": 56,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t17_r10c1p0",
+   "start": 0,
+   "end": 26,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t17_r19c1p0",
+   "start": 21,
+   "end": 31,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t18_r26c1p0",
+   "start": 0,
+   "end": 31,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t18_r30c1p0",
+   "start": 0,
+   "end": 22,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t18_r41c1p0",
+   "start": 0,
+   "end": 37,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.8
+  },
+  {
+   "segment_id": "t18_r44c1p0",
+   "start": 15,
+   "end": 34,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t18_r45c1p0",
+   "start": 0,
+   "end": 13,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t18_r46c1p0",
+   "start": 0,
+   "end": 29,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t18_r53c1p0",
+   "start": 0,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t18_r57c1p0",
+   "start": 0,
+   "end": 41,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t19_r13c0p0",
+   "start": 0,
+   "end": 8,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t19_r13c1p0",
+   "start": 0,
+   "end": 8,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t19_r14c1p0",
+   "start": 0,
+   "end": 10,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t19_r17c1p0",
+   "start": 49,
+   "end": 61,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t19_r17c1p0",
+   "start": 63,
+   "end": 75,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t22_r2c0p0",
+   "start": 133,
+   "end": 146,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t22_r3c0p0",
+   "start": 153,
+   "end": 166,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t23_r1c2p0",
+   "start": 7,
+   "end": 20,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t23_r1c3p0",
+   "start": 13,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t23_r1c4p0",
+   "start": 7,
+   "end": 20,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t23_r1c5p0",
+   "start": 13,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t23_r3c1p0",
+   "start": 0,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t23_r4c1p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t23_r5c1p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t23_r6c1p0",
+   "start": 6,
+   "end": 18,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t23_r8c1p0",
+   "start": 0,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t23_r9c1p0",
+   "start": 0,
+   "end": 20,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t23_r10c1p0",
+   "start": 0,
+   "end": 19,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t23_r11c1p0",
+   "start": 0,
+   "end": 18,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t23_r12c1p0",
+   "start": 0,
+   "end": 22,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t23_r13c1p0",
+   "start": 0,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t23_r16c1p0",
+   "start": 9,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t24_r4c0p0",
+   "start": 0,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t25_r3c0p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t25_r4c0p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t25_r5c0p0",
+   "start": 6,
+   "end": 18,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t25_r7c0p0",
+   "start": 0,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t25_r8c0p0",
+   "start": 0,
+   "end": 20,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t25_r9c0p0",
+   "start": 0,
+   "end": 19,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t25_r10c0p0",
+   "start": 0,
+   "end": 18,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t25_r11c0p0",
+   "start": 0,
+   "end": 22,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t25_r12c0p0",
+   "start": 0,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t25_r15c0p0",
+   "start": 9,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t25_r19c0p0",
+   "start": 0,
+   "end": 26,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t25_r20c0p0",
+   "start": 0,
+   "end": 17,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t25_r21c0p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t25_r22c0p0",
+   "start": 7,
+   "end": 17,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t25_r23c0p0",
+   "start": 0,
+   "end": 10,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t25_r24c0p0",
+   "start": 0,
+   "end": 20,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t31_r1c1p0",
+   "start": 0,
+   "end": 18,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t31_r3c1p0",
+   "start": 0,
+   "end": 31,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t31_r5c1p0",
+   "start": 0,
+   "end": 32,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t31_r9c0p0",
+   "start": 21,
+   "end": 42,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t32_r0c2p0",
+   "start": 42,
+   "end": 55,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t32_r1c0p0",
+   "start": 0,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t33_r0c2p0",
+   "start": 42,
+   "end": 55,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t33_r1c0p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t33_r2c0p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t33_r3c0p0",
+   "start": 6,
+   "end": 18,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t33_r5c0p0",
+   "start": 0,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t33_r6c0p0",
+   "start": 0,
+   "end": 20,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t33_r7c0p0",
+   "start": 0,
+   "end": 19,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t33_r8c0p0",
+   "start": 0,
+   "end": 18,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t33_r9c0p0",
+   "start": 0,
+   "end": 22,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t33_r10c0p0",
+   "start": 0,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t34_r0c3p0",
+   "start": 31,
+   "end": 43,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t35_r0c2p0",
+   "start": 17,
+   "end": 29,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t35_r1c0p0",
+   "start": 0,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t35_r2c0p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t35_r3c0p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t35_r4c0p0",
+   "start": 6,
+   "end": 18,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t35_r6c0p0",
+   "start": 0,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t35_r7c0p0",
+   "start": 0,
+   "end": 20,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t35_r8c0p0",
+   "start": 0,
+   "end": 19,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t35_r9c0p0",
+   "start": 0,
+   "end": 18,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t35_r10c0p0",
+   "start": 0,
+   "end": 22,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t35_r11c0p0",
+   "start": 0,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t36_r7c0p0",
+   "start": 0,
+   "end": 20,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t36_r8c0p0",
+   "start": 0,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t36_r9c0p0",
+   "start": 0,
+   "end": 20,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t36_r10c0p0",
+   "start": 0,
+   "end": 19,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t36_r11c0p0",
+   "start": 0,
+   "end": 18,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t36_r12c0p0",
+   "start": 0,
+   "end": 22,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t36_r13c0p0",
+   "start": 0,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t36_r15c0p0",
+   "start": 9,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t37_r1c0p0",
+   "start": 0,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t37_r1c1p0",
+   "start": 0,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t37_r2c0p0",
+   "start": 0,
+   "end": 19,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t37_r2c1p0",
+   "start": 0,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t37_r3c0p0",
+   "start": 0,
+   "end": 20,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t37_r3c1p0",
+   "start": 0,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t37_r4c0p0",
+   "start": 0,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t37_r4c1p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t37_r5c0p0",
+   "start": 0,
+   "end": 22,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t37_r5c1p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t37_r6c0p0",
+   "start": 0,
+   "end": 18,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t37_r6c1p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t53_r1c3p0",
+   "start": 34,
+   "end": 46,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t53_r1c3p0",
+   "start": 66,
+   "end": 74,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t53_r2c3p0",
+   "start": 34,
+   "end": 46,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t53_r2c3p0",
+   "start": 52,
+   "end": 70,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t53_r3c3p0",
+   "start": 34,
+   "end": 46,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t53_r4c3p0",
+   "start": 34,
+   "end": 46,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t53_r4c3p0",
+   "start": 50,
+   "end": 65,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t53_r6c3p0",
+   "start": 34,
+   "end": 53,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t53_r6c3p0",
+   "start": 59,
+   "end": 74,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t53_r7c3p0",
+   "start": 34,
+   "end": 53,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t53_r8c3p0",
+   "start": 34,
+   "end": 46,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t53_r8c3p0",
+   "start": 52,
+   "end": 101,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t53_r9c3p0",
+   "start": 34,
+   "end": 45,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t53_r9c3p0",
+   "start": 51,
+   "end": 70,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t53_r10c3p0",
+   "start": 34,
+   "end": 53,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t53_r10c3p0",
+   "start": 59,
+   "end": 108,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t53_r11c3p0",
+   "start": 34,
+   "end": 46,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t53_r11c3p0",
+   "start": 50,
+   "end": 61,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t53_r12c3p0",
+   "start": 34,
+   "end": 45,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t53_r12c3p0",
+   "start": 49,
+   "end": 60,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t53_r13c3p0",
+   "start": 34,
+   "end": 46,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t53_r13c3p0",
+   "start": 50,
+   "end": 62,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t53_r13c3p0",
+   "start": 67,
+   "end": 78,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t53_r16c3p0",
+   "start": 37,
+   "end": 49,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t53_r16c3p0",
+   "start": 51,
+   "end": 63,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t53_r16c3p0",
+   "start": 68,
+   "end": 79,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t54_r1c0p0",
+   "start": 0,
+   "end": 26,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t58_r5c0p0",
+   "start": 0,
+   "end": 12,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t59_r3c0p0",
+   "start": 0,
+   "end": 22,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r20c1p0",
+   "start": 69,
+   "end": 114,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t69_r0c2p0",
+   "start": 18,
+   "end": 31,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t69_r1c1p0",
+   "start": 0,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t69_r2c1p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t69_r3c1p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t69_r4c1p0",
+   "start": 0,
+   "end": 18,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t70_r1c0p0",
+   "start": 0,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t70_r1c2p0",
+   "start": 0,
+   "end": 8,
+   "type": "NATIONAL_ID",
+   "detector": "national_id",
+   "confidence": 0.88
+  },
+  {
+   "segment_id": "t70_r1c3p0",
+   "start": 0,
+   "end": 161,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "t70_r2c0p0",
+   "start": 0,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t70_r2c2p0",
+   "start": 0,
+   "end": 8,
+   "type": "NATIONAL_ID",
+   "detector": "national_id",
+   "confidence": 0.88
+  },
+  {
+   "segment_id": "t70_r2c3p0",
+   "start": 0,
+   "end": 103,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.84
+  },
+  {
+   "segment_id": "t70_r3c0p0",
+   "start": 0,
+   "end": 18,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t70_r3c2p0",
+   "start": 0,
+   "end": 8,
+   "type": "NATIONAL_ID",
+   "detector": "national_id",
+   "confidence": 0.88
+  },
+  {
+   "segment_id": "t70_r3c3p0",
+   "start": 0,
+   "end": 141,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "t70_r4c2p0",
+   "start": 0,
+   "end": 8,
+   "type": "NATIONAL_ID",
+   "detector": "national_id",
+   "confidence": 0.88
+  },
+  {
+   "segment_id": "t70_r4c3p0",
+   "start": 0,
+   "end": 173,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "t70_r5c2p0",
+   "start": 0,
+   "end": 8,
+   "type": "NATIONAL_ID",
+   "detector": "national_id",
+   "confidence": 0.88
+  },
+  {
+   "segment_id": "t70_r5c3p0",
+   "start": 0,
+   "end": 120,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "t70_r6c0p0",
+   "start": 0,
+   "end": 18,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.77
+  },
+  {
+   "segment_id": "t70_r6c2p0",
+   "start": 0,
+   "end": 8,
+   "type": "NATIONAL_ID",
+   "detector": "national_id",
+   "confidence": 0.88
+  },
+  {
+   "segment_id": "t70_r6c3p0",
+   "start": 0,
+   "end": 102,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "t70_r7c0p0",
+   "start": 4,
+   "end": 16,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t70_r7c2p0",
+   "start": 0,
+   "end": 8,
+   "type": "NATIONAL_ID",
+   "detector": "national_id",
+   "confidence": 0.88
+  },
+  {
+   "segment_id": "t70_r7c3p0",
+   "start": 0,
+   "end": 91,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "t70_r8c0p0",
+   "start": 0,
+   "end": 10,
+   "type": "PERSON",
+   "detector": "person_ner",
+   "confidence": 0.72
+  },
+  {
+   "segment_id": "t70_r8c2p0",
+   "start": 0,
+   "end": 8,
+   "type": "NATIONAL_ID",
+   "detector": "national_id",
+   "confidence": 0.88
+  },
+  {
+   "segment_id": "t70_r8c3p0",
+   "start": 0,
+   "end": 74,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.9
+  },
+  {
+   "segment_id": "t72_r4c1p0",
+   "start": 0,
+   "end": 50,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t72_r5c1p0",
+   "start": 0,
+   "end": 45,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "t73_r1c0p0",
+   "start": 0,
+   "end": 155,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "t73_r1c0p0",
+   "start": 164,
+   "end": 195,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "t73_r1c0p0",
+   "start": 207,
+   "end": 224,
+   "type": "PHONE",
+   "detector": "phone_libphonenumber",
+   "confidence": 0.97
+  },
+  {
+   "segment_id": "t73_r2c0p0",
+   "start": 0,
+   "end": 99,
+   "type": "ADDRESS",
+   "detector": "address_structural",
+   "confidence": 0.96
+  },
+  {
+   "segment_id": "t73_r2c0p0",
+   "start": 108,
+   "end": 128,
+   "type": "EMAIL",
+   "detector": "email_regex",
+   "confidence": 0.99
+  },
+  {
+   "segment_id": "t75_r1c1p0",
+   "start": 0,
+   "end": 26,
+   "type": "COMPANY",
+   "detector": "org_ner",
+   "confidence": 0.62
+  },
+  {
+   "segment_id": "hdr0_p0",
+   "start": 0,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "company_suffix",
+   "confidence": 0.94
+  },
+  {
+   "segment_id": "t12_r2c1p0",
+   "start": 28,
+   "end": 39,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r2c1p0",
+   "start": 115,
+   "end": 131,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r6c1p0",
+   "start": 19,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r16c1p0",
+   "start": 49,
+   "end": 65,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r25c1p0",
+   "start": 50,
+   "end": 63,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r25c1p0",
+   "start": 80,
+   "end": 96,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t19_r5c0p0",
+   "start": 3,
+   "end": 20,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r13c0p0",
+   "start": 24,
+   "end": 41,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p207",
+   "start": 58,
+   "end": 70,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p236",
+   "start": 13,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p237",
+   "start": 13,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p237",
+   "start": 118,
+   "end": 131,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p304",
+   "start": 160,
+   "end": 173,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p304",
+   "start": 198,
+   "end": 210,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p304",
+   "start": 309,
+   "end": 322,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p304",
+   "start": 362,
+   "end": 375,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p304",
+   "start": 427,
+   "end": 439,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p304",
+   "start": 478,
+   "end": 491,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p409",
+   "start": 191,
+   "end": 203,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r6c0p0",
+   "start": 106,
+   "end": 118,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r7c3p0",
+   "start": 41,
+   "end": 53,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r13c1p0",
+   "start": 29,
+   "end": 42,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r13c1p0",
+   "start": 96,
+   "end": 108,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r13c1p0",
+   "start": 142,
+   "end": 154,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t21_r0c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t21_r0c1p0",
+   "start": 79,
+   "end": 91,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t21_r0c1p0",
+   "start": 124,
+   "end": 136,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t23_r0c2p0",
+   "start": 10,
+   "end": 22,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t23_r0c3p0",
+   "start": 11,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t24_r1c2p0",
+   "start": 24,
+   "end": 36,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t24_r2c4p0",
+   "start": 25,
+   "end": 37,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t24_r2c6p0",
+   "start": 25,
+   "end": 37,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t25_r1c2p0",
+   "start": 24,
+   "end": 36,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t25_r2c4p0",
+   "start": 25,
+   "end": 37,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t25_r2c6p0",
+   "start": 25,
+   "end": 37,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t26_r2c0p0",
+   "start": 0,
+   "end": 12,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t26_r8c0p0",
+   "start": 13,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t27_r2c0p0",
+   "start": 20,
+   "end": 32,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t36_r0c4p0",
+   "start": 22,
+   "end": 34,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t6_r6c0p0",
+   "start": 0,
+   "end": 22,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p242",
+   "start": 22,
+   "end": 40,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p243",
+   "start": 44,
+   "end": 62,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p745",
+   "start": 0,
+   "end": 18,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p756",
+   "start": 56,
+   "end": 74,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t4_r3c0p0",
+   "start": 10,
+   "end": 28,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t73_r1c2p0",
+   "start": 19,
+   "end": 37,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t73_r2c2p0",
+   "start": 22,
+   "end": 40,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p274",
+   "start": 16,
+   "end": 29,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p279",
+   "start": 35,
+   "end": 48,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p287",
+   "start": 16,
+   "end": 29,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p297",
+   "start": 22,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p301",
+   "start": 9,
+   "end": 22,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p302",
+   "start": 192,
+   "end": 205,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p303",
+   "start": 26,
+   "end": 39,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p406",
+   "start": 55,
+   "end": 68,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p551",
+   "start": 139,
+   "end": 152,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p553",
+   "start": 20,
+   "end": 33,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p607",
+   "start": 4,
+   "end": 17,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p607",
+   "start": 303,
+   "end": 316,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p642",
+   "start": 288,
+   "end": 301,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p831",
+   "start": 127,
+   "end": 140,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r5c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r5c2p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r5c3p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r14c0p0",
+   "start": 40,
+   "end": 53,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r14c0p0",
+   "start": 147,
+   "end": 160,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r14c0p0",
+   "start": 406,
+   "end": 419,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r14c0p0",
+   "start": 583,
+   "end": 596,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r14c0p0",
+   "start": 607,
+   "end": 620,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r14c0p0",
+   "start": 712,
+   "end": 725,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r14c0p0",
+   "start": 763,
+   "end": 776,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r16c0p0",
+   "start": 453,
+   "end": 466,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t2_r7c0p0",
+   "start": 453,
+   "end": 466,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r5c0p0",
+   "start": 0,
+   "end": 13,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r5c1p0",
+   "start": 4,
+   "end": 17,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t6_r8c1p0",
+   "start": 19,
+   "end": 32,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t7_r5c1p0",
+   "start": 32,
+   "end": 45,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r12c1p0",
+   "start": 52,
+   "end": 76,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r12c1p0",
+   "start": 200,
+   "end": 213,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r12c1p0",
+   "start": 256,
+   "end": 280,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r12c1p0",
+   "start": 345,
+   "end": 357,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r14c1p0",
+   "start": 4,
+   "end": 17,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r14c1p0",
+   "start": 67,
+   "end": 80,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r5c1p0",
+   "start": 175,
+   "end": 188,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r7c1p0",
+   "start": 196,
+   "end": 220,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r7c1p0",
+   "start": 279,
+   "end": 292,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r22c1p0",
+   "start": 75,
+   "end": 88,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r4c1p0",
+   "start": 41,
+   "end": 54,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r4c1p0",
+   "start": 238,
+   "end": 251,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r4c1p0",
+   "start": 345,
+   "end": 358,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t11_r9c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r1c1p0",
+   "start": 233,
+   "end": 246,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r8c1p0",
+   "start": 41,
+   "end": 54,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t13_r13c1p0",
+   "start": 401,
+   "end": 414,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t13_r13c1p0",
+   "start": 604,
+   "end": 617,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t21_r2c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t21_r3c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t24_r1c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t24_r2c3p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t24_r2c5p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t25_r1c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t25_r2c3p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t25_r2c5p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t32_r0c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t33_r0c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t35_r0c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t36_r0c2p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t37_r0c2p0",
+   "start": 0,
+   "end": 13,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t53_r1c2p0",
+   "start": 22,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t53_r2c2p0",
+   "start": 22,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t53_r3c2p0",
+   "start": 22,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t53_r4c2p0",
+   "start": 22,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t53_r5c2p0",
+   "start": 17,
+   "end": 30,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t53_r6c2p0",
+   "start": 22,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t53_r7c2p0",
+   "start": 22,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t53_r8c2p0",
+   "start": 22,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t53_r9c2p0",
+   "start": 22,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t53_r10c2p0",
+   "start": 22,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t53_r11c2p0",
+   "start": 22,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t53_r12c2p0",
+   "start": 22,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t53_r13c2p0",
+   "start": 22,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t53_r16c2p0",
+   "start": 22,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r0c0p0",
+   "start": 9,
+   "end": 22,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r0c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r2c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r3c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r5c1p0",
+   "start": 18,
+   "end": 31,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r7c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r8c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r10c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r11c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r12c1p0",
+   "start": 18,
+   "end": 31,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r14c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r15c1p0",
+   "start": 10,
+   "end": 23,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r16c1p0",
+   "start": 18,
+   "end": 31,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r17c0p0",
+   "start": 20,
+   "end": 33,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r18c0p0",
+   "start": 0,
+   "end": 13,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r18c1p0",
+   "start": 11,
+   "end": 24,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r19c0p0",
+   "start": 0,
+   "end": 13,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r19c1p0",
+   "start": 4,
+   "end": 17,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t74_r0c1p0",
+   "start": 21,
+   "end": 34,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t75_r2c1p0",
+   "start": 0,
+   "end": 13,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t75_r3c1p0",
+   "start": 11,
+   "end": 24,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t75_r5c1p0",
+   "start": 11,
+   "end": 24,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t75_r7c1p0",
+   "start": 19,
+   "end": 32,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t75_r9c1p0",
+   "start": 25,
+   "end": 38,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t75_r10c1p0",
+   "start": 28,
+   "end": 41,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t75_r12c1p0",
+   "start": 4,
+   "end": 17,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p102",
+   "start": 54,
+   "end": 94,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p139",
+   "start": 54,
+   "end": 94,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p186",
+   "start": 73,
+   "end": 86,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p361",
+   "start": 235,
+   "end": 248,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p361",
+   "start": 408,
+   "end": 421,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p558",
+   "start": 82,
+   "end": 95,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p589",
+   "start": 319,
+   "end": 332,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p589",
+   "start": 586,
+   "end": 599,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t6_r10c0p0",
+   "start": 0,
+   "end": 13,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t15_r19c1p0",
+   "start": 0,
+   "end": 22,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r21c1p0",
+   "start": 22,
+   "end": 43,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r21c1p0",
+   "start": 92,
+   "end": 110,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t31_r9c1p0",
+   "start": 11,
+   "end": 32,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t31_r9c2p0",
+   "start": 0,
+   "end": 21,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p554",
+   "start": 17,
+   "end": 35,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t4_r4c0p0",
+   "start": 7,
+   "end": 25,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t4_r4c1p0",
+   "start": 4,
+   "end": 22,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t4_r4c1p0",
+   "start": 82,
+   "end": 100,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r4c1p0",
+   "start": 73,
+   "end": 91,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r6c1p0",
+   "start": 79,
+   "end": 97,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r11c1p0",
+   "start": 18,
+   "end": 40,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r11c1p0",
+   "start": 99,
+   "end": 117,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t6_r14c1p0",
+   "start": 114,
+   "end": 132,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r14c1p0",
+   "start": 4,
+   "end": 17,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r26c0p0",
+   "start": 0,
+   "end": 27,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t68_r12c0p0",
+   "start": 3,
+   "end": 28,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r10c0p0",
+   "start": 0,
+   "end": 12,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t7_r2c1p0",
+   "start": 117,
+   "end": 141,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r13c0p0",
+   "start": 0,
+   "end": 24,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r3c1p0",
+   "start": 102,
+   "end": 126,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r10c1p0",
+   "start": 44,
+   "end": 68,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r15c1p0",
+   "start": 49,
+   "end": 59,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r15c1p0",
+   "start": 114,
+   "end": 138,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r5c1p0",
+   "start": 45,
+   "end": 56,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r5c1p0",
+   "start": 101,
+   "end": 113,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r5c1p0",
+   "start": 208,
+   "end": 218,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r5c1p0",
+   "start": 289,
+   "end": 299,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t8_r6c0p0",
+   "start": 0,
+   "end": 12,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p729",
+   "start": 268,
+   "end": 279,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p729",
+   "start": 426,
+   "end": 451,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p820",
+   "start": 153,
+   "end": 178,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p820",
+   "start": 248,
+   "end": 294,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p736",
+   "start": 40,
+   "end": 50,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p738",
+   "start": 40,
+   "end": 50,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r4c1p0",
+   "start": 64,
+   "end": 74,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r3c1p0",
+   "start": 51,
+   "end": 61,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r8c0p0",
+   "start": 0,
+   "end": 27,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t72_r10c1p0",
+   "start": 235,
+   "end": 253,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r19c0p0",
+   "start": 5,
+   "end": 30,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r19c1p0",
+   "start": 4,
+   "end": 29,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r17c1p0",
+   "start": 26,
+   "end": 70,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t13_r9c1p0",
+   "start": 26,
+   "end": 37,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t13_r9c1p0",
+   "start": 181,
+   "end": 192,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t13_r9c1p0",
+   "start": 239,
+   "end": 250,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t13_r10c1p0",
+   "start": 42,
+   "end": 53,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t13_r10c1p0",
+   "start": 99,
+   "end": 112,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p583",
+   "start": 875,
+   "end": 890,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t4_r2c1p0",
+   "start": 0,
+   "end": 15,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r3c1p0",
+   "start": 4,
+   "end": 45,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r20c1p0",
+   "start": 4,
+   "end": 41,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t6_r3c1p0",
+   "start": 4,
+   "end": 29,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t5_r7c1p0",
+   "start": 110,
+   "end": 132,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t10_r15c1p0",
+   "start": 254,
+   "end": 267,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t12_r5c1p0",
+   "start": 188,
+   "end": 201,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t13_r7c0p0",
+   "start": 0,
+   "end": 13,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t13_r2c1p0",
+   "start": 0,
+   "end": 52,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t16_r17c1p0",
+   "start": 48,
+   "end": 73,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t19_r11c1p0",
+   "start": 208,
+   "end": 220,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t26_r3c0p0",
+   "start": 0,
+   "end": 12,
+   "type": "COMPANY",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t36_r2c0p0",
+   "start": 0,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r7c0p0",
+   "start": 21,
+   "end": 40,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r8c1p0",
+   "start": 9,
+   "end": 28,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r9c1p0",
+   "start": 9,
+   "end": 28,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r10c1p0",
+   "start": 9,
+   "end": 28,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t0_r11c1p0",
+   "start": 9,
+   "end": 28,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t69_r0c1p0",
+   "start": 9,
+   "end": 28,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t1_r7c2p0",
+   "start": 0,
+   "end": 11,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t1_r7c2p0",
+   "start": 13,
+   "end": 27,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t9_r1c1p0",
+   "start": 123,
+   "end": 164,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "p492",
+   "start": 355,
+   "end": 367,
+   "type": "PERSON",
+   "detector": "repair_forced",
+   "confidence": 1.0
+  },
+  {
+   "segment_id": "t36_r3c0p0",
+   "start": 7,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t36_r4c0p0",
+   "start": 7,
+   "end": 19,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t36_r5c0p0",
+   "start": 6,
+   "end": 18,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  },
+  {
+   "segment_id": "t36_r16c0p0",
+   "start": 9,
+   "end": 21,
+   "type": "PERSON",
+   "detector": "alias_expansion",
+   "confidence": 0.86
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+name: CI
+
+on:
+  push: { branches: [main] }
+  pull_request: { branches: [main] }
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-dev.txt
+          python -m spacy download en_core_web_sm
+
+      - name: Lint
+        run: ruff check src/ tests/ scripts/
+
+      - name: Type check
+        run: mypy src/piiredact --ignore-missing-imports
+        continue-on-error: true
+
+      - name: Unit tests
+        run: pytest tests/ -q -m "not slow" --cov=piiredact --cov-report=term-missing
+        env:
+          PYTHONPATH: src
+
+      - name: Rebuild the .docx fixture
+        run: |
+          python scripts/build_docx_from_markdown.py \
+            data/input/red_herring_prospectus.md \
+            data/input/red_herring_prospectus.docx
+        env:
+          PYTHONPATH: src
+
+      - name: Integration tests on the supplied document
+        run: pytest tests/ -q -m slow
+        env:
+          PYTHONPATH: src
+
+      # The regression barrier. `evaluate` exits non-zero when any threshold in
+      # configs/quality_gates.yaml is breached, so a change that quietly
+      # destroys a category cannot reach main.
+      - name: Evaluation quality gates
+        run: |
+          python -m piiredact.cli evaluate \
+            data/input/red_herring_prospectus.docx --split all \
+            --json-out evals/reports/eval_all.json \
+            --markdown-out evals/reports/eval_all.md
+        env:
+          PYTHONPATH: src
+
+      - name: Upload evaluation reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evaluation-reports-py${{ matrix.python-version }}
+          path: evals/reports/
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t pii-redactor .
+      - name: Smoke test the service
+        run: |
+          docker run -d --name r -p 8000:8000 pii-redactor
+          for i in $(seq 1 30); do
+            curl -sf http://localhost:8000/health && break || sleep 2
+          done
+          curl -sf http://localhost:8000/health | grep -q '"status":"ok"'
+          docker rm -f r

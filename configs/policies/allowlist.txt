@@ -1,0 +1,29 @@
+# Operator allowlist: values that must never be redacted in this corpus.
+#
+# The standard DLP escape hatch. When a specific value keeps producing a false
+# positive, suppress it here rather than weakening a detector for everyone.
+# One value per line. Lines starting with "re:" are treated as full-match
+# regular expressions.
+#
+# Public bodies and market infrastructure: redacting these protects nobody and
+# makes the document unreadable.
+Securities and Exchange Board of India
+Registrar of Companies
+Reserve Bank of India
+Ministry of Corporate Affairs
+National Stock Exchange of India Limited
+BSE Limited
+Stock Exchanges
+Companies Act
+Institute of Chartered Accountants of India
+Government of India
+
+# Newspapers named in the mandatory-advertisement clause: publication titles,
+# not counterparties.
+Financial Express
+Jansatta
+Loksatta
+
+# Defined terms that carry a legal-form suffix but are document vocabulary.
+re:(?i)the\s+Company\s+Limited
+re:(?i)our\s+Company

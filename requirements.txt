@@ -1,0 +1,25 @@
+# Core runtime. Pinned to compatible ranges rather than exact versions so the
+# project installs on a reviewer's machine without dependency-resolution pain.
+python-docx>=1.1.0
+pydantic>=2.6
+PyYAML>=6.0
+phonenumbers>=8.13
+spacy>=3.7,<4.0
+
+# The spaCy English model is not on PyPI under a plain name. Install it with:
+#   python -m spacy download en_core_web_sm
+# The system degrades gracefully without it (NER detectors disable themselves
+# and say so in the manifest), but recall on PERSON and COMPANY drops.
+
+# --- optional: HTTP service (pip install -r requirements-service.txt) -------
+# fastapi>=0.110
+# uvicorn[standard]>=0.29
+# python-multipart>=0.0.9
+
+# --- optional: LLM adjudicator, disabled by default ------------------------
+# anthropic>=0.40
+# openai>=1.30
+
+# --- development -----------------------------------------------------------
+# pytest>=8.0
+# ruff>=0.4

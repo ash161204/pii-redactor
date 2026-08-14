@@ -1,0 +1,27 @@
+.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Redacted outputs and run artifacts are generated; the checked-in deliverable
+# lives in submission/ instead.
+data/output/*
+!data/output/.gitkeep
+
+# Generated evaluation reports. EVALUATION_REPORT.md is committed; the raw
+# per-run dumps are not.
+evals/reports/*.json
+
+# Exclude assignment docs and evaluation artifacts from github repo
+DEPLOYMENT.md
+PROJECT_IDEA.md
+EVALUATION_REPORT.md
+SUBMISSION.md
+ANNOTATION_GUIDELINES.md

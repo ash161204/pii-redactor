@@ -1,0 +1,4008 @@
+{
+ "schema_version": "1.0.0",
+ "ground_truth_version": "v1",
+ "source_document": "red_herring_prospectus.docx",
+ "source_sha256": "707fb2db94fa243ebe2c755a20436e68a808e61f2a1df4d34317ba34bc4574fe",
+ "lexicon_version": "1.2.0",
+ "method": "curated-lexicon projection by exact longest-first matching",
+ "split_policy": "blake2b(segment_id) % 10 < 7 -> dev, else test",
+ "counts": {
+  "total_spans": 498,
+  "by_type": {
+   "COMPANY": 180,
+   "PERSON": 179,
+   "ADDRESS": 43,
+   "PHONE": 36,
+   "EMAIL": 52,
+   "NATIONAL_ID": 8
+  },
+  "dev": 373,
+  "test": 125
+ },
+ "spans": [
+  {
+   "segment_id": "p113",
+   "start": 129,
+   "end": 154,
+   "text": "KSH International Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p154",
+   "start": 258,
+   "end": 301,
+   "text": "CARE Analytics and Advisory Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p154",
+   "start": 304,
+   "end": 321,
+   "text": "CareEdge Research",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p154",
+   "start": 700,
+   "end": 717,
+   "text": "CareEdge Research",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p154",
+   "start": 855,
+   "end": 872,
+   "text": "CareEdge Research",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p200",
+   "start": 0,
+   "end": 21,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "p200",
+   "start": 23,
+   "end": 42,
+   "text": "Pushpa Kushal Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "p200",
+   "start": 44,
+   "end": 63,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "p200",
+   "start": 65,
+   "end": 83,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "p200",
+   "start": 85,
+   "end": 104,
+   "text": "Rakhi Girija Shetty",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "p200",
+   "start": 106,
+   "end": 129,
+   "text": "Dhaulagiri Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "p200",
+   "start": 131,
+   "end": 151,
+   "text": "Everest Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "p200",
+   "start": 153,
+   "end": 172,
+   "text": "Makalu Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "p200",
+   "start": 174,
+   "end": 192,
+   "text": "Broad Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "p200",
+   "start": 194,
+   "end": 216,
+   "text": "Annapurna Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "p200",
+   "start": 218,
+   "end": 243,
+   "text": "Kanchenjunga Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "p200",
+   "start": 248,
+   "end": 291,
+   "text": "Waterloo Industrial Park VI Private Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "p249",
+   "start": 31,
+   "end": 52,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p249",
+   "start": 54,
+   "end": 73,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p249",
+   "start": 75,
+   "end": 93,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p249",
+   "start": 98,
+   "end": 117,
+   "text": "Rakhi Girija Shetty",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p250",
+   "start": 30,
+   "end": 45,
+   "text": "Sandesh Bhagwat",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p250",
+   "start": 52,
+   "end": 62,
+   "text": "Amod Joshi",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p250",
+   "start": 69,
+   "end": 86,
+   "text": "Sarthak Malvadkar",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p250",
+   "start": 119,
+   "end": 132,
+   "text": "Ganesh Prasad",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p323",
+   "start": 61,
+   "end": 82,
+   "text": "Bharat Bijlee Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p323",
+   "start": 84,
+   "end": 125,
+   "text": "CG Power and Industrial Solutions Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p390",
+   "start": 39,
+   "end": 71,
+   "text": "Maharashtra Sales Tax Department",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p390",
+   "start": 280,
+   "end": 313,
+   "text": "KSH International Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p401",
+   "start": 103,
+   "end": 143,
+   "text": "Bhandary Metal Extrusion Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p401",
+   "start": 149,
+   "end": 182,
+   "text": "KSH International Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p402",
+   "start": 87,
+   "end": 106,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p403",
+   "start": 99,
+   "end": 117,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p404",
+   "start": 95,
+   "end": 113,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "p411",
+   "start": 73,
+   "end": 94,
+   "text": "Karunakar N. Bhandary",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p411",
+   "start": 153,
+   "end": 174,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p411",
+   "start": 176,
+   "end": 193,
+   "text": "Narayna B. Shetty",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p411",
+   "start": 198,
+   "end": 215,
+   "text": "Jayaram N. Shetty",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p415",
+   "start": 200,
+   "end": 217,
+   "text": "CareEdge Research",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "p416",
+   "start": 218,
+   "end": 235,
+   "text": "CareEdge Research",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "p416",
+   "start": 376,
+   "end": 393,
+   "text": "CareEdge Research",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "p435",
+   "start": 31,
+   "end": 52,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p435",
+   "start": 54,
+   "end": 73,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p435",
+   "start": 75,
+   "end": 93,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p435",
+   "start": 98,
+   "end": 117,
+   "text": "Rakhi Girija Shetty",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p436",
+   "start": 30,
+   "end": 45,
+   "text": "Sandesh Bhagwat",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p436",
+   "start": 52,
+   "end": 62,
+   "text": "Amod Joshi",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p436",
+   "start": 69,
+   "end": 86,
+   "text": "Sarthak Malvadkar",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p436",
+   "start": 119,
+   "end": 132,
+   "text": "Ganesh Prasad",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p540",
+   "start": 39,
+   "end": 60,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p540",
+   "start": 62,
+   "end": 81,
+   "text": "Pushpa Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p540",
+   "start": 83,
+   "end": 102,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p540",
+   "start": 104,
+   "end": 122,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p552",
+   "start": 359,
+   "end": 381,
+   "text": "Dinesh Hirachand Munot",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p552",
+   "start": 386,
+   "end": 404,
+   "text": "Ajay Shriram Patil",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 70,
+   "end": 101,
+   "text": "Waterloo Motors Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 108,
+   "end": 155,
+   "text": "KSH Project Management Services Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 163,
+   "end": 195,
+   "text": "KSH Infra Park 5 Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 202,
+   "end": 235,
+   "text": "KSH Infra Park VI Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 241,
+   "end": 272,
+   "text": "KSH Distriparks Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 279,
+   "end": 319,
+   "text": "KSH Integrated Logistics Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 327,
+   "end": 372,
+   "text": "Kushal Motors and Electricals Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 381,
+   "end": 423,
+   "text": "Waterloo Industrial Park I Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 430,
+   "end": 473,
+   "text": "Waterloo Industrial Park II Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 479,
+   "end": 523,
+   "text": "Waterloo Industrial Park III Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 530,
+   "end": 573,
+   "text": "Waterloo Industrial Park IV Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 581,
+   "end": 623,
+   "text": "Waterloo Industrial Park V Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 632,
+   "end": 675,
+   "text": "Waterloo Industrial Park VI Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 683,
+   "end": 728,
+   "text": "Waterloo Industrial Park VIII Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 735,
+   "end": 778,
+   "text": "Waterloo Industrial Park IX Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 786,
+   "end": 831,
+   "text": "Waterloo Industrial Park IX B Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 899,
+   "end": 932,
+   "text": "KSH Infra Park IV Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p596",
+   "start": 47,
+   "end": 68,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p596",
+   "start": 88,
+   "end": 100,
+   "text": "Pushpa Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p616",
+   "start": 33,
+   "end": 58,
+   "text": "KSH International Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p621",
+   "start": 32,
+   "end": 57,
+   "text": "KSH International Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p623",
+   "start": 0,
+   "end": 31,
+   "text": "Pune 411 045 Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p630",
+   "start": 0,
+   "end": 117,
+   "text": "PCNTDA Green Building Block A 1st and 2nd floor Near Akurdi Railway Station Akurdi, Pune - 411 044 Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p636",
+   "start": 0,
+   "end": 17,
+   "text": "Sarthak Malvadkar",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p636",
+   "start": 111,
+   "end": 154,
+   "text": "Gat No. 11/3, 11/4, 11/5, Village Birdewadi",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p639",
+   "start": 11,
+   "end": 27,
+   "text": "+ 91 20 45053237",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p640",
+   "start": 8,
+   "end": 46,
+   "text": "Sarthak.malvadkar@kshinterantional.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p646",
+   "start": 0,
+   "end": 32,
+   "text": "Nuvama Wealth Management Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p647",
+   "start": 0,
+   "end": 73,
+   "text": "801-804, Wing A, Building No. 3 Inspire BKC G Block, Bandra Kurla Complex",
+   "type": "ADDRESS",
+   "split": "test"
+  },
+  {
+   "segment_id": "p648",
+   "start": 0,
+   "end": 48,
+   "text": "Bandra East, Mumbai - 400 051 Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p649",
+   "start": 11,
+   "end": 26,
+   "text": "+91 22 40094400",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p649",
+   "start": 34,
+   "end": 52,
+   "text": "ksh.ipo@nuvama.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p650",
+   "start": 27,
+   "end": 56,
+   "text": "customerservice.mb@nuvama.com",
+   "type": "EMAIL",
+   "split": "test"
+  },
+  {
+   "segment_id": "p651",
+   "start": 16,
+   "end": 27,
+   "text": "Lokesh Shah",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p651",
+   "start": 29,
+   "end": 43,
+   "text": "Soumavo Sarkar",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p653",
+   "start": 0,
+   "end": 24,
+   "text": "ICICI Securities Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p653",
+   "start": 25,
+   "end": 115,
+   "text": "ICICI Venture House Appasaheb Marathe Marg Prabhadevi, Mumbai - 400 025 Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p654",
+   "start": 11,
+   "end": 27,
+   "text": "+91 22 6807 7100",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p654",
+   "start": 35,
+   "end": 58,
+   "text": "ksh@icicisecurities.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p654",
+   "start": 119,
+   "end": 151,
+   "text": "customercare@icicisecurities.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p655",
+   "start": 16,
+   "end": 30,
+   "text": "Kishan Rastogi",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "p655",
+   "start": 31,
+   "end": 44,
+   "text": "Abhijit Diwan",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "p662",
+   "start": 0,
+   "end": 32,
+   "text": "Nuvama Wealth Management Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p664",
+   "start": 0,
+   "end": 48,
+   "text": "Bandra Kurla Complex, Bandra East Mumbai 400 051",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p666",
+   "start": 11,
+   "end": 28,
+   "text": "+ 91 22 4009 4400",
+   "type": "PHONE",
+   "split": "test"
+  },
+  {
+   "segment_id": "p667",
+   "start": 7,
+   "end": 25,
+   "text": "ksh.ipo@nuvama.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p667",
+   "start": 27,
+   "end": 53,
+   "text": "prakash.boricha@nuvama.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p667",
+   "start": 59,
+   "end": 83,
+   "text": "sheetal.parab@nuvama.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p669",
+   "start": 16,
+   "end": 31,
+   "text": "Prakash Boricha",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p671",
+   "start": 0,
+   "end": 24,
+   "text": "ICICI Securities Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p671",
+   "start": 25,
+   "end": 115,
+   "text": "ICICI Venture House Appasaheb Marathe Marg Prabhadevi, Mumbai - 400 025 Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p672",
+   "start": 11,
+   "end": 27,
+   "text": "+91 22 6807 7100",
+   "type": "PHONE",
+   "split": "test"
+  },
+  {
+   "segment_id": "p672",
+   "start": 35,
+   "end": 58,
+   "text": "ksh@icicisecurities.com",
+   "type": "EMAIL",
+   "split": "test"
+  },
+  {
+   "segment_id": "p673",
+   "start": 27,
+   "end": 59,
+   "text": "customercare@icicisecurities.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p674",
+   "start": 16,
+   "end": 30,
+   "text": "Kishan Rastogi",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p674",
+   "start": 31,
+   "end": 44,
+   "text": "Abhijit Diwan",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p676",
+   "start": 46,
+   "end": 54,
+   "text": "Trilegal",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "p677",
+   "start": 0,
+   "end": 16,
+   "text": "One World Centre",
+   "type": "ADDRESS",
+   "split": "test"
+  },
+  {
+   "segment_id": "p678",
+   "start": 0,
+   "end": 25,
+   "text": "10th Floor, Tower 2A & 2B",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p679",
+   "start": 0,
+   "end": 56,
+   "text": "Senapati Bapat Marg, Lower Parel (West) Mumbai - 400 013",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p681",
+   "start": 7,
+   "end": 23,
+   "text": "ipo@trilegal.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p682",
+   "start": 11,
+   "end": 27,
+   "text": "+91 22 4079 1000",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p684",
+   "start": 0,
+   "end": 33,
+   "text": "MUFG Intime India Private Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "p684",
+   "start": 44,
+   "end": 77,
+   "text": "Link Intime India Private Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "p684",
+   "start": 79,
+   "end": 97,
+   "text": "C-101, Embassy 247",
+   "type": "ADDRESS",
+   "split": "test"
+  },
+  {
+   "segment_id": "p685",
+   "start": 0,
+   "end": 52,
+   "text": "1st Floor, L B S Marg, Vikhroli (West) Mumbai 400083",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p685",
+   "start": 86,
+   "end": 101,
+   "text": "+91 81081 14949",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p686",
+   "start": 8,
+   "end": 45,
+   "text": "kshinternational.ipo@in.mpms.mufg.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p687",
+   "start": 27,
+   "end": 64,
+   "text": "kshinternational.ipo@in.mpms.mufg.com",
+   "type": "EMAIL",
+   "split": "test"
+  },
+  {
+   "segment_id": "p688",
+   "start": 46,
+   "end": 66,
+   "text": "Shanti Gopalkrishnan",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p691",
+   "start": 44,
+   "end": 61,
+   "text": "HDFC Bank Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p692",
+   "start": 0,
+   "end": 17,
+   "text": "HDFC Bank Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p693",
+   "start": 0,
+   "end": 89,
+   "text": "Next to Kanjurmarg Railway Station, Kanjurmarg (East) Mumbai - 400042, Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p694",
+   "start": 11,
+   "end": 26,
+   "text": "+91 22 30752929",
+   "type": "PHONE",
+   "split": "test"
+  },
+  {
+   "segment_id": "p694",
+   "start": 28,
+   "end": 43,
+   "text": "+91 22 30752928",
+   "type": "PHONE",
+   "split": "test"
+  },
+  {
+   "segment_id": "p694",
+   "start": 48,
+   "end": 63,
+   "text": "+91 22 30752914",
+   "type": "PHONE",
+   "split": "test"
+  },
+  {
+   "segment_id": "p695",
+   "start": 7,
+   "end": 36,
+   "text": "siddharth.jadhav@hdfcbank.com",
+   "type": "EMAIL",
+   "split": "test"
+  },
+  {
+   "segment_id": "p695",
+   "start": 38,
+   "end": 64,
+   "text": "sachin.gawade@hdfcbank.com",
+   "type": "EMAIL",
+   "split": "test"
+  },
+  {
+   "segment_id": "p695",
+   "start": 65,
+   "end": 88,
+   "text": "eric.bacha@hdfcbank.com",
+   "type": "EMAIL",
+   "split": "test"
+  },
+  {
+   "segment_id": "p695",
+   "start": 90,
+   "end": 118,
+   "text": "tushar.gavankar@hdfcbank.com",
+   "type": "EMAIL",
+   "split": "test"
+  },
+  {
+   "segment_id": "p695",
+   "start": 124,
+   "end": 149,
+   "text": "pravin.teli2@hdfcbank.com",
+   "type": "EMAIL",
+   "split": "test"
+  },
+  {
+   "segment_id": "p696",
+   "start": 16,
+   "end": 26,
+   "text": "Eric Bacha",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p696",
+   "start": 28,
+   "end": 41,
+   "text": "Sachin Gawade",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p696",
+   "start": 43,
+   "end": 54,
+   "text": "Pravin Teli",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p696",
+   "start": 56,
+   "end": 72,
+   "text": "Siddharth Jadhav",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p696",
+   "start": 74,
+   "end": 89,
+   "text": "Tushar Gavankar",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p700",
+   "start": 0,
+   "end": 18,
+   "text": "ICICI Bank Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p702",
+   "start": 0,
+   "end": 79,
+   "text": "163, 5th Floor, H.T.Parekh Marg Backbay Reclamation Churchgate, Mumbai - 400020",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p702",
+   "start": 91,
+   "end": 103,
+   "text": "022-68052182",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p702",
+   "start": 111,
+   "end": 131,
+   "text": "Ipocmg@icicibank.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p702",
+   "start": 175,
+   "end": 186,
+   "text": "Varun Badai",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p705",
+   "start": 0,
+   "end": 17,
+   "text": "HDFC Bank Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p706",
+   "start": 0,
+   "end": 17,
+   "text": "HDFC Bank Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p707",
+   "start": 0,
+   "end": 89,
+   "text": "Next to Kanjurmarg Railway Station, Kanjurmarg (East) Mumbai - 400042, Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p708",
+   "start": 11,
+   "end": 26,
+   "text": "+91 22 30752929",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p708",
+   "start": 28,
+   "end": 43,
+   "text": "+91 22 30752928",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p708",
+   "start": 48,
+   "end": 63,
+   "text": "+91 22 30752914",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p709",
+   "start": 7,
+   "end": 36,
+   "text": "siddharth.jadhav@hdfcbank.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p709",
+   "start": 38,
+   "end": 64,
+   "text": "sachin.gawade@hdfcbank.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p709",
+   "start": 65,
+   "end": 88,
+   "text": "eric.bacha@hdfcbank.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p709",
+   "start": 90,
+   "end": 118,
+   "text": "tushar.gavankar@hdfcbank.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p709",
+   "start": 124,
+   "end": 149,
+   "text": "pravin.teli2@hdfcbank.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p710",
+   "start": 16,
+   "end": 26,
+   "text": "Eric Bacha",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p710",
+   "start": 28,
+   "end": 41,
+   "text": "Sachin Gawade",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p710",
+   "start": 43,
+   "end": 54,
+   "text": "Pravin Teli",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p710",
+   "start": 56,
+   "end": 72,
+   "text": "Siddharth Jadhav",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p710",
+   "start": 74,
+   "end": 89,
+   "text": "Tushar Gavankar",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p714",
+   "start": 0,
+   "end": 18,
+   "text": "ICICI Bank Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p716",
+   "start": 0,
+   "end": 79,
+   "text": "163, 5th Floor, H.T.Parekh Marg Backbay Reclamation Churchgate, Mumbai - 400020",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p716",
+   "start": 91,
+   "end": 103,
+   "text": "022-68052182",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p716",
+   "start": 111,
+   "end": 131,
+   "text": "Ipocmg@icicibank.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p716",
+   "start": 175,
+   "end": 186,
+   "text": "Varun Badai",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p719",
+   "start": 0,
+   "end": 17,
+   "text": "HDFC Bank Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p720",
+   "start": 0,
+   "end": 17,
+   "text": "HDFC Bank Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p721",
+   "start": 0,
+   "end": 89,
+   "text": "Next to Kanjurmarg Railway Station, Kanjurmarg (East) Mumbai - 400042, Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p722",
+   "start": 11,
+   "end": 26,
+   "text": "+91 22 30752929",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p722",
+   "start": 28,
+   "end": 43,
+   "text": "+91 22 30752928",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p722",
+   "start": 48,
+   "end": 63,
+   "text": "+91 22 30752914",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p723",
+   "start": 7,
+   "end": 36,
+   "text": "siddharth.jadhav@hdfcbank.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p723",
+   "start": 38,
+   "end": 64,
+   "text": "sachin.gawade@hdfcbank.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p723",
+   "start": 65,
+   "end": 88,
+   "text": "eric.bacha@hdfcbank.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p723",
+   "start": 90,
+   "end": 118,
+   "text": "tushar.gavankar@hdfcbank.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p723",
+   "start": 124,
+   "end": 149,
+   "text": "pravin.teli2@hdfcbank.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p724",
+   "start": 16,
+   "end": 26,
+   "text": "Eric Bacha",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "p724",
+   "start": 28,
+   "end": 41,
+   "text": "Sachin Gawade",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "p724",
+   "start": 43,
+   "end": 54,
+   "text": "Pravin Teli",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "p724",
+   "start": 56,
+   "end": 72,
+   "text": "Siddharth Jadhav",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "p724",
+   "start": 74,
+   "end": 89,
+   "text": "Tushar Gavankar",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "p742",
+   "start": 98,
+   "end": 119,
+   "text": "Kirtane & Pandit, LLP",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "p743",
+   "start": 70,
+   "end": 94,
+   "text": "Lalit Muljibhai Sarvaiya",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p744",
+   "start": 70,
+   "end": 84,
+   "text": "Kanj & Co. LLP",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "p746",
+   "start": 0,
+   "end": 21,
+   "text": "Kirtane & Pandit, LLP",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p747",
+   "start": 0,
+   "end": 30,
+   "text": "5th Floor, Wing A, Gopal House",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p751",
+   "start": 8,
+   "end": 39,
+   "text": "parag.pansare@kirtanepandit.com",
+   "type": "EMAIL",
+   "split": "test"
+  },
+  {
+   "segment_id": "p752",
+   "start": 11,
+   "end": 30,
+   "text": "+ 91 (20) 6729 5100",
+   "type": "PHONE",
+   "split": "test"
+  },
+  {
+   "segment_id": "p759",
+   "start": 0,
+   "end": 13,
+   "text": "Citibank N.A.",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p760",
+   "start": 0,
+   "end": 37,
+   "text": "8th Floor, Onyx Tower North Main Road",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p761",
+   "start": 0,
+   "end": 48,
+   "text": "Koregaon Park, Pune - 411 001 Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p762",
+   "start": 11,
+   "end": 27,
+   "text": "+91 20 6606 4494",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p763",
+   "start": 16,
+   "end": 29,
+   "text": "Hitesh Ramani",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p765",
+   "start": 7,
+   "end": 29,
+   "text": "hitesh.ramani@citi.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p766",
+   "start": 0,
+   "end": 27,
+   "text": "Export-Import Bank of India",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p769",
+   "start": 0,
+   "end": 84,
+   "text": "Signature Building, Bhandarkar road Shivaji Nagar, Pune - 411 004 Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "test"
+  },
+  {
+   "segment_id": "p770",
+   "start": 11,
+   "end": 27,
+   "text": "+91 20 2640 3100",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p770",
+   "start": 44,
+   "end": 56,
+   "text": "Chitra Raste",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p770",
+   "start": 95,
+   "end": 115,
+   "text": "pro@eximbankindia.in",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p771",
+   "start": 0,
+   "end": 21,
+   "text": "IndusInd Bank Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p771",
+   "start": 22,
+   "end": 57,
+   "text": "2401 Gen Thimmayya Road, Cantonment",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p774",
+   "start": 11,
+   "end": 26,
+   "text": "+91-20-26234000",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p774",
+   "start": 43,
+   "end": 57,
+   "text": "Sharmila Joshi",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p774",
+   "start": 92,
+   "end": 119,
+   "text": "sharmila.joshi@indusind.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p775",
+   "start": 0,
+   "end": 18,
+   "text": "ICICI Bank Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "p776",
+   "start": 0,
+   "end": 83,
+   "text": "ICICI Bank, CBG, 3rd Floor, 362, Satguru House Next to Tanishq Showroom, CTS No. 30",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p777",
+   "start": 0,
+   "end": 51,
+   "text": "Bund Garden Road, Pune - 411 001 Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "test"
+  },
+  {
+   "segment_id": "p778",
+   "start": 11,
+   "end": 26,
+   "text": "+ 91 8879770456",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p778",
+   "start": 43,
+   "end": 55,
+   "text": "Cherag Gyara",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p778",
+   "start": 90,
+   "end": 116,
+   "text": "cherag.gyara@icicibank.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p779",
+   "start": 0,
+   "end": 17,
+   "text": "HDFC Bank Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p780",
+   "start": 0,
+   "end": 44,
+   "text": "5th Floor, Marathon IT Park Bund Garden Road",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p783",
+   "start": 11,
+   "end": 27,
+   "text": "+91 20 6769 4648",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p783",
+   "start": 44,
+   "end": 58,
+   "text": "Manisha Shukla",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p784",
+   "start": 7,
+   "end": 34,
+   "text": "manisha.shukla@hdfcbank.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p785",
+   "start": 0,
+   "end": 19,
+   "text": "State Bank of India",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p786",
+   "start": 0,
+   "end": 42,
+   "text": "Tara Chambers, Mumbai-Pune Road, Wakdewadi",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p789",
+   "start": 11,
+   "end": 27,
+   "text": "+91 20 2561 8211",
+   "type": "PHONE",
+   "split": "test"
+  },
+  {
+   "segment_id": "p789",
+   "start": 44,
+   "end": 58,
+   "text": "Tushar Wakhele",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "p790",
+   "start": 7,
+   "end": 28,
+   "text": "rm6.ifbpune@sbi.co.in",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p791",
+   "start": 0,
+   "end": 24,
+   "text": "The Federal Bank Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "p791",
+   "start": 25,
+   "end": 125,
+   "text": "Ground Floor, Kubera Chambers Opp. Sancheti Hospital Shivajinagar, Pune - 41l 005 Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "test"
+  },
+  {
+   "segment_id": "p792",
+   "start": 11,
+   "end": 27,
+   "text": "+ 91 91586 40360",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p793",
+   "start": 16,
+   "end": 37,
+   "text": "Ashish Mathew Pulloor",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p795",
+   "start": 7,
+   "end": 33,
+   "text": "ashishmp@federalbank.co.in",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p796",
+   "start": 0,
+   "end": 21,
+   "text": "Bajaj Finance Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p798",
+   "start": 0,
+   "end": 52,
+   "text": "Unit no. 1601, B- wing BKC, Mumbai Maharashtra India",
+   "type": "ADDRESS",
+   "split": "test"
+  },
+  {
+   "segment_id": "p799",
+   "start": 11,
+   "end": 27,
+   "text": "+91 20 7157 6403",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p799",
+   "start": 44,
+   "end": 54,
+   "text": "Anand Soni",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p799",
+   "start": 92,
+   "end": 118,
+   "text": "anand.soni@bajajfinserv.in",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p805",
+   "start": 137,
+   "end": 157,
+   "text": "CARE Ratings Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p815",
+   "start": 62,
+   "end": 99,
+   "text": "SEBI Bhavan, Plot No. C4 A, 'G' Block",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p816",
+   "start": 0,
+   "end": 69,
+   "text": "Bandra Kurla Complex, Bandra (E) Mumbai - 400 051, Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p91",
+   "start": 44,
+   "end": 84,
+   "text": "Bhandary Metal Extrusion Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p91",
+   "start": 316,
+   "end": 356,
+   "text": "Bhandary Metal Extrusion Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p91",
+   "start": 362,
+   "end": 395,
+   "text": "KSH International Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p91",
+   "start": 1529,
+   "end": 1554,
+   "text": "KSH International Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p95",
+   "start": 16,
+   "end": 33,
+   "text": "Sarthak Malvadkar",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p95",
+   "start": 88,
+   "end": 105,
+   "text": "+ 91 20 4505 3237",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p96",
+   "start": 8,
+   "end": 39,
+   "text": "cs.connect@kshinternational.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t0_r10c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t0_r11c0p0",
+   "start": 0,
+   "end": 18,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t0_r1c0p0",
+   "start": 0,
+   "end": 92,
+   "text": "11/3, 11/4 and 11/5 Village Birdewadi Chakan Taluka - Khed Pune - 410 501 Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t0_r1c1p0",
+   "start": 0,
+   "end": 97,
+   "text": "201, Tower 2, Montreal Business Centre, Off Pallod Farms, Baner Pune - 411 045 Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t0_r1c2p0",
+   "start": 0,
+   "end": 17,
+   "text": "Sarthak Malvadkar",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t0_r1c3p0",
+   "start": 7,
+   "end": 38,
+   "text": "cs.connect@kshinternational.com",
+   "type": "EMAIL",
+   "split": "test"
+  },
+  {
+   "segment_id": "t0_r1c3p0",
+   "start": 50,
+   "end": 66,
+   "text": "+ 91 20 45053237",
+   "type": "PHONE",
+   "split": "test"
+  },
+  {
+   "segment_id": "t0_r8c0p0",
+   "start": 0,
+   "end": 21,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t0_r9c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Pushpa Kushal Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t10_r18c1p0",
+   "start": 0,
+   "end": 24,
+   "text": "ICICI Securities Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t10_r20c1p0",
+   "start": 84,
+   "end": 104,
+   "text": "CARE Ratings Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t10_r9c1p0",
+   "start": 182,
+   "end": 199,
+   "text": "HDFC Bank Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t11_r14c1p0",
+   "start": 173,
+   "end": 191,
+   "text": "ICICI Bank Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t11_r3c1p0",
+   "start": 0,
+   "end": 32,
+   "text": "Nuvama Wealth Management Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 218,
+   "end": 239,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 329,
+   "end": 348,
+   "text": "Pushpa Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 436,
+   "end": 455,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 546,
+   "end": 564,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t12_r13c1p0",
+   "start": 81,
+   "end": 114,
+   "text": "MUFG Intime India Private Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t12_r13c1p0",
+   "start": 125,
+   "end": 158,
+   "text": "Link Intime India Private Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t12_r16c1p0",
+   "start": 335,
+   "end": 352,
+   "text": "HDFC Bank Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t12_r16c1p0",
+   "start": 357,
+   "end": 375,
+   "text": "ICICI Bank Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t12_r20c1p0",
+   "start": 200,
+   "end": 232,
+   "text": "Nuvama Wealth Management Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t12_r20c1p0",
+   "start": 237,
+   "end": 261,
+   "text": "ICICI Securities Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t12_r3c1p0",
+   "start": 153,
+   "end": 170,
+   "text": "HDFC Bank Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t12_r7c1p0",
+   "start": 0,
+   "end": 33,
+   "text": "MUFG Intime India Private Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t12_r7c1p0",
+   "start": 44,
+   "end": 77,
+   "text": "Link Intime India Private Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t1_r11c0p0",
+   "start": 0,
+   "end": 33,
+   "text": "MUFG Intime India Private Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t1_r11c0p0",
+   "start": 44,
+   "end": 77,
+   "text": "Link Intime India Private Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t1_r11c1p0",
+   "start": 0,
+   "end": 20,
+   "text": "Shanti Gopalkrishnan",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t1_r11c2p0",
+   "start": 11,
+   "end": 26,
+   "text": "+91 81081 14949",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t1_r11c2p0",
+   "start": 35,
+   "end": 72,
+   "text": "kshinternational.ipo@in.mpms.mufg.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t1_r7c1p0",
+   "start": 0,
+   "end": 32,
+   "text": "Nuvama Wealth Management Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t1_r7c2p0",
+   "start": 0,
+   "end": 11,
+   "text": "Lokesh Shah",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t1_r7c2p0",
+   "start": 13,
+   "end": 27,
+   "text": "Soumavo Sarkar",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t1_r7c3p0",
+   "start": 7,
+   "end": 25,
+   "text": "ksh.ipo@nuvama.com",
+   "type": "EMAIL",
+   "split": "test"
+  },
+  {
+   "segment_id": "t1_r7c3p0",
+   "start": 37,
+   "end": 53,
+   "text": "+91 22 4009 4400",
+   "type": "PHONE",
+   "split": "test"
+  },
+  {
+   "segment_id": "t1_r8c1p0",
+   "start": 0,
+   "end": 24,
+   "text": "ICICI Securities Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t1_r8c2p0",
+   "start": 0,
+   "end": 14,
+   "text": "Kishan Rastogi",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t1_r8c2p0",
+   "start": 16,
+   "end": 29,
+   "text": "Abhijit Diwan",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t1_r8c3p0",
+   "start": 7,
+   "end": 30,
+   "text": "ksh@icicisecurities.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t1_r8c3p0",
+   "start": 42,
+   "end": 58,
+   "text": "+91 22 6807 7100",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t23_r10c1p0",
+   "start": 0,
+   "end": 19,
+   "text": "Makalu Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t23_r11c1p0",
+   "start": 0,
+   "end": 18,
+   "text": "Broad Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t23_r12c1p0",
+   "start": 0,
+   "end": 22,
+   "text": "Annapurna Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t23_r13c1p0",
+   "start": 0,
+   "end": 25,
+   "text": "Kanchenjunga Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t23_r16c1p0",
+   "start": 9,
+   "end": 21,
+   "text": "Rajesh Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t23_r3c1p0",
+   "start": 0,
+   "end": 21,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t23_r4c1p0",
+   "start": 0,
+   "end": 19,
+   "text": "Pushpa Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t23_r5c1p0",
+   "start": 0,
+   "end": 19,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t23_r6c1p0",
+   "start": 0,
+   "end": 18,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t23_r7c1p0",
+   "start": 0,
+   "end": 19,
+   "text": "Rakhi Girija Shetty",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t23_r8c1p0",
+   "start": 0,
+   "end": 23,
+   "text": "Dhaulagiri Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t23_r9c1p0",
+   "start": 0,
+   "end": 20,
+   "text": "Everest Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t24_r4c0p0",
+   "start": 0,
+   "end": 21,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t25_r10c0p0",
+   "start": 0,
+   "end": 18,
+   "text": "Broad Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t25_r11c0p0",
+   "start": 0,
+   "end": 22,
+   "text": "Annapurna Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t25_r12c0p0",
+   "start": 0,
+   "end": 25,
+   "text": "Kanchenjunga Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t25_r15c0p0",
+   "start": 9,
+   "end": 21,
+   "text": "Rajesh Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t25_r20c0p0",
+   "start": 0,
+   "end": 17,
+   "text": "Rupal K. Sancheti",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t25_r21c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Salil Ajay Bhargava",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t25_r22c0p0",
+   "start": 7,
+   "end": 17,
+   "text": "Ajay Menon",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t25_r23c0p0",
+   "start": 0,
+   "end": 10,
+   "text": "Ajay Menon",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t25_r24c0p0",
+   "start": 0,
+   "end": 20,
+   "text": "Sunil Nagayya Shetty",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t25_r3c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Pushpa Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t25_r4c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t25_r5c0p0",
+   "start": 0,
+   "end": 18,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t25_r6c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Rakhi Girija Shetty",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t25_r7c0p0",
+   "start": 0,
+   "end": 23,
+   "text": "Dhaulagiri Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t25_r8c0p0",
+   "start": 0,
+   "end": 20,
+   "text": "Everest Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t25_r9c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Makalu Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t2_r13c0p0",
+   "start": 0,
+   "end": 32,
+   "text": "Nuvama Wealth Management Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r13c0p0",
+   "start": 163,
+   "end": 178,
+   "text": "+91 22 40094400",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r13c0p0",
+   "start": 187,
+   "end": 205,
+   "text": "ksh.ipo@nuvama.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r13c0p0",
+   "start": 256,
+   "end": 285,
+   "text": "customerservice.mb@nuvama.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r13c0p0",
+   "start": 302,
+   "end": 313,
+   "text": "Lokesh Shah",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r13c0p0",
+   "start": 315,
+   "end": 329,
+   "text": "Soumavo Sarkar",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r13c1p0",
+   "start": 0,
+   "end": 24,
+   "text": "ICICI Securities Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r13c1p0",
+   "start": 121,
+   "end": 137,
+   "text": "+91 22 6807 7100",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r13c1p0",
+   "start": 146,
+   "end": 169,
+   "text": "ksh@icicisecurities.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r13c1p0",
+   "start": 229,
+   "end": 261,
+   "text": "customercare@icicisecurities.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r13c1p0",
+   "start": 278,
+   "end": 292,
+   "text": "Kishan Rastogi",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r13c1p0",
+   "start": 293,
+   "end": 306,
+   "text": "Abhijit Diwan",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r13c2p0",
+   "start": 0,
+   "end": 33,
+   "text": "MUFG Intime India Private Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t2_r13c2p0",
+   "start": 44,
+   "end": 77,
+   "text": "Link Intime India Private Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t2_r13c2p0",
+   "start": 79,
+   "end": 97,
+   "text": "C-101, Embassy 247",
+   "type": "ADDRESS",
+   "split": "test"
+  },
+  {
+   "segment_id": "t2_r13c2p0",
+   "start": 180,
+   "end": 195,
+   "text": "+91 81081 14949",
+   "type": "PHONE",
+   "split": "test"
+  },
+  {
+   "segment_id": "t2_r13c2p0",
+   "start": 204,
+   "end": 241,
+   "text": "kshinternational.ipo@in.mpms.mufg.com",
+   "type": "EMAIL",
+   "split": "test"
+  },
+  {
+   "segment_id": "t2_r13c2p0",
+   "start": 299,
+   "end": 336,
+   "text": "kshinternational.ipo@in.mpms.mufg.com",
+   "type": "EMAIL",
+   "split": "test"
+  },
+  {
+   "segment_id": "t2_r13c2p0",
+   "start": 353,
+   "end": 373,
+   "text": "Shanti Gopalkrishnan",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t31_r1c1p0",
+   "start": 0,
+   "end": 18,
+   "text": "Kushal Electricals",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t31_r3c1p0",
+   "start": 0,
+   "end": 31,
+   "text": "KSH Distriparks Private Limited",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t32_r1c0p0",
+   "start": 0,
+   "end": 21,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t33_r10c0p0",
+   "start": 0,
+   "end": 25,
+   "text": "Kanchenjunga Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t33_r1c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Pushpa Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t33_r2c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t33_r3c0p0",
+   "start": 0,
+   "end": 18,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t33_r4c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Rakhi Girija Shetty",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t33_r5c0p0",
+   "start": 0,
+   "end": 23,
+   "text": "Dhaulagiri Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t33_r6c0p0",
+   "start": 0,
+   "end": 20,
+   "text": "Everest Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t33_r7c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Makalu Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t33_r8c0p0",
+   "start": 0,
+   "end": 18,
+   "text": "Broad Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t33_r9c0p0",
+   "start": 0,
+   "end": 22,
+   "text": "Annapurna Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t35_r10c0p0",
+   "start": 0,
+   "end": 22,
+   "text": "Annapurna Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t35_r11c0p0",
+   "start": 0,
+   "end": 25,
+   "text": "Kanchenjunga Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t35_r1c0p0",
+   "start": 0,
+   "end": 21,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t35_r2c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Pushpa Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t35_r3c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t35_r4c0p0",
+   "start": 0,
+   "end": 18,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t35_r5c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Rakhi Girija Shetty",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t35_r6c0p0",
+   "start": 0,
+   "end": 23,
+   "text": "Dhaulagiri Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t35_r7c0p0",
+   "start": 0,
+   "end": 20,
+   "text": "Everest Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t35_r8c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Makalu Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t35_r9c0p0",
+   "start": 0,
+   "end": 18,
+   "text": "Broad Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t36_r10c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Makalu Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t36_r11c0p0",
+   "start": 0,
+   "end": 18,
+   "text": "Broad Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r12c0p0",
+   "start": 0,
+   "end": 22,
+   "text": "Annapurna Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r13c0p0",
+   "start": 0,
+   "end": 25,
+   "text": "Kanchenjunga Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r15c0p0",
+   "start": 9,
+   "end": 21,
+   "text": "Rajesh Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t36_r16c0p0",
+   "start": 9,
+   "end": 21,
+   "text": "Rajesh Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r2c0p0",
+   "start": 0,
+   "end": 21,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r3c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Pushpa Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r4c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t36_r5c0p0",
+   "start": 0,
+   "end": 18,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r6c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Rakhi Girija Shetty",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r7c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Rakhi Girija Shetty",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r8c0p0",
+   "start": 0,
+   "end": 23,
+   "text": "Dhaulagiri Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t36_r9c0p0",
+   "start": 0,
+   "end": 20,
+   "text": "Everest Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t37_r1c0p0",
+   "start": 0,
+   "end": 23,
+   "text": "Dhaulagiri Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t37_r1c1p0",
+   "start": 0,
+   "end": 21,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t37_r2c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Makalu Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t37_r2c1p0",
+   "start": 0,
+   "end": 21,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t37_r3c0p0",
+   "start": 0,
+   "end": 20,
+   "text": "Everest Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t37_r3c1p0",
+   "start": 0,
+   "end": 21,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t37_r4c0p0",
+   "start": 0,
+   "end": 25,
+   "text": "Kanchenjunga Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t37_r4c1p0",
+   "start": 0,
+   "end": 19,
+   "text": "Pushpa Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t37_r5c0p0",
+   "start": 0,
+   "end": 22,
+   "text": "Annapurna Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t37_r5c1p0",
+   "start": 0,
+   "end": 19,
+   "text": "Pushpa Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t37_r6c0p0",
+   "start": 0,
+   "end": 18,
+   "text": "Broad Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t37_r6c1p0",
+   "start": 0,
+   "end": 19,
+   "text": "Pushpa Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t3_r1c1p0",
+   "start": 0,
+   "end": 25,
+   "text": "KSH International Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t4_r6c1p0",
+   "start": 129,
+   "end": 172,
+   "text": "CARE Analytics and Advisory Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t4_r6c1p0",
+   "start": 306,
+   "end": 349,
+   "text": "CARE Analytics and Advisory Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r10c3p0",
+   "start": 34,
+   "end": 53,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r10c3p0",
+   "start": 59,
+   "end": 108,
+   "text": "Shubhkamal Leasing and Investment Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r11c3p0",
+   "start": 34,
+   "end": 46,
+   "text": "Rajesh Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r12c3p0",
+   "start": 34,
+   "end": 45,
+   "text": "Rohit Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r13c3p0",
+   "start": 34,
+   "end": 46,
+   "text": "Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r13c3p0",
+   "start": 50,
+   "end": 62,
+   "text": "Rajesh Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r16c3p0",
+   "start": 37,
+   "end": 49,
+   "text": "Kushal Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t53_r16c3p0",
+   "start": 51,
+   "end": 63,
+   "text": "Rajesh Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t53_r16c3p0",
+   "start": 68,
+   "end": 79,
+   "text": "Rohit Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t53_r1c3p0",
+   "start": 34,
+   "end": 46,
+   "text": "Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r1c3p0",
+   "start": 52,
+   "end": 61,
+   "text": "DM Shetty",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r2c3p0",
+   "start": 34,
+   "end": 46,
+   "text": "Kushal Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t53_r2c3p0",
+   "start": 52,
+   "end": 70,
+   "text": "Karunakar Bhandary",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t53_r3c3p0",
+   "start": 34,
+   "end": 46,
+   "text": "Kushal Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t53_r4c3p0",
+   "start": 34,
+   "end": 46,
+   "text": "Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r6c3p0",
+   "start": 34,
+   "end": 53,
+   "text": "Karunakar Hegde HUF",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r7c3p0",
+   "start": 34,
+   "end": 53,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t53_r7c3p0",
+   "start": 59,
+   "end": 77,
+   "text": "Narayana B. Shetty",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t53_r8c3p0",
+   "start": 34,
+   "end": 46,
+   "text": "Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r8c3p0",
+   "start": 52,
+   "end": 101,
+   "text": "Shubhkamal Leasing and Investment Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r9c3p0",
+   "start": 34,
+   "end": 45,
+   "text": "Rohit Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r9c3p0",
+   "start": 51,
+   "end": 66,
+   "text": "Karunakar Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 18,
+   "end": 49,
+   "text": "Waterloo Motors Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 51,
+   "end": 98,
+   "text": "KSH Project Management Services Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 100,
+   "end": 132,
+   "text": "KSH Infra Park 5 Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 134,
+   "end": 167,
+   "text": "KSH Infra Park VI Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 169,
+   "end": 200,
+   "text": "KSH Distriparks Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 202,
+   "end": 242,
+   "text": "KSH Integrated Logistics Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 244,
+   "end": 289,
+   "text": "Kushal Motors and Electricals Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 291,
+   "end": 333,
+   "text": "Waterloo Industrial Park I Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 335,
+   "end": 378,
+   "text": "Waterloo Industrial Park II Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 380,
+   "end": 424,
+   "text": "Waterloo Industrial Park III Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 426,
+   "end": 469,
+   "text": "Waterloo Industrial Park IV Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 471,
+   "end": 513,
+   "text": "Waterloo Industrial Park V Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 515,
+   "end": 558,
+   "text": "Waterloo Industrial Park VI Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 560,
+   "end": 605,
+   "text": "Waterloo Industrial Park VIII Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 607,
+   "end": 650,
+   "text": "Waterloo Industrial Park IX Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 652,
+   "end": 697,
+   "text": "Waterloo Industrial Park IX B Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r10c1p0",
+   "start": 750,
+   "end": 783,
+   "text": "KSH Infra Park IV Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r12c1p0",
+   "start": 69,
+   "end": 93,
+   "text": "Lalit Muljibhai Sarvaiya",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t5_r13c0p0",
+   "start": 24,
+   "end": 41,
+   "text": "CareEdge Research",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r13c1p0",
+   "start": 34,
+   "end": 77,
+   "text": "CARE Analytics and Advisory Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r22c1p0",
+   "start": 0,
+   "end": 21,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r22c1p0",
+   "start": 23,
+   "end": 42,
+   "text": "Pushpa Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r22c1p0",
+   "start": 44,
+   "end": 62,
+   "text": "Broad Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r22c1p0",
+   "start": 67,
+   "end": 90,
+   "text": "Dhaulagiri Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 0,
+   "end": 21,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 23,
+   "end": 42,
+   "text": "Pushpa Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 44,
+   "end": 63,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 65,
+   "end": 83,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 88,
+   "end": 107,
+   "text": "Rakhi Girija Shetty",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 109,
+   "end": 132,
+   "text": "Dhaulagiri Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 134,
+   "end": 154,
+   "text": "Everest Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 156,
+   "end": 175,
+   "text": "Makalu Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 177,
+   "end": 195,
+   "text": "Broad Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 197,
+   "end": 219,
+   "text": "Annapurna Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 221,
+   "end": 246,
+   "text": "Kanchenjunga Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r24c1p0",
+   "start": 251,
+   "end": 294,
+   "text": "Waterloo Industrial Park VI Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r25c1p0",
+   "start": 0,
+   "end": 21,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r25c1p0",
+   "start": 23,
+   "end": 42,
+   "text": "Pushpa Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r25c1p0",
+   "start": 44,
+   "end": 63,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r25c1p0",
+   "start": 68,
+   "end": 86,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r26c1p0",
+   "start": 0,
+   "end": 23,
+   "text": "Dhaulagiri Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r26c1p0",
+   "start": 25,
+   "end": 45,
+   "text": "Everest Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r26c1p0",
+   "start": 47,
+   "end": 66,
+   "text": "Makalu Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r26c1p0",
+   "start": 68,
+   "end": 86,
+   "text": "Broad Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r26c1p0",
+   "start": 88,
+   "end": 110,
+   "text": "Annapurna Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r26c1p0",
+   "start": 116,
+   "end": 141,
+   "text": "Kanchenjunga Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r27c1p0",
+   "start": 0,
+   "end": 19,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r27c1p0",
+   "start": 70,
+   "end": 90,
+   "text": "Everest Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r28c1p0",
+   "start": 0,
+   "end": 19,
+   "text": "Rakhi Girija Shetty",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t5_r28c1p0",
+   "start": 79,
+   "end": 101,
+   "text": "Annapurna Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t5_r2c1p0",
+   "start": 0,
+   "end": 43,
+   "text": "Waterloo Industrial Park VI Private Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t69_r1c1p0",
+   "start": 0,
+   "end": 21,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t69_r2c1p0",
+   "start": 0,
+   "end": 19,
+   "text": "Pushpa Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t69_r3c1p0",
+   "start": 0,
+   "end": 19,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t69_r4c1p0",
+   "start": 0,
+   "end": 18,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t6_r4c1p0",
+   "start": 0,
+   "end": 18,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t6_r4c1p0",
+   "start": 69,
+   "end": 88,
+   "text": "Makalu Family Trust",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t6_r5c1p0",
+   "start": 0,
+   "end": 22,
+   "text": "Sangeeta Ramprasad Rai",
+   "type": "PERSON",
+   "split": "test"
+  },
+  {
+   "segment_id": "t6_r5c1p0",
+   "start": 73,
+   "end": 98,
+   "text": "Kanchenjunga Family Trust",
+   "type": "COMPANY",
+   "split": "test"
+  },
+  {
+   "segment_id": "t70_r1c0p0",
+   "start": 0,
+   "end": 21,
+   "text": "Kushal Subbayya Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t70_r1c2p0",
+   "start": 0,
+   "end": 8,
+   "text": "00135070",
+   "type": "NATIONAL_ID",
+   "split": "test"
+  },
+  {
+   "segment_id": "t70_r1c3p0",
+   "start": 0,
+   "end": 161,
+   "text": "S. no. 245/ 104, Pushpakamal, Deccan Gymkhana Society, lane no. 3 Prabhat Road, opposite PYC basketball court, Deccan Gymkhana, Pune - 411 004 Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t70_r2c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Rajesh Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t70_r2c2p0",
+   "start": 0,
+   "end": 8,
+   "text": "00114193",
+   "type": "NATIONAL_ID",
+   "split": "test"
+  },
+  {
+   "segment_id": "t70_r2c3p0",
+   "start": 0,
+   "end": 103,
+   "text": "12 Buena Monte, NCL co-operative housing society, Panchvati, Pashan, Pune - 411 008, Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t70_r3c0p0",
+   "start": 0,
+   "end": 18,
+   "text": "Rohit Kushal Hegde",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t70_r3c2p0",
+   "start": 0,
+   "end": 8,
+   "text": "00134926",
+   "type": "NATIONAL_ID",
+   "split": "test"
+  },
+  {
+   "segment_id": "t70_r3c3p0",
+   "start": 0,
+   "end": 141,
+   "text": "Pushpakamal Apartment, Flat - 1, S. no. 245/ 104, Prabhat Road Lane no. 3, Shivaji Nagar, Deccan Gymkhana, Pune - 411 004, Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "test"
+  },
+  {
+   "segment_id": "t70_r4c0p0",
+   "start": 0,
+   "end": 19,
+   "text": "Rakhi Girija Shetty",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t70_r4c2p0",
+   "start": 0,
+   "end": 8,
+   "text": "03124510",
+   "type": "NATIONAL_ID",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t70_r4c3p0",
+   "start": 0,
+   "end": 173,
+   "text": "S. no. 245/ 104, Pushpakamal, Deccan Gymkhana Society, lane no. 3 Prabhat Road, opposite PYC basketball court, Erandawane, Deccan Gymkhana, Pune - 411 004 Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t70_r5c0p0",
+   "start": 0,
+   "end": 22,
+   "text": "Dinesh Hirachand Munot",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t70_r5c2p0",
+   "start": 0,
+   "end": 8,
+   "text": "00049801",
+   "type": "NATIONAL_ID",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t70_r5c3p0",
+   "start": 0,
+   "end": 120,
+   "text": "Pratik Bunglow, Senapati Bapat Road, behind Sahara Hotel, Shivajinagar, Model Colony, Pune - 411 016, Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t70_r6c0p0",
+   "start": 0,
+   "end": 18,
+   "text": "Ajay Shriram Patil",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t70_r6c2p0",
+   "start": 0,
+   "end": 8,
+   "text": "01217000",
+   "type": "NATIONAL_ID",
+   "split": "test"
+  },
+  {
+   "segment_id": "t70_r6c3p0",
+   "start": 0,
+   "end": 102,
+   "text": "602, Gopalkrupa Apartment, Bhonde colony, Prabhat Road, Erandawane, Pune - 411 004, Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t70_r7c0p0",
+   "start": 0,
+   "end": 16,
+   "text": "Ram Kumar Tiwari",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t70_r7c2p0",
+   "start": 0,
+   "end": 8,
+   "text": "10938958",
+   "type": "NATIONAL_ID",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t70_r7c3p0",
+   "start": 0,
+   "end": 91,
+   "text": "A-259, JK Road, Minal Residency, Huzur, Govindpura, Bhopal - 462 023, Madhya Pradesh, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t70_r8c0p0",
+   "start": 0,
+   "end": 10,
+   "text": "Indu Jacob",
+   "type": "PERSON",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t70_r8c2p0",
+   "start": 0,
+   "end": 8,
+   "text": "05293084",
+   "type": "NATIONAL_ID",
+   "split": "test"
+  },
+  {
+   "segment_id": "t70_r8c3p0",
+   "start": 0,
+   "end": 74,
+   "text": "A29, Abhimanshree Society, Pashan Road, Pune - 411 008, Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "test"
+  },
+  {
+   "segment_id": "t73_r1c0p0",
+   "start": 0,
+   "end": 21,
+   "text": "Kirtane & Pandit, LLP",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t73_r1c0p0",
+   "start": 164,
+   "end": 195,
+   "text": "parag.pansare@kirtanepandit.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t73_r1c0p0",
+   "start": 207,
+   "end": 224,
+   "text": "+ 91 20 6729 5100",
+   "type": "PHONE",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t73_r2c0p0",
+   "start": 0,
+   "end": 24,
+   "text": "Hingne Tare & Associates",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t73_r2c0p0",
+   "start": 25,
+   "end": 99,
+   "text": "Flat No. 102, Sai Complex Shaniwar Peth, Pune - 411 030 Maharashtra, India",
+   "type": "ADDRESS",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t73_r2c0p0",
+   "start": 108,
+   "end": 128,
+   "text": "hingnetare@gmail.com",
+   "type": "EMAIL",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t9_r6c1p0",
+   "start": 52,
+   "end": 84,
+   "text": "Nuvama Wealth Management Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t9_r6c1p0",
+   "start": 89,
+   "end": 113,
+   "text": "ICICI Securities Limited",
+   "type": "COMPANY",
+   "split": "dev"
+  }
+ ]
+}

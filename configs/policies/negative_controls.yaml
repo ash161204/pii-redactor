@@ -1,0 +1,42 @@
+# Explicit "this is NOT PII" rules, on top of the built-ins in
+# resolution/negative_controls.py.
+#
+# Policy statement (repeated verbatim in the README):
+#   Identifiers that identify a corporate entity, a security, a filing or a
+#   document reference are not treated as PII unless the value independently
+#   satisfies one of the required PII categories.
+#
+# `types` limits a rule to specific categories; omit it to veto all.
+
+rules:
+  - name: page_reference
+    pattern: '\bpage\s+\d{1,4}\b'
+    ignore_case: true
+
+  - name: bid_offer_dates
+    pattern: '\b(?:BID/OFFER|BID/ OFFER)\s+(?:OPENS|CLOSES)\s+ON\b'
+    ignore_case: true
+
+  - name: equity_share_count
+    pattern: '\b\d[\d,]{4,}\s+(?:Equity\s+)?[Ss]hares\b'
+    types: [SSN, CREDIT_CARD, PHONE, NATIONAL_ID]
+
+  - name: face_value
+    pattern: 'face\s+value\s+of\s+₹\s?[\d,.]+'
+    ignore_case: true
+
+  - name: gst_number
+    pattern: '\b\d{2}[A-Z]{5}\d{4}[A-Z]\d[Z][A-Z\d]\b'
+    types: [SSN, CREDIT_CARD, PHONE]
+
+  - name: bank_ifsc
+    pattern: '\b[A-Z]{4}0[A-Z0-9]{6}\b'
+    types: [SSN, CREDIT_CARD, NATIONAL_ID]
+
+  - name: financial_year
+    pattern: '\b(?:Fiscal|FY|Financial\s+Year)\s?\d{2,4}(?:[-/]\d{2,4})?\b'
+    ignore_case: true
+
+  - name: regulation_citation
+    pattern: '\bRegulation\s+\d+[A-Z]?(?:\(\d+\))*'
+    ignore_case: true

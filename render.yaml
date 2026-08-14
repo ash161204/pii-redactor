@@ -1,0 +1,20 @@
+# Render blueprint. See DEPLOYMENT.md for why Render is the recommended target
+# (short version: the spaCy model makes this a stateful ~600 MB container with
+# multi-second cold starts, which rules out the serverless platforms).
+services:
+  - type: web
+    name: pii-redactor
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free             # 512 MB is tight with spaCy loaded; standard is safer
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: PII_PSEUDONYM_SEED
+        generateValue: true    # Render generates and stores a secret value
+      - key: PII_LOG_LEVEL
+        value: INFO
+      - key: PII_ADJUDICATOR_PROVIDER
+        value: "null"          # deterministic, offline, no third-party calls
+      - key: PII_MAX_UPLOAD_MB
+        value: "25"

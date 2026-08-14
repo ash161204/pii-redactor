@@ -1,0 +1,5091 @@
+{
+ "schema_version": "1.0.0",
+ "source_document": "red_herring_prospectus.docx",
+ "source_sha256": "707fb2db94fa243ebe2c755a20436e68a808e61f2a1df4d34317ba34bc4574fe",
+ "policy": "Values that identify a corporate entity, a security, a filing or a document reference. Redacting any of these is a false positive.",
+ "counts": {
+  "total": 635
+ },
+ "negatives": [
+  {
+   "segment_id": "p79",
+   "start": 6,
+   "end": 23,
+   "text": "December 10, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p82",
+   "start": 53,
+   "end": 74,
+   "text": "U28129PN1979PLC141032",
+   "rule": "corporate_identity_number",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p88",
+   "start": 6,
+   "end": 23,
+   "text": "December 10, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p91",
+   "start": 184,
+   "end": 197,
+   "text": "July 30, 1979",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p91",
+   "start": 428,
+   "end": 440,
+   "text": "June 1, 1996",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p91",
+   "start": 484,
+   "end": 497,
+   "text": "June 24, 1996",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p91",
+   "start": 580,
+   "end": 592,
+   "text": "July 4, 1996",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p91",
+   "start": 782,
+   "end": 798,
+   "text": "January 13, 2011",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p91",
+   "start": 862,
+   "end": 877,
+   "text": "August 16, 2011",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p91",
+   "start": 1226,
+   "end": 1242,
+   "text": "October 13, 2011",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p91",
+   "start": 1397,
+   "end": 1414,
+   "text": "December 11, 2024",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p91",
+   "start": 1470,
+   "end": 1487,
+   "text": "December 19, 2024",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p91",
+   "start": 1668,
+   "end": 1684,
+   "text": "January 20, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p91",
+   "start": 1838,
+   "end": 1846,
+   "text": "page 243",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p92",
+   "start": 27,
+   "end": 48,
+   "text": "U28129PN1979PLC141032",
+   "rule": "corporate_identity_number",
+   "split": "test"
+  },
+  {
+   "segment_id": "p96",
+   "start": 50,
+   "end": 74,
+   "text": "www.kshinternational.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p113",
+   "start": 182,
+   "end": 195,
+   "text": "July 30, 1979",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p145",
+   "start": 262,
+   "end": 270,
+   "text": "page 280",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p146",
+   "start": 155,
+   "end": 168,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p146",
+   "start": 193,
+   "end": 207,
+   "text": "March 31, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p146",
+   "start": 209,
+   "end": 223,
+   "text": "March 31, 2024",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p146",
+   "start": 228,
+   "end": 242,
+   "text": "March 31, 2023",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p146",
+   "start": 610,
+   "end": 623,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p146",
+   "start": 649,
+   "end": 663,
+   "text": "March 31, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p146",
+   "start": 665,
+   "end": 679,
+   "text": "March 31, 2024",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p146",
+   "start": 684,
+   "end": 698,
+   "text": "March 31, 2023",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p147",
+   "start": 884,
+   "end": 891,
+   "text": "page 60",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p152",
+   "start": 2414,
+   "end": 2422,
+   "text": "page 380",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p154",
+   "start": 625,
+   "end": 690,
+   "text": "https://kshinternational.com/investor-relations/industry-report/.",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p154",
+   "start": 211,
+   "end": 228,
+   "text": "November 26, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p154",
+   "start": 522,
+   "end": 538,
+   "text": "December 2, 2024",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p154",
+   "start": 758,
+   "end": 775,
+   "text": "November 26, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p155",
+   "start": 1504,
+   "end": 1511,
+   "text": "page 40",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p156",
+   "start": 130,
+   "end": 138,
+   "text": "page 124",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p164",
+   "start": 290,
+   "end": 299,
+   "text": "1,000,000",
+   "rule": "share_count",
+   "split": "test"
+  },
+  {
+   "segment_id": "p164",
+   "start": 327,
+   "end": 340,
+   "text": "1,000,000,000",
+   "rule": "share_count",
+   "split": "test"
+  },
+  {
+   "segment_id": "p164",
+   "start": 369,
+   "end": 386,
+   "text": "1,000,000,000,000",
+   "rule": "share_count",
+   "split": "test"
+  },
+  {
+   "segment_id": "p172",
+   "start": 44,
+   "end": 60,
+   "text": "www.fbil.org.in.",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p172",
+   "start": 65,
+   "end": 86,
+   "text": "www.oanda.com/bvi-en/",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p195",
+   "start": 43,
+   "end": 51,
+   "text": "page 211",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p198",
+   "start": 48,
+   "end": 56,
+   "text": "page 137",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p201",
+   "start": 63,
+   "end": 71,
+   "text": "page 269",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p205",
+   "start": 83,
+   "end": 94,
+   "text": "May 6, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p205",
+   "start": 198,
+   "end": 209,
+   "text": "May 6, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p206",
+   "start": 552,
+   "end": 560,
+   "text": "page 398",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p213",
+   "start": 55,
+   "end": 63,
+   "text": "page 106",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p220",
+   "start": 48,
+   "end": 55,
+   "text": "page 84",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p228",
+   "start": 48,
+   "end": 55,
+   "text": "page 84",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "p230",
+   "start": 88,
+   "end": 101,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p234",
+   "start": 32,
+   "end": 45,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p241",
+   "start": 60,
+   "end": 68,
+   "text": "page 280",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "p252",
+   "start": 79,
+   "end": 87,
+   "text": "page 388",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "p254",
+   "start": 74,
+   "end": 81,
+   "text": "page 28",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "p256",
+   "start": 43,
+   "end": 50,
+   "text": "page 28",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p258",
+   "start": 98,
+   "end": 111,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p261",
+   "start": 102,
+   "end": 110,
+   "text": "page 322",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "p263",
+   "start": 166,
+   "end": 179,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p267",
+   "start": 97,
+   "end": 105,
+   "text": "page 331",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p276",
+   "start": 197,
+   "end": 201,
+   "text": "₹100",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "p276",
+   "start": 222,
+   "end": 224,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "p276",
+   "start": 85,
+   "end": 102,
+   "text": "February 10, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p276",
+   "start": 107,
+   "end": 124,
+   "text": "February 11, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p276",
+   "start": 283,
+   "end": 300,
+   "text": "February 11, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p276",
+   "start": 399,
+   "end": 416,
+   "text": "February 21, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p277",
+   "start": 123,
+   "end": 140,
+   "text": "December 10, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p293",
+   "start": 119,
+   "end": 136,
+   "text": "December 10, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p297",
+   "start": 53,
+   "end": 55,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p302",
+   "start": 152,
+   "end": 159,
+   "text": "page 90",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "p304",
+   "start": 189,
+   "end": 193,
+   "text": "₹100",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p304",
+   "start": 214,
+   "end": 216,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p304",
+   "start": 326,
+   "end": 330,
+   "text": "₹100",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p304",
+   "start": 379,
+   "end": 381,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p304",
+   "start": 299,
+   "end": 308,
+   "text": "4,000,000",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p304",
+   "start": 351,
+   "end": 361,
+   "text": "80,000,000",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p304",
+   "start": 51,
+   "end": 68,
+   "text": "February 10, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p304",
+   "start": 119,
+   "end": 136,
+   "text": "February 11, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p305",
+   "start": 0,
+   "end": 4,
+   "text": "₹100",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "p305",
+   "start": 54,
+   "end": 56,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "p305",
+   "start": 25,
+   "end": 36,
+   "text": "1,13,63,640",
+   "rule": "share_count",
+   "split": "test"
+  },
+  {
+   "segment_id": "p305",
+   "start": 164,
+   "end": 171,
+   "text": "page 85",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "p311",
+   "start": 452,
+   "end": 459,
+   "text": "page 18",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "p312",
+   "start": 420,
+   "end": 434,
+   "text": "March 31, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p312",
+   "start": 436,
+   "end": 450,
+   "text": "March 31, 2024",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p312",
+   "start": 455,
+   "end": 469,
+   "text": "March 31, 2023",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p312",
+   "start": 228,
+   "end": 236,
+   "text": "page 280",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p314",
+   "start": 196,
+   "end": 213,
+   "text": "November 26, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p314",
+   "start": 337,
+   "end": 353,
+   "text": "December 2, 2024",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p314",
+   "start": 1098,
+   "end": 1105,
+   "text": "page 15",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p316",
+   "start": 223,
+   "end": 236,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p324",
+   "start": 67,
+   "end": 81,
+   "text": "March 31, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p324",
+   "start": 83,
+   "end": 97,
+   "text": "March 31, 2024",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p324",
+   "start": 103,
+   "end": 117,
+   "text": "March 31, 2023",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p324",
+   "start": 178,
+   "end": 191,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p324",
+   "start": 630,
+   "end": 644,
+   "text": "March 31, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p325",
+   "start": 172,
+   "end": 180,
+   "text": "page 389",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p328",
+   "start": 228,
+   "end": 241,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p330",
+   "start": 259,
+   "end": 272,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p334",
+   "start": 1000,
+   "end": 1013,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p336",
+   "start": 1445,
+   "end": 1458,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p340",
+   "start": 73,
+   "end": 86,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p346",
+   "start": 108,
+   "end": 121,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p348",
+   "start": 329,
+   "end": 342,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p349",
+   "start": 150,
+   "end": 163,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p355",
+   "start": 543,
+   "end": 556,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p356",
+   "start": 102,
+   "end": 115,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p359",
+   "start": 125,
+   "end": 138,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p361",
+   "start": 907,
+   "end": 915,
+   "text": "page 106",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p365",
+   "start": 2053,
+   "end": 2066,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p366",
+   "start": 1947,
+   "end": 1960,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p366",
+   "start": 425,
+   "end": 433,
+   "text": "page 235",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p368",
+   "start": 134,
+   "end": 148,
+   "text": "March 31, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p369",
+   "start": 27,
+   "end": 43,
+   "text": "₹ 783.77 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p369",
+   "start": 488,
+   "end": 496,
+   "text": "page 114",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p372",
+   "start": 176,
+   "end": 189,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p374",
+   "start": 129,
+   "end": 142,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p376",
+   "start": 892,
+   "end": 905,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p376",
+   "start": 164,
+   "end": 172,
+   "text": "page 233",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p377",
+   "start": 182,
+   "end": 195,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p378",
+   "start": 84,
+   "end": 97,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p381",
+   "start": 908,
+   "end": 921,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p386",
+   "start": 770,
+   "end": 778,
+   "text": "page 378",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p388",
+   "start": 1159,
+   "end": 1172,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p388",
+   "start": 812,
+   "end": 820,
+   "text": "page 393",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p390",
+   "start": 667,
+   "end": 675,
+   "text": "page 394",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p390",
+   "start": 861,
+   "end": 869,
+   "text": "page 395",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p390",
+   "start": 1506,
+   "end": 1514,
+   "text": "page 393",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p393",
+   "start": 870,
+   "end": 877,
+   "text": "page 54",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "p394",
+   "start": 614,
+   "end": 622,
+   "text": "page 114",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p398",
+   "start": 119,
+   "end": 133,
+   "text": "March 31, 1983",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p398",
+   "start": 139,
+   "end": 153,
+   "text": "March 31, 1988",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p399",
+   "start": 56,
+   "end": 70,
+   "text": "March 31, 1985",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p399",
+   "start": 106,
+   "end": 120,
+   "text": "March 31, 2005",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p400",
+   "start": 105,
+   "end": 118,
+   "text": "July 30, 1979",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p401",
+   "start": 190,
+   "end": 202,
+   "text": "July 4, 1996",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p402",
+   "start": 113,
+   "end": 131,
+   "text": "September 26, 1996",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p403",
+   "start": 124,
+   "end": 140,
+   "text": "November 1, 2000",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p404",
+   "start": 120,
+   "end": 138,
+   "text": "September 21, 2000",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p410",
+   "start": 340,
+   "end": 352,
+   "text": "May 21, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p410",
+   "start": 475,
+   "end": 487,
+   "text": "May 21, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p411",
+   "start": 51,
+   "end": 55,
+   "text": "₹100",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p411",
+   "start": 131,
+   "end": 135,
+   "text": "₹100",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p411",
+   "start": 285,
+   "end": 298,
+   "text": "June 29, 1979",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p411",
+   "start": 376,
+   "end": 391,
+   "text": "August 25, 1979",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p412",
+   "start": 102,
+   "end": 115,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p415",
+   "start": 376,
+   "end": 441,
+   "text": "https://kshinternational.com/investor-relations/industry-report/.",
+   "rule": "url",
+   "split": "test"
+  },
+  {
+   "segment_id": "p416",
+   "start": 99,
+   "end": 115,
+   "text": "December 2, 2024",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p419",
+   "start": 508,
+   "end": 516,
+   "text": "page 137",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p419",
+   "start": 701,
+   "end": 708,
+   "text": "page 16",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p425",
+   "start": 76,
+   "end": 89,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p439",
+   "start": 347,
+   "end": 355,
+   "text": "page 388",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p442",
+   "start": 169,
+   "end": 182,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p467",
+   "start": 419,
+   "end": 437,
+   "text": "September 19, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p469",
+   "start": 358,
+   "end": 366,
+   "text": "page 230",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p471",
+   "start": 1268,
+   "end": 1281,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p471",
+   "start": 576,
+   "end": 584,
+   "text": "page 229",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p473",
+   "start": 287,
+   "end": 305,
+   "text": "₹ 5,194.25 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "p473",
+   "start": 6,
+   "end": 22,
+   "text": "October 31, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p473",
+   "start": 360,
+   "end": 368,
+   "text": "page 385",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "p475",
+   "start": 214,
+   "end": 222,
+   "text": "page 245",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p477",
+   "start": 120,
+   "end": 133,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p494",
+   "start": 806,
+   "end": 819,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p500",
+   "start": 722,
+   "end": 735,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p502",
+   "start": 302,
+   "end": 315,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p505",
+   "start": 522,
+   "end": 535,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p507",
+   "start": 6,
+   "end": 19,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p507",
+   "start": 159,
+   "end": 172,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p508",
+   "start": 0,
+   "end": 13,
+   "text": "₹4.49 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "p508",
+   "start": 15,
+   "end": 29,
+   "text": "₹12.62 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "p508",
+   "start": 31,
+   "end": 45,
+   "text": "₹11.22 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "p508",
+   "start": 50,
+   "end": 63,
+   "text": "₹9.31 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "p510",
+   "start": 173,
+   "end": 186,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p513",
+   "start": 104,
+   "end": 121,
+   "text": "December 10, 2024",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p513",
+   "start": 227,
+   "end": 240,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p516",
+   "start": 595,
+   "end": 608,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p516",
+   "start": 987,
+   "end": 1000,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p516",
+   "start": 1253,
+   "end": 1260,
+   "text": "page 36",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "p519",
+   "start": 607,
+   "end": 620,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p521",
+   "start": 246,
+   "end": 260,
+   "text": "August 2, 2023",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p521",
+   "start": 376,
+   "end": 384,
+   "text": "page 236",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "p525",
+   "start": 234,
+   "end": 242,
+   "text": "page 106",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p527",
+   "start": 154,
+   "end": 162,
+   "text": "page 106",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "p530",
+   "start": 191,
+   "end": 199,
+   "text": "page 218",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p536",
+   "start": 1811,
+   "end": 1824,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p538",
+   "start": 81,
+   "end": 97,
+   "text": "₹ 397.59 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p538",
+   "start": 6,
+   "end": 22,
+   "text": "October 31, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p538",
+   "start": 1104,
+   "end": 1112,
+   "text": "page 280",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p542",
+   "start": 652,
+   "end": 665,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p547",
+   "start": 85,
+   "end": 93,
+   "text": "page 235",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "p549",
+   "start": 167,
+   "end": 175,
+   "text": "page 250",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p556",
+   "start": 36,
+   "end": 49,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p559",
+   "start": 659,
+   "end": 673,
+   "text": "March 20, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p560",
+   "start": 17,
+   "end": 33,
+   "text": "February 5, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 1012,
+   "end": 1024,
+   "text": "May 22, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p563",
+   "start": 1071,
+   "end": 1088,
+   "text": "November 27, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p565",
+   "start": 944,
+   "end": 957,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p568",
+   "start": 416,
+   "end": 424,
+   "text": "page 235",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p573",
+   "start": 877,
+   "end": 890,
+   "text": "₹2.94 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "p573",
+   "start": 755,
+   "end": 768,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p573",
+   "start": 894,
+   "end": 910,
+   "text": "January 14, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p575",
+   "start": 6,
+   "end": 19,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p578",
+   "start": 301,
+   "end": 309,
+   "text": "page 322",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "p583",
+   "start": 199,
+   "end": 212,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p585",
+   "start": 265,
+   "end": 272,
+   "text": "page 84",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p587",
+   "start": 1650,
+   "end": 1667,
+   "text": "December 20, 2021",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p587",
+   "start": 2048,
+   "end": 2061,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p589",
+   "start": 726,
+   "end": 734,
+   "text": "page 106",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p594",
+   "start": 123,
+   "end": 131,
+   "text": "page 279",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p597",
+   "start": 374,
+   "end": 382,
+   "text": "page 250",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p604",
+   "start": 83,
+   "end": 94,
+   "text": "May 6, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p604",
+   "start": 182,
+   "end": 193,
+   "text": "May 6, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p604",
+   "start": 354,
+   "end": 365,
+   "text": "May 6, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p604",
+   "start": 500,
+   "end": 512,
+   "text": "May 22, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p604",
+   "start": 517,
+   "end": 533,
+   "text": "December 6, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p607",
+   "start": 568,
+   "end": 576,
+   "text": "page 398",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p608",
+   "start": 749,
+   "end": 757,
+   "text": "page 417",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p609",
+   "start": 718,
+   "end": 731,
+   "text": "₹0.20 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p609",
+   "start": 742,
+   "end": 755,
+   "text": "₹1.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p609",
+   "start": 886,
+   "end": 899,
+   "text": "₹1.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p610",
+   "start": 1670,
+   "end": 1678,
+   "text": "page 420",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "p620",
+   "start": 130,
+   "end": 138,
+   "text": "page 243",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p626",
+   "start": 27,
+   "end": 48,
+   "text": "U28129PN1979PLC141032",
+   "rule": "corporate_identity_number",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p634",
+   "start": 111,
+   "end": 119,
+   "text": "page 250",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p649",
+   "start": 62,
+   "end": 76,
+   "text": "www.nuvama.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p652",
+   "start": 23,
+   "end": 35,
+   "text": "INM000013004",
+   "rule": "sebi_registration_number",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p654",
+   "start": 68,
+   "end": 91,
+   "text": "www.icicisecurities.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p656",
+   "start": 23,
+   "end": 35,
+   "text": "INM000011179",
+   "rule": "sebi_registration_number",
+   "split": "test"
+  },
+  {
+   "segment_id": "p668",
+   "start": 9,
+   "end": 23,
+   "text": "www.nuvama.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p670",
+   "start": 26,
+   "end": 38,
+   "text": "INZ000166136",
+   "rule": "sebi_registration_number",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p672",
+   "start": 68,
+   "end": 91,
+   "text": "www.icicisecurities.com",
+   "rule": "url",
+   "split": "test"
+  },
+  {
+   "segment_id": "p675",
+   "start": 23,
+   "end": 35,
+   "text": "INM000011179",
+   "rule": "sebi_registration_number",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p688",
+   "start": 90,
+   "end": 102,
+   "text": "INR000004058",
+   "rule": "sebi_registration_number",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p688",
+   "start": 9,
+   "end": 29,
+   "text": "www.in.mpms.mufg.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p689",
+   "start": 21,
+   "end": 95,
+   "text": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=10",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p690",
+   "start": 5,
+   "end": 26,
+   "text": "U67190MH1999PTC118368",
+   "rule": "corporate_identity_number",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p695",
+   "start": 159,
+   "end": 175,
+   "text": "www.hdfcbank.com",
+   "rule": "url",
+   "split": "test"
+  },
+  {
+   "segment_id": "p697",
+   "start": 22,
+   "end": 34,
+   "text": "INBI00000063",
+   "rule": "sebi_registration_number",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p698",
+   "start": 5,
+   "end": 26,
+   "text": "L65920MH1994PLC080618",
+   "rule": "corporate_identity_number",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p702",
+   "start": 141,
+   "end": 158,
+   "text": "www.icicibank.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p703",
+   "start": 22,
+   "end": 34,
+   "text": "INBI00000004",
+   "rule": "sebi_registration_number",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p704",
+   "start": 5,
+   "end": 26,
+   "text": "L65190GJ1994PLC021012",
+   "rule": "corporate_identity_number",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p709",
+   "start": 159,
+   "end": 175,
+   "text": "www.hdfcbank.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p711",
+   "start": 22,
+   "end": 34,
+   "text": "INBI00000063",
+   "rule": "sebi_registration_number",
+   "split": "test"
+  },
+  {
+   "segment_id": "p712",
+   "start": 5,
+   "end": 26,
+   "text": "L65920MH1994PLC080618",
+   "rule": "corporate_identity_number",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p716",
+   "start": 141,
+   "end": 158,
+   "text": "www.icicibank.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p717",
+   "start": 22,
+   "end": 34,
+   "text": "INBI00000004",
+   "rule": "sebi_registration_number",
+   "split": "test"
+  },
+  {
+   "segment_id": "p718",
+   "start": 5,
+   "end": 26,
+   "text": "L65190GJ1994PLC021012",
+   "rule": "corporate_identity_number",
+   "split": "test"
+  },
+  {
+   "segment_id": "p723",
+   "start": 159,
+   "end": 175,
+   "text": "www.hdfcbank.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p725",
+   "start": 22,
+   "end": 34,
+   "text": "INBI00000063",
+   "rule": "sebi_registration_number",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p726",
+   "start": 5,
+   "end": 26,
+   "text": "L65920MH1994PLC080618",
+   "rule": "corporate_identity_number",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p729",
+   "start": 72,
+   "end": 140,
+   "text": "http://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p729",
+   "start": 469,
+   "end": 551,
+   "text": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=34",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p731",
+   "start": 376,
+   "end": 458,
+   "text": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=40",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p731",
+   "start": 463,
+   "end": 545,
+   "text": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=43",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p732",
+   "start": 324,
+   "end": 395,
+   "text": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes&intmId=35",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p732",
+   "start": 649,
+   "end": 720,
+   "text": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes&intmId=35",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p734",
+   "start": 355,
+   "end": 371,
+   "text": "www.bseindia.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p734",
+   "start": 376,
+   "end": 392,
+   "text": "www.nseindia.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p736",
+   "start": 210,
+   "end": 266,
+   "text": "www.bseindia.com/Static/Markets/PublicIssues/RtaDp.aspx?",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p736",
+   "start": 271,
+   "end": 338,
+   "text": "www.nseindia.com/products/content/equities/ipos/asba_procedures.htm",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p738",
+   "start": 196,
+   "end": 251,
+   "text": "https://www.bseindia.com/Static/PublicIssues/RtaDp.aspx",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p739",
+   "start": 0,
+   "end": 75,
+   "text": "https://www.nseindia.com/products/content/equities/ipos/asba_procedures.htm",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p742",
+   "start": 51,
+   "end": 68,
+   "text": "November 27, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p742",
+   "start": 484,
+   "end": 500,
+   "text": "October 18, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p742",
+   "start": 686,
+   "end": 703,
+   "text": "November 27, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p743",
+   "start": 47,
+   "end": 64,
+   "text": "November 27, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p744",
+   "start": 47,
+   "end": 64,
+   "text": "December 10, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "p753",
+   "start": 26,
+   "end": 42,
+   "text": "105215W/ W100057",
+   "rule": "audit_firm_registration",
+   "split": "test"
+  },
+  {
+   "segment_id": "p764",
+   "start": 9,
+   "end": 46,
+   "text": "http://commercialbanking.citibank.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p770",
+   "start": 66,
+   "end": 87,
+   "text": "www.eximbankindia.in/",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p774",
+   "start": 67,
+   "end": 84,
+   "text": "www.indusind.com/",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p778",
+   "start": 65,
+   "end": 82,
+   "text": "www.icicibank.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p783",
+   "start": 68,
+   "end": 84,
+   "text": "www.hdfcbank.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p789",
+   "start": 68,
+   "end": 81,
+   "text": "www.sbi.co.in",
+   "rule": "url",
+   "split": "test"
+  },
+  {
+   "segment_id": "p794",
+   "start": 9,
+   "end": 30,
+   "text": "www.federalbank.co.in",
+   "rule": "url",
+   "split": "test"
+  },
+  {
+   "segment_id": "p799",
+   "start": 64,
+   "end": 84,
+   "text": "www.bajajfinance.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p805",
+   "start": 39,
+   "end": 56,
+   "text": "₹1,000.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p805",
+   "start": 396,
+   "end": 404,
+   "text": "page 106",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p813",
+   "start": 103,
+   "end": 131,
+   "text": "https://siportal.sebi.gov.in",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p820",
+   "start": 1052,
+   "end": 1060,
+   "text": "page 420",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p821",
+   "start": 586,
+   "end": 599,
+   "text": "₹0.50 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "p839",
+   "start": 4,
+   "end": 6,
+   "text": "₹,",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p842",
+   "start": 226,
+   "end": 234,
+   "text": "page 244",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p843",
+   "start": 102,
+   "end": 113,
+   "text": "May 6, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p843",
+   "start": 232,
+   "end": 243,
+   "text": "May 6, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p843",
+   "start": 404,
+   "end": 415,
+   "text": "May 6, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p843",
+   "start": 550,
+   "end": 562,
+   "text": "May 22, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "p843",
+   "start": 567,
+   "end": 583,
+   "text": "December 6, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t0_r1c4p0",
+   "start": 0,
+   "end": 21,
+   "text": "www.kshinternational.",
+   "rule": "url",
+   "split": "test"
+  },
+  {
+   "segment_id": "t0_r5c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t0_r5c1p0",
+   "start": 67,
+   "end": 84,
+   "text": "₹4,200.00 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t0_r5c2p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t0_r5c2p0",
+   "start": 67,
+   "end": 84,
+   "text": "₹2,900.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t0_r5c3p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t0_r5c3p0",
+   "start": 67,
+   "end": 84,
+   "text": "₹7,100.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t0_r5c4p0",
+   "start": 291,
+   "end": 299,
+   "text": "page 398",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "t0_r5c4p0",
+   "start": 458,
+   "end": 466,
+   "text": "page 417",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "t0_r7c3p0",
+   "start": 71,
+   "end": 73,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t0_r12c0p0",
+   "start": 121,
+   "end": 138,
+   "text": "December 10, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t0_r12c0p0",
+   "start": 302,
+   "end": 309,
+   "text": "page 26",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t0_r14c0p0",
+   "start": 164,
+   "end": 166,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t0_r14c0p0",
+   "start": 504,
+   "end": 512,
+   "text": "page 124",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t1_r0c0p0",
+   "start": 181,
+   "end": 188,
+   "text": "page 28",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t1_r13c1p0",
+   "start": 8,
+   "end": 25,
+   "text": "December 15, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t1_r13c3p0",
+   "start": 9,
+   "end": 26,
+   "text": "December 16, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t1_r13c5p0",
+   "start": 10,
+   "end": 27,
+   "text": "December 18, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 68,
+   "end": 70,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 279,
+   "end": 288,
+   "text": "₹7,100.00",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 380,
+   "end": 382,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 406,
+   "end": 415,
+   "text": "₹4,200.00",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 553,
+   "end": 562,
+   "text": "₹2,900.00",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 624,
+   "end": 626,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 675,
+   "end": 684,
+   "text": "₹1,528.00",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 735,
+   "end": 737,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 784,
+   "end": 791,
+   "text": "₹422.00",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 842,
+   "end": 844,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 891,
+   "end": 898,
+   "text": "₹475.00",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 952,
+   "end": 954,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 1000,
+   "end": 1007,
+   "text": "₹475.00",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 1121,
+   "end": 1123,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r1c0p0",
+   "start": 1324,
+   "end": 1326,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 2181,
+   "end": 2194,
+   "text": "₹0.20 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 2205,
+   "end": 2218,
+   "text": "₹1.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 2350,
+   "end": 2363,
+   "text": "₹1.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r3c0p0",
+   "start": 3490,
+   "end": 3498,
+   "text": "page 420",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r5c0p0",
+   "start": 161,
+   "end": 163,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r5c0p0",
+   "start": 501,
+   "end": 509,
+   "text": "page 124",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r7c0p0",
+   "start": 690,
+   "end": 697,
+   "text": "page 28",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r11c0p0",
+   "start": 249,
+   "end": 263,
+   "text": "August 4, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r11c0p0",
+   "start": 759,
+   "end": 767,
+   "text": "page 465",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r13c0p0",
+   "start": 356,
+   "end": 368,
+   "text": "INM000013004",
+   "rule": "sebi_registration_number",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r13c0p0",
+   "start": 215,
+   "end": 229,
+   "text": "www.nuvama.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r13c1p0",
+   "start": 333,
+   "end": 345,
+   "text": "INM000011179",
+   "rule": "sebi_registration_number",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r13c1p0",
+   "start": 179,
+   "end": 202,
+   "text": "www.icicisecurities.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r13c2p0",
+   "start": 400,
+   "end": 412,
+   "text": "INR000004058",
+   "rule": "sebi_registration_number",
+   "split": "test"
+  },
+  {
+   "segment_id": "t2_r13c2p0",
+   "start": 251,
+   "end": 271,
+   "text": "www.in.mpms.mufg.com",
+   "rule": "url",
+   "split": "test"
+  },
+  {
+   "segment_id": "t2_r15c1p0",
+   "start": 8,
+   "end": 25,
+   "text": "December 15, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t2_r15c3p0",
+   "start": 9,
+   "end": 26,
+   "text": "December 16, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t2_r15c5p0",
+   "start": 10,
+   "end": 27,
+   "text": "December 18, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t4_r2c1p0",
+   "start": 115,
+   "end": 123,
+   "text": "page 257",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t4_r4c1p0",
+   "start": 105,
+   "end": 113,
+   "text": "page 250",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "t4_r5c1p0",
+   "start": 97,
+   "end": 99,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t4_r5c1p0",
+   "start": 144,
+   "end": 146,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t4_r5c1p0",
+   "start": 26,
+   "end": 43,
+   "text": "February 21, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t4_r5c1p0",
+   "start": 178,
+   "end": 195,
+   "text": "February 10, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t4_r5c1p0",
+   "start": 298,
+   "end": 305,
+   "text": "page 85",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "t4_r6c1p0",
+   "start": 456,
+   "end": 520,
+   "text": "https://kshinternational.com/investor-relations/industry-report/",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t4_r6c1p0",
+   "start": 87,
+   "end": 104,
+   "text": "November 26, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t4_r6c1p0",
+   "start": 271,
+   "end": 287,
+   "text": "December 2, 2024",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t4_r7c1p0",
+   "start": 147,
+   "end": 155,
+   "text": "page 250",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t4_r8c1p0",
+   "start": 161,
+   "end": 169,
+   "text": "page 266",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t4_r9c1p0",
+   "start": 156,
+   "end": 164,
+   "text": "page 266",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r3c1p0",
+   "start": 145,
+   "end": 153,
+   "text": "page 257",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r4c1p0",
+   "start": 96,
+   "end": 104,
+   "text": "page 250",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r5c1p0",
+   "start": 50,
+   "end": 52,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r6c1p0",
+   "start": 102,
+   "end": 110,
+   "text": "page 250",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "t5_r7c1p0",
+   "start": 155,
+   "end": 166,
+   "text": "May 6, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r9c1p0",
+   "start": 191,
+   "end": 199,
+   "text": "page 396",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r11c1p0",
+   "start": 122,
+   "end": 130,
+   "text": "page 250",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r12c1p0",
+   "start": 122,
+   "end": 130,
+   "text": "M-140388",
+   "rule": "membership_number",
+   "split": "test"
+  },
+  {
+   "segment_id": "t5_r15c1p0",
+   "start": 115,
+   "end": 123,
+   "text": "page 250",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "t5_r16c1p0",
+   "start": 243,
+   "end": 251,
+   "text": "page 266",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r17c1p0",
+   "start": 136,
+   "end": 144,
+   "text": "page 250",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t5_r18c1p0",
+   "start": 35,
+   "end": 47,
+   "text": "May 17, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t5_r20c1p0",
+   "start": 118,
+   "end": 126,
+   "text": "page 257",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "t5_r21c1p0",
+   "start": 115,
+   "end": 123,
+   "text": "page 250",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "t5_r23c1p0",
+   "start": 209,
+   "end": 217,
+   "text": "page 269",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t6_r2c1p0",
+   "start": 154,
+   "end": 167,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t6_r2c1p0",
+   "start": 192,
+   "end": 206,
+   "text": "March 31, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t6_r2c1p0",
+   "start": 208,
+   "end": 222,
+   "text": "March 31, 2024",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t6_r2c1p0",
+   "start": 227,
+   "end": 241,
+   "text": "March 31, 2023",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t6_r2c1p0",
+   "start": 609,
+   "end": 622,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t6_r2c1p0",
+   "start": 648,
+   "end": 662,
+   "text": "March 31, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t6_r2c1p0",
+   "start": 664,
+   "end": 678,
+   "text": "March 31, 2024",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t6_r2c1p0",
+   "start": 683,
+   "end": 697,
+   "text": "March 31, 2023",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t6_r3c1p0",
+   "start": 129,
+   "end": 137,
+   "text": "page 257",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t6_r6c1p0",
+   "start": 188,
+   "end": 192,
+   "text": "₹100",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t6_r6c1p0",
+   "start": 213,
+   "end": 215,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t6_r6c1p0",
+   "start": 68,
+   "end": 85,
+   "text": "February 10, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t6_r6c1p0",
+   "start": 90,
+   "end": 107,
+   "text": "February 11, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t6_r7c1p0",
+   "start": 174,
+   "end": 182,
+   "text": "page 266",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t6_r9c1p0",
+   "start": 140,
+   "end": 148,
+   "text": "page 257",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "t6_r14c1p0",
+   "start": 137,
+   "end": 145,
+   "text": "page 250",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t7_r6c1p0",
+   "start": 196,
+   "end": 208,
+   "text": "₹100 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t8_r10c1p0",
+   "start": 122,
+   "end": 130,
+   "text": "page 420",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t8_r14c1p0",
+   "start": 35,
+   "end": 37,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t8_r14c1p0",
+   "start": 98,
+   "end": 100,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t8_r15c1p0",
+   "start": 150,
+   "end": 167,
+   "text": "December 18, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t8_r16c1p0",
+   "start": 149,
+   "end": 166,
+   "text": "December 16, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t9_r7c1p0",
+   "start": 377,
+   "end": 393,
+   "text": "www.bseindia.com",
+   "rule": "url",
+   "split": "test"
+  },
+  {
+   "segment_id": "t9_r7c1p0",
+   "start": 398,
+   "end": 414,
+   "text": "www.nseindia.com",
+   "rule": "url",
+   "split": "test"
+  },
+  {
+   "segment_id": "t9_r10c1p0",
+   "start": 16,
+   "end": 32,
+   "text": "December 9, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t9_r12c1p0",
+   "start": 464,
+   "end": 480,
+   "text": "www.bseindia.com",
+   "rule": "url",
+   "split": "test"
+  },
+  {
+   "segment_id": "t9_r12c1p0",
+   "start": 485,
+   "end": 501,
+   "text": "www.nseindia.com",
+   "rule": "url",
+   "split": "test"
+  },
+  {
+   "segment_id": "t9_r12c1p0",
+   "start": 211,
+   "end": 228,
+   "text": "November 10, 2015",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t9_r15c1p0",
+   "start": 320,
+   "end": 336,
+   "text": "www.bseindia.com",
+   "rule": "url",
+   "split": "test"
+  },
+  {
+   "segment_id": "t9_r15c1p0",
+   "start": 341,
+   "end": 357,
+   "text": "www.nseindia.com",
+   "rule": "url",
+   "split": "test"
+  },
+  {
+   "segment_id": "t10_r2c1p0",
+   "start": 287,
+   "end": 303,
+   "text": "www.bseindia.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t10_r2c1p0",
+   "start": 308,
+   "end": 324,
+   "text": "www.nseindia.com",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t10_r3c1p0",
+   "start": 118,
+   "end": 179,
+   "text": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognised=yes",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t10_r5c1p0",
+   "start": 39,
+   "end": 51,
+   "text": "May 22, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t10_r13c1p0",
+   "start": 60,
+   "end": 62,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t10_r13c1p0",
+   "start": 174,
+   "end": 191,
+   "text": "₹4,200.00 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t10_r13c1p0",
+   "start": 229,
+   "end": 236,
+   "text": "page 67",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "t10_r15c1p0",
+   "start": 161,
+   "end": 175,
+   "text": "March 17, 2020",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t10_r21c1p0",
+   "start": 20,
+   "end": 36,
+   "text": "December 6, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t10_r22c1p0",
+   "start": 106,
+   "end": 108,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t10_r24c1p0",
+   "start": 230,
+   "end": 238,
+   "text": "page 107",
+   "rule": "page_reference",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t10_r26c1p0",
+   "start": 120,
+   "end": 133,
+   "text": "₹0.20 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t10_r27c1p0",
+   "start": 111,
+   "end": 113,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t10_r27c1p0",
+   "start": 290,
+   "end": 303,
+   "text": "₹0.20 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t10_r27c1p0",
+   "start": 314,
+   "end": 327,
+   "text": "₹1.00 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t11_r1c1p0",
+   "start": 35,
+   "end": 48,
+   "text": "₹1.00 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t11_r4c1p0",
+   "start": 72,
+   "end": 74,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t11_r4c1p0",
+   "start": 173,
+   "end": 190,
+   "text": "₹7,100.00 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t11_r4c1p0",
+   "start": 269,
+   "end": 271,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t11_r4c1p0",
+   "start": 295,
+   "end": 312,
+   "text": "₹4,200.00 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t11_r4c1p0",
+   "start": 376,
+   "end": 378,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t11_r4c1p0",
+   "start": 399,
+   "end": 416,
+   "text": "₹2,900.00 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t11_r5c1p0",
+   "start": 20,
+   "end": 32,
+   "text": "May 22, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 86,
+   "end": 88,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 112,
+   "end": 129,
+   "text": "₹2,900.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 207,
+   "end": 209,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 258,
+   "end": 275,
+   "text": "₹1,528.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 318,
+   "end": 320,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 367,
+   "end": 382,
+   "text": "₹422.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 425,
+   "end": 427,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 474,
+   "end": 489,
+   "text": "₹475.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 535,
+   "end": 537,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t11_r6c1p0",
+   "start": 583,
+   "end": 598,
+   "text": "₹475.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t11_r8c1p0",
+   "start": 285,
+   "end": 293,
+   "text": "page 106",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "t11_r9c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t11_r9c1p0",
+   "start": 64,
+   "end": 81,
+   "text": "₹2,900.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t11_r16c1p0",
+   "start": 160,
+   "end": 162,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t12_r1c1p0",
+   "start": 34,
+   "end": 51,
+   "text": "December 10, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t12_r1c1p0",
+   "start": 363,
+   "end": 380,
+   "text": "December 16, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t12_r4c1p0",
+   "start": 237,
+   "end": 252,
+   "text": "October 4, 2012",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t12_r6c1p0",
+   "start": 20,
+   "end": 32,
+   "text": "May 22, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t12_r8c1p0",
+   "start": 83,
+   "end": 96,
+   "text": "₹0.20 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t12_r9c1p0",
+   "start": 111,
+   "end": 113,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t12_r12c1p0",
+   "start": 161,
+   "end": 235,
+   "text": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=34",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t12_r12c1p0",
+   "start": 239,
+   "end": 313,
+   "text": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=35",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t12_r12c1p0",
+   "start": 500,
+   "end": 574,
+   "text": "www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=40",
+   "rule": "url",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t12_r14c1p0",
+   "start": 20,
+   "end": 36,
+   "text": "December 6, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t12_r19c1p0",
+   "start": 16,
+   "end": 32,
+   "text": "December 9, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t13_r6c1p0",
+   "start": 180,
+   "end": 193,
+   "text": "₹0.50 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t13_r6c1p0",
+   "start": 360,
+   "end": 373,
+   "text": "₹0.50 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t13_r7c1p0",
+   "start": 58,
+   "end": 71,
+   "text": "July 26, 2019",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t13_r7c1p0",
+   "start": 158,
+   "end": 169,
+   "text": "May 7, 2024",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t13_r7c1p0",
+   "start": 489,
+   "end": 503,
+   "text": "August 3, 2022",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t13_r7c1p0",
+   "start": 574,
+   "end": 588,
+   "text": "August 3, 2022",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t13_r7c1p0",
+   "start": 662,
+   "end": 675,
+   "text": "June 11, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t15_r12c1p0",
+   "start": 28,
+   "end": 43,
+   "text": "August 16, 2024",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t15_r12c1p0",
+   "start": 201,
+   "end": 216,
+   "text": "August 16, 2024",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t15_r13c1p0",
+   "start": 29,
+   "end": 45,
+   "text": "February 1, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t15_r46c1p0",
+   "start": 284,
+   "end": 299,
+   "text": "October 3, 2003",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t16_r18c1p0",
+   "start": 107,
+   "end": 124,
+   "text": "November 11, 2024",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t16_r22c1p0",
+   "start": 80,
+   "end": 93,
+   "text": "June 23, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t20_r1c1p0",
+   "start": 0,
+   "end": 13,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t20_r1c2p0",
+   "start": 0,
+   "end": 14,
+   "text": "March 31, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t20_r1c3p0",
+   "start": 0,
+   "end": 14,
+   "text": "March 31, 2024",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t20_r1c4p0",
+   "start": 0,
+   "end": 14,
+   "text": "March 31, 2023",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t21_r0c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t21_r0c1p0",
+   "start": 157,
+   "end": 174,
+   "text": "₹7,100.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t21_r2c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t21_r2c1p0",
+   "start": 67,
+   "end": 84,
+   "text": "₹4,200.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t21_r3c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t21_r3c1p0",
+   "start": 67,
+   "end": 84,
+   "text": "₹2,900.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t23_r1c2p0",
+   "start": 38,
+   "end": 40,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t23_r1c4p0",
+   "start": 38,
+   "end": 40,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t23_r3c2p0",
+   "start": 0,
+   "end": 10,
+   "text": "26,704,570",
+   "rule": "share_count",
+   "split": "test"
+  },
+  {
+   "segment_id": "t23_r4c2p0",
+   "start": 0,
+   "end": 9,
+   "text": "7,386,270",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t23_r5c2p0",
+   "start": 0,
+   "end": 10,
+   "text": "10,907,771",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t23_r6c2p0",
+   "start": 0,
+   "end": 10,
+   "text": "10,907,771",
+   "rule": "share_count",
+   "split": "test"
+  },
+  {
+   "segment_id": "t23_r14c1p0",
+   "start": 0,
+   "end": 10,
+   "text": "55,906,542",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t23_r19c1p0",
+   "start": 0,
+   "end": 10,
+   "text": "55,906,742",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t24_r1c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t24_r2c3p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t24_r2c5p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t24_r4c1p0",
+   "start": 0,
+   "end": 10,
+   "text": "26,704,570",
+   "rule": "share_count",
+   "split": "test"
+  },
+  {
+   "segment_id": "t25_r1c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t25_r2c3p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t25_r2c5p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t25_r3c1p0",
+   "start": 0,
+   "end": 9,
+   "text": "7,386,270",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t25_r4c1p0",
+   "start": 0,
+   "end": 10,
+   "text": "10,907,771",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t25_r5c1p0",
+   "start": 0,
+   "end": 10,
+   "text": "10,907,771",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t25_r13c1p0",
+   "start": 0,
+   "end": 10,
+   "text": "55,906,542",
+   "rule": "share_count",
+   "split": "test"
+  },
+  {
+   "segment_id": "t25_r19c1p0",
+   "start": 0,
+   "end": 8,
+   "text": "8,51,563",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t25_r26c1p0",
+   "start": 0,
+   "end": 11,
+   "text": "5,68,18,200",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t26_r0c1p0",
+   "start": 43,
+   "end": 56,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t26_r8c0p0",
+   "start": 44,
+   "end": 46,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t27_r0c1p0",
+   "start": 43,
+   "end": 56,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t29_r1c1p0",
+   "start": 223,
+   "end": 236,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t29_r2c1p0",
+   "start": 228,
+   "end": 241,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t29_r4c1p0",
+   "start": 150,
+   "end": 163,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t29_r5c1p0",
+   "start": 102,
+   "end": 115,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t29_r10c1p0",
+   "start": 182,
+   "end": 195,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t30_r0c1p0",
+   "start": 13,
+   "end": 26,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t31_r0c3p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t32_r0c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t32_r1c1p0",
+   "start": 0,
+   "end": 10,
+   "text": "26,437,554",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t33_r0c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t33_r1c1p0",
+   "start": 0,
+   "end": 9,
+   "text": "7,312,437",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t33_r2c1p0",
+   "start": 0,
+   "end": 10,
+   "text": "11,249,865",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t33_r3c1p0",
+   "start": 0,
+   "end": 10,
+   "text": "11,249,865",
+   "rule": "share_count",
+   "split": "test"
+  },
+  {
+   "segment_id": "t34_r0c3p0",
+   "start": 61,
+   "end": 63,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t35_r0c1p0",
+   "start": 46,
+   "end": 48,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t35_r0c2p0",
+   "start": 48,
+   "end": 50,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t35_r1c1p0",
+   "start": 0,
+   "end": 10,
+   "text": "26,704,570",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t35_r2c1p0",
+   "start": 0,
+   "end": 9,
+   "text": "7,386,270",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t35_r3c1p0",
+   "start": 0,
+   "end": 10,
+   "text": "10,907,771",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t35_r4c1p0",
+   "start": 0,
+   "end": 10,
+   "text": "10,907,771",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r2c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "February 21, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r2c2p0",
+   "start": 0,
+   "end": 10,
+   "text": "21,363,680",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r3c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "February 21, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t36_r3c2p0",
+   "start": 0,
+   "end": 9,
+   "text": "5,909,040",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r4c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "February 21, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r4c2p0",
+   "start": 0,
+   "end": 9,
+   "text": "9,090,800",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r5c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "February 21, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r5c2p0",
+   "start": 0,
+   "end": 9,
+   "text": "9,090,800",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r6c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "December 17, 2024",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r7c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "February 21, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t36_r8c1p0",
+   "start": 0,
+   "end": 11,
+   "text": "May 7, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r9c1p0",
+   "start": 0,
+   "end": 11,
+   "text": "May 7, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r10c1p0",
+   "start": 0,
+   "end": 11,
+   "text": "May 7, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r11c1p0",
+   "start": 0,
+   "end": 11,
+   "text": "May 8, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r12c1p0",
+   "start": 0,
+   "end": 11,
+   "text": "May 8, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r13c1p0",
+   "start": 0,
+   "end": 11,
+   "text": "May 7, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r15c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "December 17, 2024",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r16c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "February 21, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t36_r17c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "December 17, 2024",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t36_r18c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "February 21, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t37_r0c2p0",
+   "start": 31,
+   "end": 33,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t37_r1c3p0",
+   "start": 0,
+   "end": 11,
+   "text": "May 7, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t37_r2c3p0",
+   "start": 0,
+   "end": 11,
+   "text": "May 7, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t37_r3c3p0",
+   "start": 0,
+   "end": 11,
+   "text": "May 7, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t37_r4c3p0",
+   "start": 0,
+   "end": 11,
+   "text": "May 7, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t37_r5c3p0",
+   "start": 0,
+   "end": 11,
+   "text": "May 8, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t37_r6c3p0",
+   "start": 0,
+   "end": 11,
+   "text": "May 8, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t38_r0c1p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t39_r0c1p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t40_r0c2p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t41_r0c2p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t42_r0c1p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t43_r0c1p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t44_r0c1p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t45_r0c1p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t46_r0c1p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t47_r0c1p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t48_r0c1p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t49_r0c1p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t50_r0c1p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t51_r0c1p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t53_r1c1p0",
+   "start": 0,
+   "end": 18,
+   "text": "September 30, 1981",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r2c1p0",
+   "start": 0,
+   "end": 14,
+   "text": "August 6, 1982",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r3c1p0",
+   "start": 0,
+   "end": 16,
+   "text": "December 9, 1983",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r4c1p0",
+   "start": 0,
+   "end": 14,
+   "text": "March 28, 1987",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r5c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "February 25, 1993",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r6c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "September 7, 1998",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r7c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "September 7, 1998",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r8c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "December 28, 1998",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r9c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "December 28, 1998",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r10c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "December 28, 1998",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r11c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "November 29, 2001",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r12c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "November 29, 2001",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r13c1p0",
+   "start": 0,
+   "end": 14,
+   "text": "April 20, 2002",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t53_r15c1p0",
+   "start": 0,
+   "end": 17,
+   "text": "February 20, 2015",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t53_r16c1p0",
+   "start": 0,
+   "end": 14,
+   "text": "March 29, 2016",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t54_r0c1p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t56_r0c2p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t58_r0c1p0",
+   "start": 43,
+   "end": 56,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t59_r0c1p0",
+   "start": 43,
+   "end": 56,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t60_r0c1p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t61_r0c1p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t61_r1c2p0",
+   "start": 0,
+   "end": 14,
+   "text": "March 31, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t61_r1c3p0",
+   "start": 0,
+   "end": 14,
+   "text": "March 31, 2024",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t61_r1c4p0",
+   "start": 0,
+   "end": 14,
+   "text": "March 31, 2023",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t62_r1c0p0",
+   "start": 0,
+   "end": 17,
+   "text": "December 10, 2024",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t62_r4c0p0",
+   "start": 0,
+   "end": 17,
+   "text": "December 18, 2023",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t62_r8c0p0",
+   "start": 0,
+   "end": 17,
+   "text": "November 30, 2022",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t63_r0c1p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t64_r0c1p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t65_r0c0p0",
+   "start": 25,
+   "end": 38,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t66_r1c0p0",
+   "start": 31,
+   "end": 44,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t66_r2c0p0",
+   "start": 27,
+   "end": 41,
+   "text": "March 31, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t66_r3c0p0",
+   "start": 27,
+   "end": 41,
+   "text": "March 31, 2024",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t66_r4c0p0",
+   "start": 27,
+   "end": 41,
+   "text": "March 31, 2023",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t67_r0c1p0",
+   "start": 13,
+   "end": 26,
+   "text": "June 30, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t68_r0c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t68_r0c1p0",
+   "start": 68,
+   "end": 85,
+   "text": "₹7,100.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t68_r2c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t68_r2c1p0",
+   "start": 68,
+   "end": 85,
+   "text": "₹4,200.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t68_r3c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t68_r3c1p0",
+   "start": 68,
+   "end": 85,
+   "text": "₹2,900.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t68_r5c1p0",
+   "start": 49,
+   "end": 51,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t68_r7c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t68_r8c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t68_r10c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t68_r11c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t68_r12c1p0",
+   "start": 49,
+   "end": 51,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t68_r14c0p0",
+   "start": 88,
+   "end": 101,
+   "text": "₹0.20 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t68_r14c0p0",
+   "start": 112,
+   "end": 125,
+   "text": "₹1.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t68_r14c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t68_r15c0p0",
+   "start": 89,
+   "end": 102,
+   "text": "₹1.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t68_r15c1p0",
+   "start": 41,
+   "end": 43,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t68_r16c1p0",
+   "start": 49,
+   "end": 51,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t68_r18c1p0",
+   "start": 42,
+   "end": 44,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t68_r18c1p0",
+   "start": 0,
+   "end": 10,
+   "text": "56,818,200",
+   "rule": "share_count",
+   "split": "test"
+  },
+  {
+   "segment_id": "t68_r19c1p0",
+   "start": 35,
+   "end": 37,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t68_r20c1p0",
+   "start": 30,
+   "end": 38,
+   "text": "page 106",
+   "rule": "page_reference",
+   "split": "test"
+  },
+  {
+   "segment_id": "t69_r1c3p0",
+   "start": 6,
+   "end": 23,
+   "text": "₹1,528.00 million",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t69_r1c4p0",
+   "start": 0,
+   "end": 16,
+   "text": "December 6, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t69_r2c3p0",
+   "start": 6,
+   "end": 21,
+   "text": "₹422.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t69_r2c4p0",
+   "start": 0,
+   "end": 16,
+   "text": "December 6, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t69_r3c3p0",
+   "start": 6,
+   "end": 21,
+   "text": "₹475.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t69_r3c4p0",
+   "start": 0,
+   "end": 16,
+   "text": "December 6, 2025",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t69_r4c3p0",
+   "start": 6,
+   "end": 21,
+   "text": "₹475.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t69_r4c4p0",
+   "start": 0,
+   "end": 16,
+   "text": "December 6, 2025",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t73_r1c0p0",
+   "start": 251,
+   "end": 267,
+   "text": "105215W/ W100057",
+   "rule": "audit_firm_registration",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t73_r1c1p0",
+   "start": 0,
+   "end": 18,
+   "text": "September 30, 2024",
+   "rule": "non_birth_date",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t73_r2c0p0",
+   "start": 155,
+   "end": 162,
+   "text": "116417W",
+   "rule": "audit_firm_registration",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t73_r2c1p0",
+   "start": 0,
+   "end": 18,
+   "text": "September 30, 2024",
+   "rule": "non_birth_date",
+   "split": "test"
+  },
+  {
+   "segment_id": "t74_r0c1p0",
+   "start": 52,
+   "end": 54,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  },
+  {
+   "segment_id": "t75_r3c1p0",
+   "start": 42,
+   "end": 44,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t75_r3c1p0",
+   "start": 0,
+   "end": 10,
+   "text": "80,000,000",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t75_r3c2p0",
+   "start": 0,
+   "end": 11,
+   "text": "400,000,000",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t75_r5c1p0",
+   "start": 42,
+   "end": 44,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t75_r5c1p0",
+   "start": 0,
+   "end": 10,
+   "text": "56,818,200",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t75_r5c2p0",
+   "start": 0,
+   "end": 11,
+   "text": "284,091,000",
+   "rule": "share_count",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t75_r7c1p0",
+   "start": 50,
+   "end": 52,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t75_r7c1p0",
+   "start": 76,
+   "end": 93,
+   "text": "₹7,100.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t75_r9c1p0",
+   "start": 56,
+   "end": 58,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t75_r9c1p0",
+   "start": 82,
+   "end": 99,
+   "text": "₹4,200.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t75_r10c1p0",
+   "start": 59,
+   "end": 61,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t75_r10c1p0",
+   "start": 85,
+   "end": 102,
+   "text": "₹2,900.00 million",
+   "rule": "monetary_amount",
+   "split": "dev"
+  },
+  {
+   "segment_id": "t75_r12c1p0",
+   "start": 35,
+   "end": 37,
+   "text": "₹5",
+   "rule": "monetary_amount",
+   "split": "test"
+  }
+ ]
+}

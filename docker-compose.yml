@@ -1,0 +1,18 @@
+services:
+  redactor:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      # Override for real use. The default seed is public, which means the
+      # pseudonym mapping is reproducible by anyone reading this repository.
+      PII_PSEUDONYM_SEED: "${PII_PSEUDONYM_SEED:-local-dev-seed}"
+      PII_LOG_LEVEL: "${PII_LOG_LEVEL:-INFO}"
+      PII_ADJUDICATOR_PROVIDER: "null"
+    volumes:
+      # Mount only for local CLI use; the service itself persists nothing.
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=4)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3

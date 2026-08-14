@@ -1,0 +1,3790 @@
+{
+  "schema_version": "1.1.0",
+  "run_id": "e9c10085ae23",
+  "created_at": "2026-08-14T04:40:12.367622Z",
+  "source_file": "C:\\Redaction Project\\pii-redactor\\pii-redactor\\data\\input\\red_herring_prospectus.docx",
+  "source_sha256": "707fb2db94fa243ebe2c755a20436e68a808e61f2a1df4d34317ba34bc4574fe",
+  "output_file": "C:\\Redaction Project\\pii-redactor\\pii-redactor\\submission\\redacted_red_herring_prospectus.docx",
+  "config_fingerprint": "e482ceb9a77c881c",
+  "pseudonym_seed_fingerprint": "a4ee71dbcece7713",
+  "document_stats": {
+    "segments": 3844,
+    "characters": 325320,
+    "table_cells": 3074
+  },
+  "entities": [
+    {
+      "entity_id": "COMPANY_001",
+      "type": "COMPANY",
+      "source_hash": "blake2b:ce257e81737c76d487ab3361",
+      "surface_form_count": 1,
+      "replacement": "Contoso Bank",
+      "occurrences": 4,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_002",
+      "type": "COMPANY",
+      "source_hash": "blake2b:781504f54bdeea770e5276c2",
+      "surface_form_count": 3,
+      "replacement": "Thornhill Private Limited",
+      "occurrences": 7,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_003",
+      "type": "COMPANY",
+      "source_hash": "blake2b:4dc5643b536764a7ff271341",
+      "surface_form_count": 1,
+      "replacement": "Zephyr Group",
+      "occurrences": 36,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_004",
+      "type": "COMPANY",
+      "source_hash": "blake2b:86193ab2ab6349e47cf6c743",
+      "surface_form_count": 1,
+      "replacement": "Alpine Private Limited",
+      "occurrences": 3,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_005",
+      "type": "COMPANY",
+      "source_hash": "blake2b:c9a2e3ddaafa0f60a54ed01b",
+      "surface_form_count": 1,
+      "replacement": "Westmoor Holdings",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_006",
+      "type": "COMPANY",
+      "source_hash": "blake2b:3e73aa97a60dfe56c91d8281",
+      "surface_form_count": 1,
+      "replacement": "Yellowstone Technologies",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_007",
+      "type": "COMPANY",
+      "source_hash": "blake2b:2ca092974edb589c33b872f8",
+      "surface_form_count": 1,
+      "replacement": "Vantage Point Industries",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_008",
+      "type": "COMPANY",
+      "source_hash": "blake2b:dbeeff9d3be055d6006f7345",
+      "surface_form_count": 1,
+      "replacement": "Meridian Industries",
+      "occurrences": 6,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_009",
+      "type": "COMPANY",
+      "source_hash": "blake2b:20fc65a20b1e8dd3e0d1fc90",
+      "surface_form_count": 2,
+      "replacement": "Tailspin Private Limited",
+      "occurrences": 6,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_010",
+      "type": "COMPANY",
+      "source_hash": "blake2b:5c61b769dafbdf4ec83c5d41",
+      "surface_form_count": 1,
+      "replacement": "Cascade Limited",
+      "occurrences": 7,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_011",
+      "type": "COMPANY",
+      "source_hash": "blake2b:9f5906ebf0aa8e0c456c8fbd",
+      "surface_form_count": 2,
+      "replacement": "Contoso Family Trust",
+      "occurrences": 12,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_012",
+      "type": "COMPANY",
+      "source_hash": "blake2b:3f29349205dba27d36c1e02b",
+      "surface_form_count": 2,
+      "replacement": "Lakeshore Family Trust",
+      "occurrences": 11,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_013",
+      "type": "COMPANY",
+      "source_hash": "blake2b:f709ed00b9e1ee80aca4231d",
+      "surface_form_count": 2,
+      "replacement": "Maplewood Family Trust",
+      "occurrences": 11,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_014",
+      "type": "COMPANY",
+      "source_hash": "blake2b:76d39862233d95873417c09d",
+      "surface_form_count": 2,
+      "replacement": "Harbourline Family Trust",
+      "occurrences": 12,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_015",
+      "type": "COMPANY",
+      "source_hash": "blake2b:b6a937ce060a31f439db043d",
+      "surface_form_count": 2,
+      "replacement": "Riverbend Family Trust",
+      "occurrences": 11,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_016",
+      "type": "COMPANY",
+      "source_hash": "blake2b:082dc38b55fb6d016bc316dc",
+      "surface_form_count": 2,
+      "replacement": "Oakhaven Family Trust",
+      "occurrences": 10,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_017",
+      "type": "COMPANY",
+      "source_hash": "blake2b:dba6303eb8458f218c2d8b26",
+      "surface_form_count": 2,
+      "replacement": "Vantage Point Private Limited",
+      "occurrences": 7,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_018",
+      "type": "COMPANY",
+      "source_hash": "blake2b:1800ceb7b3cc83d7f741ffe2",
+      "surface_form_count": 4,
+      "replacement": "Westmoor Partners",
+      "occurrences": 44,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_019",
+      "type": "COMPANY",
+      "source_hash": "blake2b:4efcec47a2fd817b7bebc1b7",
+      "surface_form_count": 1,
+      "replacement": "Meridian Private Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_020",
+      "type": "COMPANY",
+      "source_hash": "blake2b:e4626af8e11794faa504c7ea",
+      "surface_form_count": 1,
+      "replacement": "Northgate Technologies",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_021",
+      "type": "COMPANY",
+      "source_hash": "blake2b:2019d30a1b9ad7734d504c87",
+      "surface_form_count": 4,
+      "replacement": "Alpine Group",
+      "occurrences": 187,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_022",
+      "type": "COMPANY",
+      "source_hash": "blake2b:96348f930931cf6545ea4746",
+      "surface_form_count": 1,
+      "replacement": "Riverbend Solutions",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_023",
+      "type": "COMPANY",
+      "source_hash": "blake2b:ccfa6d67f85bce5ec96031d3",
+      "surface_form_count": 1,
+      "replacement": "Umbercrest Solutions",
+      "occurrences": 3,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_024",
+      "type": "COMPANY",
+      "source_hash": "blake2b:84e851cd076731edd16eb2ec",
+      "surface_form_count": 1,
+      "replacement": "Yellowstone Ventures",
+      "occurrences": 3,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_025",
+      "type": "COMPANY",
+      "source_hash": "blake2b:09b0c12d9b0dc50ff36acf00",
+      "surface_form_count": 2,
+      "replacement": "Oakhaven LLP",
+      "occurrences": 6,
+      "confidence": 0.8
+    },
+    {
+      "entity_id": "COMPANY_026",
+      "type": "COMPANY",
+      "source_hash": "blake2b:419b808f8eb95fbaa045a72b",
+      "surface_form_count": 2,
+      "replacement": "Vantage Point Enterprises",
+      "occurrences": 13,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_027",
+      "type": "COMPANY",
+      "source_hash": "blake2b:a2a83170fe763a0c68aa0aa2",
+      "surface_form_count": 2,
+      "replacement": "Northgate Solutions",
+      "occurrences": 4,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_028",
+      "type": "COMPANY",
+      "source_hash": "blake2b:7620ff9fba6aaf0cab9213ad",
+      "surface_form_count": 1,
+      "replacement": "Yellowstone Enterprises",
+      "occurrences": 1,
+      "confidence": 0.8
+    },
+    {
+      "entity_id": "COMPANY_029",
+      "type": "COMPANY",
+      "source_hash": "blake2b:e0ddbaea0608ce4de2688ac2",
+      "surface_form_count": 1,
+      "replacement": "Fabrikam Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_030",
+      "type": "COMPANY",
+      "source_hash": "blake2b:3d82b15c8ca4c9c14aa96ae3",
+      "surface_form_count": 1,
+      "replacement": "Proseware Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_031",
+      "type": "COMPANY",
+      "source_hash": "blake2b:e9a1392a526f524fcd89e315",
+      "surface_form_count": 1,
+      "replacement": "Woodgrove Limited",
+      "occurrences": 1,
+      "confidence": 0.8
+    },
+    {
+      "entity_id": "COMPANY_032",
+      "type": "COMPANY",
+      "source_hash": "blake2b:e7edfada79e5667697323291",
+      "surface_form_count": 1,
+      "replacement": "Litware Partners",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_033",
+      "type": "COMPANY",
+      "source_hash": "blake2b:e017fe82a1f99463ceb2718d",
+      "surface_form_count": 1,
+      "replacement": "Stonegate Private Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_034",
+      "type": "COMPANY",
+      "source_hash": "blake2b:967524df997e173ba09ac5d6",
+      "surface_form_count": 1,
+      "replacement": "Cascade Industries",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_035",
+      "type": "COMPANY",
+      "source_hash": "blake2b:154d5918a1663bb53a8596d8",
+      "surface_form_count": 1,
+      "replacement": "Wingtip Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_036",
+      "type": "COMPANY",
+      "source_hash": "blake2b:45ebb85ffd581279b8081ae5",
+      "surface_form_count": 1,
+      "replacement": "Northwind Industries",
+      "occurrences": 1,
+      "confidence": 0.86
+    },
+    {
+      "entity_id": "COMPANY_037",
+      "type": "COMPANY",
+      "source_hash": "blake2b:3ff440849128ab557b4c899b",
+      "surface_form_count": 1,
+      "replacement": "Northwind Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_038",
+      "type": "COMPANY",
+      "source_hash": "blake2b:2024c52f48187186aaf48091",
+      "surface_form_count": 1,
+      "replacement": "Adventure Works Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_039",
+      "type": "COMPANY",
+      "source_hash": "blake2b:04d7d2860f12d04b8484308e",
+      "surface_form_count": 1,
+      "replacement": "Woodgrove Associates",
+      "occurrences": 1,
+      "confidence": 0.86
+    },
+    {
+      "entity_id": "COMPANY_040",
+      "type": "COMPANY",
+      "source_hash": "blake2b:7f241fc094f62a97f4c7db89",
+      "surface_form_count": 1,
+      "replacement": "Adventure Works Private Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_041",
+      "type": "COMPANY",
+      "source_hash": "blake2b:75a5e450e99c2d4342ea105a",
+      "surface_form_count": 1,
+      "replacement": "Contoso Technologies",
+      "occurrences": 1,
+      "confidence": 0.8
+    },
+    {
+      "entity_id": "COMPANY_042",
+      "type": "COMPANY",
+      "source_hash": "blake2b:a733d565786d708cb4c6dc25",
+      "surface_form_count": 1,
+      "replacement": "Zephyr Industries",
+      "occurrences": 20,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_043",
+      "type": "COMPANY",
+      "source_hash": "blake2b:5489d388d030b9498d0ec52f",
+      "surface_form_count": 1,
+      "replacement": "Litware Holdings",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_044",
+      "type": "COMPANY",
+      "source_hash": "blake2b:df5113ad1580ebc99367e4f2",
+      "surface_form_count": 2,
+      "replacement": "Ironwood Industries",
+      "occurrences": 4,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_045",
+      "type": "COMPANY",
+      "source_hash": "blake2b:4274704baf9adcad467005a4",
+      "surface_form_count": 1,
+      "replacement": "Summit Ridge LLP",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_046",
+      "type": "COMPANY",
+      "source_hash": "blake2b:c9fe0250f32e0651d59e1a89",
+      "surface_form_count": 1,
+      "replacement": "Woodgrove Partners",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_047",
+      "type": "COMPANY",
+      "source_hash": "blake2b:32bc90eaf00ba1047940d668",
+      "surface_form_count": 1,
+      "replacement": "Aurora Field Holdings",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_048",
+      "type": "COMPANY",
+      "source_hash": "blake2b:42fcdd4de64603b3c8d523ae",
+      "surface_form_count": 2,
+      "replacement": "Brightwater Enterprises",
+      "occurrences": 3,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_049",
+      "type": "COMPANY",
+      "source_hash": "blake2b:65c29c513b204ad33478226b",
+      "surface_form_count": 1,
+      "replacement": "Northgate Ventures",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_050",
+      "type": "COMPANY",
+      "source_hash": "blake2b:4fef23f50e5c03698781f0c3",
+      "surface_form_count": 2,
+      "replacement": "Silverbrook Limited",
+      "occurrences": 3,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_051",
+      "type": "COMPANY",
+      "source_hash": "blake2b:d861d0c39ed74402dabbbca8",
+      "surface_form_count": 1,
+      "replacement": "Riverbend Ventures",
+      "occurrences": 3,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_052",
+      "type": "COMPANY",
+      "source_hash": "blake2b:27f01f46b653dff7276b9489",
+      "surface_form_count": 3,
+      "replacement": "Lakeshore Private Limited",
+      "occurrences": 6,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_053",
+      "type": "COMPANY",
+      "source_hash": "blake2b:ce049363233be8761604777c",
+      "surface_form_count": 2,
+      "replacement": "Contoso Ventures",
+      "occurrences": 18,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_054",
+      "type": "COMPANY",
+      "source_hash": "blake2b:55d482cc2fe4743ed2295916",
+      "surface_form_count": 1,
+      "replacement": "Tailspin Technologies",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_055",
+      "type": "COMPANY",
+      "source_hash": "blake2b:751433a248c55a67d46ed43f",
+      "surface_form_count": 1,
+      "replacement": "Cascade Private Limited",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_056",
+      "type": "COMPANY",
+      "source_hash": "blake2b:951039b244f4f2dbe5811267",
+      "surface_form_count": 1,
+      "replacement": "Oakhaven Private Limited",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_057",
+      "type": "COMPANY",
+      "source_hash": "blake2b:d5f1db257b5f688530d96e01",
+      "surface_form_count": 1,
+      "replacement": "Aurora Field Private Limited",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_058",
+      "type": "COMPANY",
+      "source_hash": "blake2b:a8fe89b087dd595860dee612",
+      "surface_form_count": 1,
+      "replacement": "Woodgrove Private Limited",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_059",
+      "type": "COMPANY",
+      "source_hash": "blake2b:6d165e94ce0b9a51f3d8e7d3",
+      "surface_form_count": 1,
+      "replacement": "Pinecrest Private Limited",
+      "occurrences": 3,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_060",
+      "type": "COMPANY",
+      "source_hash": "blake2b:fd2d5ca4ec50b0c8996f1bac",
+      "surface_form_count": 1,
+      "replacement": "Contoso Private Limited",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_061",
+      "type": "COMPANY",
+      "source_hash": "blake2b:d530dc7be5094b213f9bb702",
+      "surface_form_count": 1,
+      "replacement": "Clearpoint Private Limited",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_062",
+      "type": "COMPANY",
+      "source_hash": "blake2b:f387687d09bb92008b625340",
+      "surface_form_count": 1,
+      "replacement": "Ironwood Private Limited",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_063",
+      "type": "COMPANY",
+      "source_hash": "blake2b:d4bffc34516a46c765882a7a",
+      "surface_form_count": 1,
+      "replacement": "Maplewood Private Limited",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_064",
+      "type": "COMPANY",
+      "source_hash": "blake2b:73480f83c0f86d367b86007c",
+      "surface_form_count": 1,
+      "replacement": "Proseware Private Limited",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_065",
+      "type": "COMPANY",
+      "source_hash": "blake2b:8daa126704f2f2a99e4b3570",
+      "surface_form_count": 1,
+      "replacement": "Quarryside Private Limited",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_066",
+      "type": "COMPANY",
+      "source_hash": "blake2b:fe75786fc7c6b14eb5d52660",
+      "surface_form_count": 1,
+      "replacement": "Greenfield Private Limited",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_067",
+      "type": "COMPANY",
+      "source_hash": "blake2b:2af6f9dc47ce50ab2384e712",
+      "surface_form_count": 1,
+      "replacement": "Kingsbridge Private Limited",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_068",
+      "type": "COMPANY",
+      "source_hash": "blake2b:82b33dd49f118274780d8128",
+      "surface_form_count": 1,
+      "replacement": "Litware Private Limited",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_069",
+      "type": "COMPANY",
+      "source_hash": "blake2b:66fc48408b7771a1b8a9369c",
+      "surface_form_count": 1,
+      "replacement": "Westmoor Private Limited",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_070",
+      "type": "COMPANY",
+      "source_hash": "blake2b:3d91e08d470319494058dd82",
+      "surface_form_count": 1,
+      "replacement": "Fabrikam Private Limited",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_071",
+      "type": "COMPANY",
+      "source_hash": "blake2b:321eed1c1f61167a6962c9cc",
+      "surface_form_count": 1,
+      "replacement": "Riverbend Private Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_072",
+      "type": "COMPANY",
+      "source_hash": "blake2b:85e65733ebf8182eb47a2c1d",
+      "surface_form_count": 1,
+      "replacement": "Oakhaven Partners",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_073",
+      "type": "COMPANY",
+      "source_hash": "blake2b:ac01c504d2d7075cab7abfcf",
+      "surface_form_count": 1,
+      "replacement": "Quarryside Bank",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_074",
+      "type": "COMPANY",
+      "source_hash": "blake2b:d62c9bc166bfb4dd91ceed6f",
+      "surface_form_count": 1,
+      "replacement": "Greenfield Holdings",
+      "occurrences": 1,
+      "confidence": 0.8
+    },
+    {
+      "entity_id": "COMPANY_075",
+      "type": "COMPANY",
+      "source_hash": "blake2b:c0e811a0c8f41fb4ead2b274",
+      "surface_form_count": 2,
+      "replacement": "Vantage Point Limited",
+      "occurrences": 3,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_076",
+      "type": "COMPANY",
+      "source_hash": "blake2b:530c9f2863175839e96e8739",
+      "surface_form_count": 2,
+      "replacement": "Kingsbridge Limited",
+      "occurrences": 4,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_077",
+      "type": "COMPANY",
+      "source_hash": "blake2b:c9b155083146deb6cb292d68",
+      "surface_form_count": 1,
+      "replacement": "Clearpoint Industries",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_078",
+      "type": "COMPANY",
+      "source_hash": "blake2b:43aa2f4434f9d5ce3bc83693",
+      "surface_form_count": 1,
+      "replacement": "Fabrikam Group",
+      "occurrences": 11,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_079",
+      "type": "COMPANY",
+      "source_hash": "blake2b:2325a9788a93c443a10fd867",
+      "surface_form_count": 1,
+      "replacement": "Vantage Point Solutions",
+      "occurrences": 10,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_080",
+      "type": "COMPANY",
+      "source_hash": "blake2b:90559c7766a083ef98207448",
+      "surface_form_count": 1,
+      "replacement": "Tailspin Ventures",
+      "occurrences": 12,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_081",
+      "type": "COMPANY",
+      "source_hash": "blake2b:4550b8aa724a81037e2d2b60",
+      "surface_form_count": 1,
+      "replacement": "Riverbend Technologies",
+      "occurrences": 12,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_082",
+      "type": "COMPANY",
+      "source_hash": "blake2b:9b10dfa9da054d311daed75e",
+      "surface_form_count": 1,
+      "replacement": "Greenfield Limited",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_083",
+      "type": "COMPANY",
+      "source_hash": "blake2b:b89f2bf144649bda4114a505",
+      "surface_form_count": 2,
+      "replacement": "Oakhaven Industries",
+      "occurrences": 12,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_084",
+      "type": "COMPANY",
+      "source_hash": "blake2b:ba33452d4284d0f0d369cc9b",
+      "surface_form_count": 1,
+      "replacement": "Summit Ridge Group",
+      "occurrences": 3,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_085",
+      "type": "COMPANY",
+      "source_hash": "blake2b:7a84cdc4d1e6cc09412b3397",
+      "surface_form_count": 1,
+      "replacement": "Greenfield Solutions",
+      "occurrences": 15,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_086",
+      "type": "COMPANY",
+      "source_hash": "blake2b:7bd2e434bc1bc263242b4687",
+      "surface_form_count": 1,
+      "replacement": "Ironwood Limited",
+      "occurrences": 8,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_087",
+      "type": "COMPANY",
+      "source_hash": "blake2b:e51615df31f86ba847d989f9",
+      "surface_form_count": 1,
+      "replacement": "Aurora Field Group",
+      "occurrences": 2,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_088",
+      "type": "COMPANY",
+      "source_hash": "blake2b:602cc10940deccad8f599a4c",
+      "surface_form_count": 2,
+      "replacement": "Clearpoint Solutions",
+      "occurrences": 5,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_089",
+      "type": "COMPANY",
+      "source_hash": "blake2b:2a88541691cddcf127fe2b9c",
+      "surface_form_count": 1,
+      "replacement": "Umbercrest Limited",
+      "occurrences": 6,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_090",
+      "type": "COMPANY",
+      "source_hash": "blake2b:39f2b51f490969fa1c61d14f",
+      "surface_form_count": 1,
+      "replacement": "Harbourline Private Limited",
+      "occurrences": 4,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_091",
+      "type": "COMPANY",
+      "source_hash": "blake2b:14c5cfa837214ebff1becec0",
+      "surface_form_count": 1,
+      "replacement": "Wingtip Private Limited",
+      "occurrences": 4,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_092",
+      "type": "COMPANY",
+      "source_hash": "blake2b:dbfa29365d4466014d038e1b",
+      "surface_form_count": 1,
+      "replacement": "Aurora Field Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_093",
+      "type": "COMPANY",
+      "source_hash": "blake2b:4426bebcb7b36a57d010265a",
+      "surface_form_count": 1,
+      "replacement": "Riverbend Limited",
+      "occurrences": 9,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_094",
+      "type": "COMPANY",
+      "source_hash": "blake2b:b32baafea619628a72caab60",
+      "surface_form_count": 2,
+      "replacement": "Clearpoint Limited",
+      "occurrences": 6,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_095",
+      "type": "COMPANY",
+      "source_hash": "blake2b:a0df405f318e3a6634d07a03",
+      "surface_form_count": 1,
+      "replacement": "Greenfield Enterprises",
+      "occurrences": 2,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_096",
+      "type": "COMPANY",
+      "source_hash": "blake2b:c4b323ef2cc1fa58d885672d",
+      "surface_form_count": 1,
+      "replacement": "Meridian Ventures",
+      "occurrences": 8,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_097",
+      "type": "COMPANY",
+      "source_hash": "blake2b:56c580e6ae7bc8ecc6df0049",
+      "surface_form_count": 1,
+      "replacement": "Vantage Point Technologies",
+      "occurrences": 5,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_098",
+      "type": "COMPANY",
+      "source_hash": "blake2b:e7718420aeccf9600c0b0c5e",
+      "surface_form_count": 1,
+      "replacement": "Vantage Point Holdings",
+      "occurrences": 15,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_099",
+      "type": "COMPANY",
+      "source_hash": "blake2b:a4fe2f61ac81bc6f914f7fc8",
+      "surface_form_count": 1,
+      "replacement": "Harbourline LLP",
+      "occurrences": 1,
+      "confidence": 0.8
+    },
+    {
+      "entity_id": "COMPANY_100",
+      "type": "COMPANY",
+      "source_hash": "blake2b:b7006103624692a2e2304f65",
+      "surface_form_count": 1,
+      "replacement": "Northgate N.A.",
+      "occurrences": 1,
+      "confidence": 0.86
+    },
+    {
+      "entity_id": "COMPANY_101",
+      "type": "COMPANY",
+      "source_hash": "blake2b:2710dee23df5866409850e84",
+      "surface_form_count": 1,
+      "replacement": "Ironwood Ventures",
+      "occurrences": 1,
+      "confidence": 0.8
+    },
+    {
+      "entity_id": "COMPANY_102",
+      "type": "COMPANY",
+      "source_hash": "blake2b:c18e631763c0e498879bb64b",
+      "surface_form_count": 1,
+      "replacement": "Alpine Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_103",
+      "type": "COMPANY",
+      "source_hash": "blake2b:d2c84785dcc47c8309eabc29",
+      "surface_form_count": 1,
+      "replacement": "Kingsbridge Industries",
+      "occurrences": 1,
+      "confidence": 0.8
+    },
+    {
+      "entity_id": "COMPANY_104",
+      "type": "COMPANY",
+      "source_hash": "blake2b:f9f2fc7cc4658483ab882a70",
+      "surface_form_count": 1,
+      "replacement": "Alpine Ventures",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_105",
+      "type": "COMPANY",
+      "source_hash": "blake2b:afc9c2e46dddb27090f2dfeb",
+      "surface_form_count": 1,
+      "replacement": "Summit Ridge Ventures",
+      "occurrences": 1,
+      "confidence": 0.8
+    },
+    {
+      "entity_id": "COMPANY_106",
+      "type": "COMPANY",
+      "source_hash": "blake2b:555920e4e27d73a7b7a4ffb0",
+      "surface_form_count": 1,
+      "replacement": "Stonegate Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_107",
+      "type": "COMPANY",
+      "source_hash": "blake2b:eb1ece3e47469fc6e7bf2a5a",
+      "surface_form_count": 1,
+      "replacement": "Northwind Holdings",
+      "occurrences": 1,
+      "confidence": 0.8
+    },
+    {
+      "entity_id": "COMPANY_108",
+      "type": "COMPANY",
+      "source_hash": "blake2b:1c4090413793b7201a08f2a1",
+      "surface_form_count": 3,
+      "replacement": "Northwind Partners",
+      "occurrences": 7,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_109",
+      "type": "COMPANY",
+      "source_hash": "blake2b:49c8575d32bad2e4e078cb54",
+      "surface_form_count": 2,
+      "replacement": "Zephyr Enterprises",
+      "occurrences": 3,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_110",
+      "type": "COMPANY",
+      "source_hash": "blake2b:fd9ab591102efb2d0baf70e8",
+      "surface_form_count": 1,
+      "replacement": "Blue Yonder Enterprises",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_111",
+      "type": "COMPANY",
+      "source_hash": "blake2b:c9ac7b66da697abc8987106f",
+      "surface_form_count": 2,
+      "replacement": "Greenfield Technologies",
+      "occurrences": 3,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_112",
+      "type": "COMPANY",
+      "source_hash": "blake2b:650b1f0c3e3cccbfec6c9d94",
+      "surface_form_count": 1,
+      "replacement": "Blue Yonder Limited",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_113",
+      "type": "COMPANY",
+      "source_hash": "blake2b:69a56eebec5b31bd8a8c1f7a",
+      "surface_form_count": 1,
+      "replacement": "Zephyr Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_114",
+      "type": "COMPANY",
+      "source_hash": "blake2b:38cd5627751ee8d242c9f243",
+      "surface_form_count": 1,
+      "replacement": "Westmoor Limited",
+      "occurrences": 2,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_115",
+      "type": "COMPANY",
+      "source_hash": "blake2b:55566ab048d6370991769f2b",
+      "surface_form_count": 1,
+      "replacement": "Lakeshore Limited",
+      "occurrences": 4,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_116",
+      "type": "COMPANY",
+      "source_hash": "blake2b:0bcfe02632dddfcb4ccc045f",
+      "surface_form_count": 1,
+      "replacement": "GREENFIELD LIMITED",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_117",
+      "type": "COMPANY",
+      "source_hash": "blake2b:997bcf90cd26d6a59ac6ccc1",
+      "surface_form_count": 1,
+      "replacement": "CASCADE ENTERPRISES",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_118",
+      "type": "COMPANY",
+      "source_hash": "blake2b:04fbd482ed851d55e05e318f",
+      "surface_form_count": 2,
+      "replacement": "CASCADE HOLDINGS",
+      "occurrences": 2,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_119",
+      "type": "COMPANY",
+      "source_hash": "blake2b:187b9426fbe4d5f93eaf5202",
+      "surface_form_count": 1,
+      "replacement": "Ironwood Holdings",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_120",
+      "type": "COMPANY",
+      "source_hash": "blake2b:d4527ff7bd6f6dba79f23835",
+      "surface_form_count": 2,
+      "replacement": "Proseware Technologies",
+      "occurrences": 3,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_121",
+      "type": "COMPANY",
+      "source_hash": "blake2b:da71057fae0f51f968a54fc7",
+      "surface_form_count": 2,
+      "replacement": "Kingsbridge Technologies",
+      "occurrences": 2,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_122",
+      "type": "COMPANY",
+      "source_hash": "blake2b:5a6eaf6b51c8ad44491b49d7",
+      "surface_form_count": 1,
+      "replacement": "Oakhaven Ventures",
+      "occurrences": 2,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_123",
+      "type": "COMPANY",
+      "source_hash": "blake2b:b3e523ffabf5929c9d5786e1",
+      "surface_form_count": 1,
+      "replacement": "Yellowstone Partners",
+      "occurrences": 2,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_124",
+      "type": "COMPANY",
+      "source_hash": "blake2b:0a08fcafc82c960c141ed589",
+      "surface_form_count": 1,
+      "replacement": "Zephyr Private Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_125",
+      "type": "COMPANY",
+      "source_hash": "blake2b:f908d8396fa26c1d60318e84",
+      "surface_form_count": 2,
+      "replacement": "Silverbrook Technologies",
+      "occurrences": 2,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_126",
+      "type": "COMPANY",
+      "source_hash": "blake2b:b6299a911442c35e2aa06c4a",
+      "surface_form_count": 2,
+      "replacement": "Wingtip Technologies",
+      "occurrences": 2,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_127",
+      "type": "COMPANY",
+      "source_hash": "blake2b:775675111e018ce07a3ac797",
+      "surface_form_count": 1,
+      "replacement": "Oakhaven Technologies",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_128",
+      "type": "COMPANY",
+      "source_hash": "blake2b:7284013467bea07544da1360",
+      "surface_form_count": 1,
+      "replacement": "Umbercrest Family Trust",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_129",
+      "type": "COMPANY",
+      "source_hash": "blake2b:7abed08b1f0ec67c849275bc",
+      "surface_form_count": 1,
+      "replacement": "Litware Family Trust",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_130",
+      "type": "COMPANY",
+      "source_hash": "blake2b:9ee1e96690ed87c59f7b0fb3",
+      "surface_form_count": 1,
+      "replacement": "Kingsbridge Family Trust",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_131",
+      "type": "COMPANY",
+      "source_hash": "blake2b:aaf81f3ad74a7309dd4a0862",
+      "surface_form_count": 2,
+      "replacement": "Blue Yonder Private Limited",
+      "occurrences": 2,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_132",
+      "type": "COMPANY",
+      "source_hash": "blake2b:74be166eed96003352916f45",
+      "surface_form_count": 1,
+      "replacement": "Clearpoint Family Trust",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_133",
+      "type": "COMPANY",
+      "source_hash": "blake2b:d2e939016ee108ace3e1b995",
+      "surface_form_count": 1,
+      "replacement": "Quarryside Holdings",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_134",
+      "type": "COMPANY",
+      "source_hash": "blake2b:368fdd32bc95fafd3b591cbb",
+      "surface_form_count": 1,
+      "replacement": "Maplewood Group",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_135",
+      "type": "COMPANY",
+      "source_hash": "blake2b:84a9f5d3f0ab9c87ef91ce12",
+      "surface_form_count": 1,
+      "replacement": "Zephyr Ventures",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_136",
+      "type": "COMPANY",
+      "source_hash": "blake2b:ba2a2f0b68408c32c0efcd5e",
+      "surface_form_count": 1,
+      "replacement": "Tailspin Solutions",
+      "occurrences": 2,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_137",
+      "type": "COMPANY",
+      "source_hash": "blake2b:0be274cdcbf14e785347d319",
+      "surface_form_count": 1,
+      "replacement": "Stonegate Industries",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_138",
+      "type": "COMPANY",
+      "source_hash": "blake2b:b8a18564a10d5f3939cab7fc",
+      "surface_form_count": 1,
+      "replacement": "Clearpoint Bank",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_139",
+      "type": "COMPANY",
+      "source_hash": "blake2b:c72cc66663636abff3a847c8",
+      "surface_form_count": 1,
+      "replacement": "Thornhill Enterprises",
+      "occurrences": 3,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_140",
+      "type": "COMPANY",
+      "source_hash": "blake2b:52fe1ea9cad182bb64ce9ff0",
+      "surface_form_count": 1,
+      "replacement": "Meridian Partners",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_141",
+      "type": "COMPANY",
+      "source_hash": "blake2b:8372d4bda1ae15ae8e1676ac",
+      "surface_form_count": 1,
+      "replacement": "Riverbend Industries",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_142",
+      "type": "COMPANY",
+      "source_hash": "blake2b:c3f4c28ae6718212ba96f7f0",
+      "surface_form_count": 1,
+      "replacement": "Summit Ridge Holdings",
+      "occurrences": 8,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_143",
+      "type": "COMPANY",
+      "source_hash": "blake2b:857b9e4006db2d899852a20c",
+      "surface_form_count": 1,
+      "replacement": "Silverbrook Partners",
+      "occurrences": 3,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_144",
+      "type": "COMPANY",
+      "source_hash": "blake2b:8c728b0ae3b20718b1cfa52d",
+      "surface_form_count": 1,
+      "replacement": "Wingtip Bank",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_145",
+      "type": "COMPANY",
+      "source_hash": "blake2b:59fc5d2192a71ddba6ba599a",
+      "surface_form_count": 1,
+      "replacement": "Wingtip Solutions",
+      "occurrences": 1,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_146",
+      "type": "COMPANY",
+      "source_hash": "blake2b:d46afe136d39f362064c0717",
+      "surface_form_count": 1,
+      "replacement": "Blue Yonder Partners",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_147",
+      "type": "COMPANY",
+      "source_hash": "blake2b:8a536d1e49dcbaee2f68edb2",
+      "surface_form_count": 1,
+      "replacement": "Kingsbridge Partners",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_148",
+      "type": "COMPANY",
+      "source_hash": "blake2b:48003f1e4ca73b12313deb9a",
+      "surface_form_count": 1,
+      "replacement": "Adventure Works Bank",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_149",
+      "type": "COMPANY",
+      "source_hash": "blake2b:836ee21f673b259a57560809",
+      "surface_form_count": 2,
+      "replacement": "Lakeshore Enterprises",
+      "occurrences": 2,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_150",
+      "type": "COMPANY",
+      "source_hash": "blake2b:386aec17a7d18936cd0bec80",
+      "surface_form_count": 1,
+      "replacement": "Adventure Works Solutions",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_151",
+      "type": "COMPANY",
+      "source_hash": "blake2b:e606a8f5844de51440a59fad",
+      "surface_form_count": 1,
+      "replacement": "Summit Ridge Enterprises",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_152",
+      "type": "COMPANY",
+      "source_hash": "blake2b:8c0b91a3eea61c25e393fe6e",
+      "surface_form_count": 1,
+      "replacement": "Riverbend Group",
+      "occurrences": 2,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_153",
+      "type": "COMPANY",
+      "source_hash": "blake2b:6a63884efeb28ea9d15d16c6",
+      "surface_form_count": 1,
+      "replacement": "Proseware Chartered Accountants",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_154",
+      "type": "COMPANY",
+      "source_hash": "blake2b:a96922b7ebd0ce7f525d5ef4",
+      "surface_form_count": 1,
+      "replacement": "Stonegate Solutions",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_155",
+      "type": "COMPANY",
+      "source_hash": "blake2b:5ae914ed5bc875e9e1acd514",
+      "surface_form_count": 1,
+      "replacement": "Contoso Holdings",
+      "occurrences": 1,
+      "confidence": 0.8
+    },
+    {
+      "entity_id": "COMPANY_156",
+      "type": "COMPANY",
+      "source_hash": "blake2b:9f6dea838f74bc43b612fb0b",
+      "surface_form_count": 1,
+      "replacement": "Brightwater Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_157",
+      "type": "COMPANY",
+      "source_hash": "blake2b:96d02022ac483e742e17f848",
+      "surface_form_count": 1,
+      "replacement": "Alpine Holdings",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_158",
+      "type": "COMPANY",
+      "source_hash": "blake2b:896bc9a4a6b7a84e144c0fcd",
+      "surface_form_count": 1,
+      "replacement": "Tailspin Limited",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_159",
+      "type": "COMPANY",
+      "source_hash": "blake2b:f1f3000d3e952871b75d1584",
+      "surface_form_count": 1,
+      "replacement": "Alpine Technologies",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_160",
+      "type": "COMPANY",
+      "source_hash": "blake2b:4ef9491e231435f59e52e9cc",
+      "surface_form_count": 1,
+      "replacement": "Pinecrest Solutions",
+      "occurrences": 1,
+      "confidence": 0.8
+    },
+    {
+      "entity_id": "COMPANY_161",
+      "type": "COMPANY",
+      "source_hash": "blake2b:29cd5f430b5ccfbfd08861f1",
+      "surface_form_count": 1,
+      "replacement": "Yellowstone Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_162",
+      "type": "COMPANY",
+      "source_hash": "blake2b:90b05fd18d7cad41a56b60e7",
+      "surface_form_count": 1,
+      "replacement": "Oakhaven Holdings",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_163",
+      "type": "COMPANY",
+      "source_hash": "blake2b:0c3edc09f7094247e6cac205",
+      "surface_form_count": 1,
+      "replacement": "Contoso Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_164",
+      "type": "COMPANY",
+      "source_hash": "blake2b:729e0cf59aa8c9e5d37f719a",
+      "surface_form_count": 2,
+      "replacement": "Litware Enterprises",
+      "occurrences": 4,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "COMPANY_165",
+      "type": "COMPANY",
+      "source_hash": "blake2b:6d790a095843945f46e792b3",
+      "surface_form_count": 1,
+      "replacement": "Maplewood Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_166",
+      "type": "COMPANY",
+      "source_hash": "blake2b:f332b116f7a7628e33b7a299",
+      "surface_form_count": 1,
+      "replacement": "Umbercrest Private Limited",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_167",
+      "type": "COMPANY",
+      "source_hash": "blake2b:12075af539e74132773827da",
+      "surface_form_count": 1,
+      "replacement": "Maplewood Enterprises",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_168",
+      "type": "COMPANY",
+      "source_hash": "blake2b:86eba5f8623040428ddadaf0",
+      "surface_form_count": 1,
+      "replacement": "Riverbend HUF",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_169",
+      "type": "COMPANY",
+      "source_hash": "blake2b:e1beff646c51b3c6a1fbc04b",
+      "surface_form_count": 1,
+      "replacement": "Northgate Private Limited",
+      "occurrences": 2,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_170",
+      "type": "COMPANY",
+      "source_hash": "blake2b:93ab1828a59da6286799a534",
+      "surface_form_count": 1,
+      "replacement": "Wingtip Group",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_171",
+      "type": "COMPANY",
+      "source_hash": "blake2b:7943a7380a5bea6e8e44b04f",
+      "surface_form_count": 1,
+      "replacement": "Contoso Enterprises",
+      "occurrences": 1,
+      "confidence": 0.94
+    },
+    {
+      "entity_id": "COMPANY_172",
+      "type": "COMPANY",
+      "source_hash": "blake2b:722a70279a3177facc45125d",
+      "surface_form_count": 1,
+      "replacement": "Contoso Partners",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_173",
+      "type": "COMPANY",
+      "source_hash": "blake2b:352af726c5c6e613df4c64f0",
+      "surface_form_count": 1,
+      "replacement": "Quarryside Industries",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "COMPANY_174",
+      "type": "COMPANY",
+      "source_hash": "blake2b:0bbfc40893e7fe38200981b8",
+      "surface_form_count": 1,
+      "replacement": "MAPLEWOOD HOLDINGS",
+      "occurrences": 1,
+      "confidence": 0.62
+    },
+    {
+      "entity_id": "ADDRESS_001",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:f13cf7d9c44c6dd3db9b08dc",
+      "surface_form_count": 1,
+      "replacement": "530 Wisteria Boulevard, Merrow - 604 990, Northvale, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_002",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:88414847020198e30586b0bf",
+      "surface_form_count": 1,
+      "replacement": "438 Cedar Crescent, Merrow - 863 829, Eastshire, India",
+      "occurrences": 1,
+      "confidence": 0.9
+    },
+    {
+      "entity_id": "ADDRESS_003",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:259e99bd636e8fbd4f3c0753",
+      "surface_form_count": 1,
+      "replacement": "869 Willow Crescent, Glenmore - 110 101, Eastshire, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_004",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:f26d753fd714e19b4ede0f9b",
+      "surface_form_count": 1,
+      "replacement": "776 Ashwood Street, Eastvale - 139 096, Northvale, India",
+      "occurrences": 1,
+      "confidence": 0.9
+    },
+    {
+      "entity_id": "ADDRESS_005",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:1a50324a0ca338d314871258",
+      "surface_form_count": 1,
+      "replacement": "549 Juniper Road, Kirkstone - 832 332, Midcounty, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_006",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:4638f06274e718ebf1cbc05f",
+      "surface_form_count": 1,
+      "replacement": "323 Juniper Street, Merrow - 145 363, Northvale, India",
+      "occurrences": 1,
+      "confidence": 0.78
+    },
+    {
+      "entity_id": "ADDRESS_007",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:5dc081e872c354a9398d38c8",
+      "surface_form_count": 1,
+      "replacement": "284 Foxglove Street, Brenton - 822 860, Southridge, India",
+      "occurrences": 1,
+      "confidence": 0.78
+    },
+    {
+      "entity_id": "ADDRESS_008",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:2ee879c829a4662a98309ef6",
+      "surface_form_count": 1,
+      "replacement": "936 Hazelmere Lane, Kirkstone - 138 368, Westmarch, India",
+      "occurrences": 1,
+      "confidence": 0.78
+    },
+    {
+      "entity_id": "ADDRESS_009",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:ff9304ac53fe6c3d46f2b3bb",
+      "surface_form_count": 1,
+      "replacement": "593 Larkspur Road, Brenton - 667 003, Southridge, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_010",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:d83c3fef7e47414aa77cacce",
+      "surface_form_count": 1,
+      "replacement": "478 Wisteria Crescent, Inverleigh - 891 194, Northvale, India",
+      "occurrences": 1,
+      "confidence": 0.82
+    },
+    {
+      "entity_id": "ADDRESS_011",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:daa7ed5b93280f37c635e4c3",
+      "surface_form_count": 1,
+      "replacement": "162 Birchgrove Street, Hartwell - 360 483, Eastshire, India",
+      "occurrences": 1,
+      "confidence": 0.78
+    },
+    {
+      "entity_id": "ADDRESS_012",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:45a77deb64663e092ea2a067",
+      "surface_form_count": 1,
+      "replacement": "419 Marigold Marg, Glenmore - 309 762, Eastshire, India",
+      "occurrences": 1,
+      "confidence": 0.78
+    },
+    {
+      "entity_id": "ADDRESS_013",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:ba455f64828a08a46350e450",
+      "surface_form_count": 1,
+      "replacement": "388 Primrose Avenue, Merrow - 240 223, Southridge, India",
+      "occurrences": 2,
+      "confidence": 0.9
+    },
+    {
+      "entity_id": "ADDRESS_014",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:f05fed2ce167b9996eda260c",
+      "surface_form_count": 1,
+      "replacement": "897 Elmfield Crescent, Kirkstone - 751 684, Southridge, India",
+      "occurrences": 1,
+      "confidence": 0.78
+    },
+    {
+      "entity_id": "ADDRESS_015",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:6ab0b91f7da9605a1ceef6b9",
+      "surface_form_count": 1,
+      "replacement": "482 Willow Street, Denbury - 158 620, Midcounty, India",
+      "occurrences": 1,
+      "confidence": 0.76
+    },
+    {
+      "entity_id": "ADDRESS_016",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:982bbc025b7ba6e4a9681bfd",
+      "surface_form_count": 1,
+      "replacement": "900 Wisteria Boulevard, Inverleigh - 248 755, Midcounty, India",
+      "occurrences": 1,
+      "confidence": 0.78
+    },
+    {
+      "entity_id": "ADDRESS_017",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:3000fcdbde04b05dbb5970ec",
+      "surface_form_count": 1,
+      "replacement": "397 Primrose Road, Kirkstone - 351 591, Midcounty, India",
+      "occurrences": 1,
+      "confidence": 0.76
+    },
+    {
+      "entity_id": "ADDRESS_018",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:a34881399cac1b5ff08e96e7",
+      "surface_form_count": 1,
+      "replacement": "363 Thistle Lane, Eastvale - 965 009, Northvale, India",
+      "occurrences": 1,
+      "confidence": 0.82
+    },
+    {
+      "entity_id": "ADDRESS_019",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:f62b2ecd9009009a04fc0aeb",
+      "surface_form_count": 1,
+      "replacement": "584 Willow Crescent, Kirkstone - 863 439, Midcounty, India",
+      "occurrences": 3,
+      "confidence": 0.9
+    },
+    {
+      "entity_id": "ADDRESS_020",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:b1e6e5ca0b80b2e05f77ff2b",
+      "surface_form_count": 1,
+      "replacement": "786 Larkspur Path, Calderfield - 917 562, Northvale, India",
+      "occurrences": 2,
+      "confidence": 0.82
+    },
+    {
+      "entity_id": "ADDRESS_021",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:9b0d153e1a8c9bbcc31d516c",
+      "surface_form_count": 1,
+      "replacement": "592 Maple Marg, Merrow - 554 230, Midcounty, India",
+      "occurrences": 1,
+      "confidence": 0.78
+    },
+    {
+      "entity_id": "ADDRESS_022",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:d3aee3f9401392f2509144a1",
+      "surface_form_count": 1,
+      "replacement": "315 Maple Lane, Brenton - 368 753, Northvale, India",
+      "occurrences": 1,
+      "confidence": 0.78
+    },
+    {
+      "entity_id": "ADDRESS_023",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:2c8511230d651adbe88c39cd",
+      "surface_form_count": 1,
+      "replacement": "399 Ashwood Lane, Denbury - 965 803, Westmarch, India",
+      "occurrences": 1,
+      "confidence": 0.78
+    },
+    {
+      "entity_id": "ADDRESS_024",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:f52c1b3eaf6dc3328bf14a83",
+      "surface_form_count": 1,
+      "replacement": "371 Thistle Lane, Ashford - 162 512, Northvale, India",
+      "occurrences": 1,
+      "confidence": 0.84
+    },
+    {
+      "entity_id": "ADDRESS_025",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:d14e5889d3078f4978b9a068",
+      "surface_form_count": 1,
+      "replacement": "630 Larkspur Crescent, Hartwell - 116 016, Midcounty, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_026",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:7a9f60d044c75960a9df9e5e",
+      "surface_form_count": 1,
+      "replacement": "426 Nightingale Crescent, Kirkstone - 526 684, Westmarch, India",
+      "occurrences": 1,
+      "confidence": 0.9
+    },
+    {
+      "entity_id": "ADDRESS_027",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:828005c8c81b07744df33a58",
+      "surface_form_count": 1,
+      "replacement": "125 Maple Boulevard, Denbury - 360 458, Westmarch, India",
+      "occurrences": 1,
+      "confidence": 0.78
+    },
+    {
+      "entity_id": "ADDRESS_028",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:656c63bec5b5c9b68ba87c4d",
+      "surface_form_count": 1,
+      "replacement": "717 Elmfield Lane, Denbury - 455 212, Southridge, India",
+      "occurrences": 1,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "ADDRESS_029",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:0b8adb2fb458d045dfe6312d",
+      "surface_form_count": 1,
+      "replacement": "388 Wisteria Marg, Denbury - 462 418, Eastshire, India",
+      "occurrences": 1,
+      "confidence": 0.84
+    },
+    {
+      "entity_id": "ADDRESS_030",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:3754635720b684d7ea697de3",
+      "surface_form_count": 1,
+      "replacement": "750 Elmfield Crescent, Kirkstone - 141 294, Westmarch, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_031",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:04218ae9430ede4644d463b1",
+      "surface_form_count": 2,
+      "replacement": "763 Nightingale Avenue, Kirkstone - 597 176, Midcounty, India",
+      "occurrences": 2,
+      "confidence": 0.9
+    },
+    {
+      "entity_id": "ADDRESS_032",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:cc236ecdd21ea66d1bc12bcb",
+      "surface_form_count": 1,
+      "replacement": "786 Maple Street, Denbury - 565 838, Midcounty, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_033",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:3a3d21eb823d460c9033566d",
+      "surface_form_count": 1,
+      "replacement": "359 Larkspur Road, Denbury - 891 131, Midcounty, India",
+      "occurrences": 1,
+      "confidence": 0.9
+    },
+    {
+      "entity_id": "ADDRESS_034",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:082903f16c6f80422e01cc4e",
+      "surface_form_count": 1,
+      "replacement": "968 Juniper Lane, Lynhaven - 699 938, Westmarch, India",
+      "occurrences": 1,
+      "confidence": 0.82
+    },
+    {
+      "entity_id": "ADDRESS_035",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:e493d51f0814181009f5f396",
+      "surface_form_count": 1,
+      "replacement": "552 Thistle Avenue, Lynhaven - 814 494, Midcounty, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_036",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:a73f443422ed05bb03ccbbb4",
+      "surface_form_count": 1,
+      "replacement": "121 Marigold Street, Kirkstone - 792 462, Midcounty, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_037",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:6b159833408635db42c07a94",
+      "surface_form_count": 1,
+      "replacement": "416 Willow Crescent, Glenmore - 457 948, Midcounty, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_038",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:6c324ab5d5341ec788d6a5fe",
+      "surface_form_count": 1,
+      "replacement": "373 Hazelmere Street, Hartwell - 969 766, Eastshire, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_039",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:5f09a503ba8775aa951e38b7",
+      "surface_form_count": 1,
+      "replacement": "419 Willow Boulevard, Glenmore - 923 910, Westmarch, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_040",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:0e2aa9737d11306853e1c708",
+      "surface_form_count": 1,
+      "replacement": "391 Sycamore Path, Merrow - 948 496, Westmarch, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_041",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:0d04221bda16f63916440b80",
+      "surface_form_count": 1,
+      "replacement": "895 Willow Lane, Fairmont - 779 315, Northvale, India",
+      "occurrences": 1,
+      "confidence": 0.84
+    },
+    {
+      "entity_id": "ADDRESS_042",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:0e47e784e27c9ddfa4bcee1e",
+      "surface_form_count": 1,
+      "replacement": "899 Marigold Boulevard, Brenton - 433 709, Eastshire, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_043",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:b7a23178819819c4153164d9",
+      "surface_form_count": 1,
+      "replacement": "183 Foxglove Avenue, Eastvale - 616 282, Northvale, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_044",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:02b41ac68ea5675d3e4969b0",
+      "surface_form_count": 1,
+      "replacement": "840 Larkspur Street, Hartwell - 146 502, Northvale, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_045",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:440cb60223d63b53dc07e854",
+      "surface_form_count": 1,
+      "replacement": "112 Thistle Street, Denbury - 225 593, Southridge, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_046",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:3f3d77360d19ed00ef053f21",
+      "surface_form_count": 1,
+      "replacement": "653 Juniper Avenue, Denbury - 346 458, Midcounty, India",
+      "occurrences": 1,
+      "confidence": 0.9
+    },
+    {
+      "entity_id": "ADDRESS_047",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:31c277a220d38401e4e960b3",
+      "surface_form_count": 1,
+      "replacement": "718 Willow Marg, Merrow - 752 822, Eastshire, India",
+      "occurrences": 1,
+      "confidence": 0.9
+    },
+    {
+      "entity_id": "ADDRESS_048",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:6885b45a23c77030ac309218",
+      "surface_form_count": 1,
+      "replacement": "290 Elmfield Street, Denbury - 502 956, Midcounty, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "ADDRESS_049",
+      "type": "ADDRESS",
+      "source_hash": "blake2b:437a3db80bfe33d3cf38047c",
+      "surface_form_count": 1,
+      "replacement": "550 Larkspur Path, Merrow - 674 973, Northvale, India",
+      "occurrences": 1,
+      "confidence": 0.96
+    },
+    {
+      "entity_id": "PERSON_001",
+      "type": "PERSON",
+      "source_hash": "blake2b:1eeb5dba9477ec51219f27c4",
+      "surface_form_count": 1,
+      "replacement": "Omar Kulkarni",
+      "occurrences": 5,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_002",
+      "type": "PERSON",
+      "source_hash": "blake2b:76cad41ffd11e3075d374b36",
+      "surface_form_count": 1,
+      "replacement": "Zara Yates",
+      "occurrences": 1,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "PERSON_003",
+      "type": "PERSON",
+      "source_hash": "blake2b:10c86dc23398e9553ee887f7",
+      "surface_form_count": 4,
+      "replacement": "Peter Tara Anderson",
+      "occurrences": 43,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "PERSON_004",
+      "type": "PERSON",
+      "source_hash": "blake2b:d09eeaeb95c1665316703d04",
+      "surface_form_count": 3,
+      "replacement": "Victor Chen Larsen",
+      "occurrences": 18,
+      "confidence": 0.86
+    },
+    {
+      "entity_id": "PERSON_005",
+      "type": "PERSON",
+      "source_hash": "blake2b:247f0bfb1729bfaba4768a82",
+      "surface_form_count": 3,
+      "replacement": "Sofia Nina Doe",
+      "occurrences": 29,
+      "confidence": 0.86
+    },
+    {
+      "entity_id": "PERSON_006",
+      "type": "PERSON",
+      "source_hash": "blake2b:d73756fbf6b7bbea5efb248a",
+      "surface_form_count": 2,
+      "replacement": "Priya Emma Oliver",
+      "occurrences": 18,
+      "confidence": 0.86
+    },
+    {
+      "entity_id": "PERSON_007",
+      "type": "PERSON",
+      "source_hash": "blake2b:0985909501a6ceac1b866c42",
+      "surface_form_count": 2,
+      "replacement": "Divya Menon",
+      "occurrences": 10,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "PERSON_008",
+      "type": "PERSON",
+      "source_hash": "blake2b:49c965067fabb16cf22664b2",
+      "surface_form_count": 1,
+      "replacement": "Yuki Smith",
+      "occurrences": 3,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "PERSON_009",
+      "type": "PERSON",
+      "source_hash": "blake2b:5250a62cb09763dc71a67b28",
+      "surface_form_count": 1,
+      "replacement": "Deepa Menon",
+      "occurrences": 3,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "PERSON_010",
+      "type": "PERSON",
+      "source_hash": "blake2b:854f518fd416fea61440fc1f",
+      "surface_form_count": 2,
+      "replacement": "Omar Quentin Norton",
+      "occurrences": 2,
+      "confidence": 0.86
+    },
+    {
+      "entity_id": "PERSON_011",
+      "type": "PERSON",
+      "source_hash": "blake2b:196e6242857c5968eaebb826",
+      "surface_form_count": 1,
+      "replacement": "Neha Sanjay Iyer",
+      "occurrences": 1,
+      "confidence": 0.77
+    },
+    {
+      "entity_id": "PERSON_012",
+      "type": "PERSON",
+      "source_hash": "blake2b:747993d812d1a9be9bba7db4",
+      "surface_form_count": 1,
+      "replacement": "Nina Quentin Menon",
+      "occurrences": 1,
+      "confidence": 0.77
+    },
+    {
+      "entity_id": "PERSON_013",
+      "type": "PERSON",
+      "source_hash": "blake2b:70c65dea2e9cb1946c36d1fb",
+      "surface_form_count": 1,
+      "replacement": "Omar Tara Anderson",
+      "occurrences": 2,
+      "confidence": 0.77
+    },
+    {
+      "entity_id": "PERSON_014",
+      "type": "PERSON",
+      "source_hash": "blake2b:01cfc477bf73c8d3737aa23c",
+      "surface_form_count": 1,
+      "replacement": "Anjali Keller",
+      "occurrences": 3,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "PERSON_015",
+      "type": "PERSON",
+      "source_hash": "blake2b:50488616d3845c50b4883d89",
+      "surface_form_count": 1,
+      "replacement": "Omar Jones",
+      "occurrences": 3,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "PERSON_016",
+      "type": "PERSON",
+      "source_hash": "blake2b:368705b9d9c2ee8f760b8749",
+      "surface_form_count": 1,
+      "replacement": "Pooja Dixon",
+      "occurrences": 4,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_017",
+      "type": "PERSON",
+      "source_hash": "blake2b:9521f2b7e885b01671d11de5",
+      "surface_form_count": 1,
+      "replacement": "Omar Tanaka",
+      "occurrences": 4,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_018",
+      "type": "PERSON",
+      "source_hash": "blake2b:477e50baea137f0b9fd32c05",
+      "surface_form_count": 1,
+      "replacement": "Leila Fernandes",
+      "occurrences": 1,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_019",
+      "type": "PERSON",
+      "source_hash": "blake2b:e629c7d7da0b1b11ee7784e8",
+      "surface_form_count": 1,
+      "replacement": "Ritu Reddy",
+      "occurrences": 3,
+      "confidence": 0.87
+    },
+    {
+      "entity_id": "PERSON_020",
+      "type": "PERSON",
+      "source_hash": "blake2b:9145638fc3690432cc39b2a3",
+      "surface_form_count": 1,
+      "replacement": "Pooja Jenkins",
+      "occurrences": 3,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_021",
+      "type": "PERSON",
+      "source_hash": "blake2b:bbaa2eb8d55ec06732143282",
+      "surface_form_count": 1,
+      "replacement": "Deepa Reeves",
+      "occurrences": 3,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_022",
+      "type": "PERSON",
+      "source_hash": "blake2b:ced69783e70c35a43fb32799",
+      "surface_form_count": 1,
+      "replacement": "Meera Bhatt",
+      "occurrences": 3,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_023",
+      "type": "PERSON",
+      "source_hash": "blake2b:1b17b14f6d238f7542d698c1",
+      "surface_form_count": 1,
+      "replacement": "Pooja Menon",
+      "occurrences": 3,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_024",
+      "type": "PERSON",
+      "source_hash": "blake2b:c68622e16a37dfb9dd4a8a52",
+      "surface_form_count": 1,
+      "replacement": "Ritu Foster",
+      "occurrences": 3,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_025",
+      "type": "PERSON",
+      "source_hash": "blake2b:2bbcb7ec36f81a6ac8d294da",
+      "surface_form_count": 1,
+      "replacement": "Nina Reddy",
+      "occurrences": 2,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_026",
+      "type": "PERSON",
+      "source_hash": "blake2b:ccac1dbe47149066f2033e8c",
+      "surface_form_count": 1,
+      "replacement": "Pooja Vaughn",
+      "occurrences": 1,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_027",
+      "type": "PERSON",
+      "source_hash": "blake2b:c03a66d0d0704e8f33270ab3",
+      "surface_form_count": 1,
+      "replacement": "Anjali Oliver",
+      "occurrences": 1,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_028",
+      "type": "PERSON",
+      "source_hash": "blake2b:a2b74008ee4db4d98f285db9",
+      "surface_form_count": 1,
+      "replacement": "Anjali Dixon",
+      "occurrences": 1,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_029",
+      "type": "PERSON",
+      "source_hash": "blake2b:535a3819d1a33373fc2f12b6",
+      "surface_form_count": 1,
+      "replacement": "Wendy Sethi",
+      "occurrences": 1,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "PERSON_030",
+      "type": "PERSON",
+      "source_hash": "blake2b:4ae938d372e9aaed4c8c62fc",
+      "surface_form_count": 1,
+      "replacement": "Meera Sinclair",
+      "occurrences": 1,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_031",
+      "type": "PERSON",
+      "source_hash": "blake2b:e9c5303fabf851c75ce1f6ea",
+      "surface_form_count": 1,
+      "replacement": "Chen Morgan",
+      "occurrences": 1,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_032",
+      "type": "PERSON",
+      "source_hash": "blake2b:91eb3744c3828a30b609ee83",
+      "surface_form_count": 1,
+      "replacement": "Mei Parker",
+      "occurrences": 1,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_033",
+      "type": "PERSON",
+      "source_hash": "blake2b:5018b0df196c174f473591d9",
+      "surface_form_count": 1,
+      "replacement": "Chen Amit Deshmukh",
+      "occurrences": 1,
+      "confidence": 0.77
+    },
+    {
+      "entity_id": "PERSON_034",
+      "type": "PERSON",
+      "source_hash": "blake2b:b0450f0057443f12435b6db1",
+      "surface_form_count": 1,
+      "replacement": "Anita Divya Dsouza",
+      "occurrences": 1,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_035",
+      "type": "PERSON",
+      "source_hash": "blake2b:279153d6b37d783e3d72b478",
+      "surface_form_count": 1,
+      "replacement": "Ade Fernandes",
+      "occurrences": 1,
+      "confidence": 0.93
+    },
+    {
+      "entity_id": "PERSON_036",
+      "type": "PERSON",
+      "source_hash": "blake2b:02b698084ccb9b2b362f519e",
+      "surface_form_count": 1,
+      "replacement": "Raj Peter Turner",
+      "occurrences": 1,
+      "confidence": 0.77
+    },
+    {
+      "entity_id": "PERSON_037",
+      "type": "PERSON",
+      "source_hash": "blake2b:03afad4fba6e1cdb79ac688d",
+      "surface_form_count": 2,
+      "replacement": "MEI DEEPA DUBOIS",
+      "occurrences": 4,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "PERSON_038",
+      "type": "PERSON",
+      "source_hash": "blake2b:aaecacecd9149bc30394afbb",
+      "surface_form_count": 1,
+      "replacement": "Victor Preston",
+      "occurrences": 1,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "PERSON_039",
+      "type": "PERSON",
+      "source_hash": "blake2b:ad0a63ceef51a6bf5ce761a3",
+      "surface_form_count": 1,
+      "replacement": "Anjali David Menon",
+      "occurrences": 1,
+      "confidence": 0.77
+    },
+    {
+      "entity_id": "PERSON_040",
+      "type": "PERSON",
+      "source_hash": "blake2b:5b8f012a89f4e76becb5e20e",
+      "surface_form_count": 1,
+      "replacement": "Chen Kulkarni",
+      "occurrences": 1,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "PERSON_041",
+      "type": "PERSON",
+      "source_hash": "blake2b:4692d082e2df3a4fcacd592c",
+      "surface_form_count": 1,
+      "replacement": "Louis Bose",
+      "occurrences": 1,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "PERSON_042",
+      "type": "PERSON",
+      "source_hash": "blake2b:26a8b411c4f1ee3f3a1c9ef8",
+      "surface_form_count": 1,
+      "replacement": "Frank Yuki Keller",
+      "occurrences": 1,
+      "confidence": 0.77
+    },
+    {
+      "entity_id": "PERSON_043",
+      "type": "PERSON",
+      "source_hash": "blake2b:789679f39068255c5fea3833",
+      "surface_form_count": 1,
+      "replacement": "David Pillai",
+      "occurrences": 1,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "PERSON_044",
+      "type": "PERSON",
+      "source_hash": "blake2b:f46f11fba88ac98b1bca52db",
+      "surface_form_count": 1,
+      "replacement": "NEHA BOSE",
+      "occurrences": 2,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "PERSON_045",
+      "type": "PERSON",
+      "source_hash": "blake2b:63f7e75b6d8cf732e84570c0",
+      "surface_form_count": 1,
+      "replacement": "Samuel Dsouza",
+      "occurrences": 1,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "PERSON_046",
+      "type": "PERSON",
+      "source_hash": "blake2b:cd44f6fafb343ed00af547bd",
+      "surface_form_count": 1,
+      "replacement": "Grace Shalini Rao",
+      "occurrences": 1,
+      "confidence": 0.77
+    },
+    {
+      "entity_id": "PERSON_047",
+      "type": "PERSON",
+      "source_hash": "blake2b:53c6dff564ac2d24b68f5bd1",
+      "surface_form_count": 1,
+      "replacement": "Arjun Zara Menon",
+      "occurrences": 1,
+      "confidence": 0.77
+    },
+    {
+      "entity_id": "PERSON_048",
+      "type": "PERSON",
+      "source_hash": "blake2b:924ad4a7acc7f2416c1d52ff",
+      "surface_form_count": 1,
+      "replacement": "Meera Mensah",
+      "occurrences": 2,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "PERSON_049",
+      "type": "PERSON",
+      "source_hash": "blake2b:1f0729c5aa6f4d7f6dbabb5d",
+      "surface_form_count": 1,
+      "replacement": "David Rohan Petrov",
+      "occurrences": 1,
+      "confidence": 0.77
+    },
+    {
+      "entity_id": "PERSON_050",
+      "type": "PERSON",
+      "source_hash": "blake2b:52cd38bdb898cdea00930a53",
+      "surface_form_count": 1,
+      "replacement": "Samuel Tanaka",
+      "occurrences": 1,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "PERSON_051",
+      "type": "PERSON",
+      "source_hash": "blake2b:9104d80ab8d2954937129bf5",
+      "surface_form_count": 1,
+      "replacement": "Victor Carter",
+      "occurrences": 1,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "PERSON_052",
+      "type": "PERSON",
+      "source_hash": "blake2b:38a82d40c2db63649496c5d5",
+      "surface_form_count": 1,
+      "replacement": "Pooja Parker",
+      "occurrences": 2,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "PERSON_053",
+      "type": "PERSON",
+      "source_hash": "blake2b:346ddf0f43e57a593d97b43e",
+      "surface_form_count": 1,
+      "replacement": "Oscar Okafor",
+      "occurrences": 2,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "PERSON_054",
+      "type": "PERSON",
+      "source_hash": "blake2b:558396a8bdf7d1a32b12e836",
+      "surface_form_count": 2,
+      "replacement": "Nisha Sinclair",
+      "occurrences": 2,
+      "confidence": 1.0
+    },
+    {
+      "entity_id": "PERSON_055",
+      "type": "PERSON",
+      "source_hash": "blake2b:ee726d0a90ac02877e8fba78",
+      "surface_form_count": 1,
+      "replacement": "Raj Kapoor",
+      "occurrences": 1,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "PERSON_056",
+      "type": "PERSON",
+      "source_hash": "blake2b:143050b1bae44fdb304af41e",
+      "surface_form_count": 1,
+      "replacement": "Divya Keller",
+      "occurrences": 1,
+      "confidence": 0.72
+    },
+    {
+      "entity_id": "PHONE_001",
+      "type": "PHONE",
+      "source_hash": "blake2b:bd821a27986ac5af01c869a9",
+      "surface_form_count": 2,
+      "replacement": "+ 91 70 9016 5223",
+      "occurrences": 3,
+      "confidence": 0.97
+    },
+    {
+      "entity_id": "PHONE_002",
+      "type": "PHONE",
+      "source_hash": "blake2b:a1b0d270d8657ed82201965d",
+      "surface_form_count": 3,
+      "replacement": "+ 91 15 7958 6534",
+      "occurrences": 4,
+      "confidence": 0.97
+    },
+    {
+      "entity_id": "PHONE_003",
+      "type": "PHONE",
+      "source_hash": "blake2b:cec60ab951028c0446e7cad7",
+      "surface_form_count": 1,
+      "replacement": "+91 79 3537 8097",
+      "occurrences": 4,
+      "confidence": 0.97
+    },
+    {
+      "entity_id": "PHONE_004",
+      "type": "PHONE",
+      "source_hash": "blake2b:e2a66b40e9e43db295cfc93b",
+      "surface_form_count": 1,
+      "replacement": "+91 75 0840 3731",
+      "occurrences": 1,
+      "confidence": 0.97
+    },
+    {
+      "entity_id": "PHONE_005",
+      "type": "PHONE",
+      "source_hash": "blake2b:a0c9924473adcb2239e2ff4a",
+      "surface_form_count": 1,
+      "replacement": "+91 75169 71265",
+      "occurrences": 3,
+      "confidence": 0.97
+    },
+    {
+      "entity_id": "PHONE_006",
+      "type": "PHONE",
+      "source_hash": "blake2b:8705f3298b45dc7335a76e45",
+      "surface_form_count": 1,
+      "replacement": "+91 75 97966043",
+      "occurrences": 3,
+      "confidence": 0.97
+    },
+    {
+      "entity_id": "PHONE_007",
+      "type": "PHONE",
+      "source_hash": "blake2b:bf7afecdbdfde149d89a1371",
+      "surface_form_count": 1,
+      "replacement": "+91 14 18533078",
+      "occurrences": 3,
+      "confidence": 0.9
+    },
+    {
+      "entity_id": "PHONE_008",
+      "type": "PHONE",
+      "source_hash": "blake2b:1e71f725c9c97022df8fac78",
+      "surface_form_count": 1,
+      "replacement": "+91 74 16664868",
+      "occurrences": 3,
+      "confidence": 0.9
+    },
+    {
+      "entity_id": "PHONE_009",
+      "type": "PHONE",
+      "source_hash": "blake2b:b680516dee5c25279f1e2a0e",
+      "surface_form_count": 1,
+      "replacement": "707-77528417",
+      "occurrences": 2,
+      "confidence": 0.97
+    },
+    {
+      "entity_id": "PHONE_010",
+      "type": "PHONE",
+      "source_hash": "blake2b:f409bc9f540bacd615e9deeb",
+      "surface_form_count": 2,
+      "replacement": "+ 91 (79) 3415 4567",
+      "occurrences": 2,
+      "confidence": 0.97
+    },
+    {
+      "entity_id": "PHONE_011",
+      "type": "PHONE",
+      "source_hash": "blake2b:79e97f32fa85424f1e9159ff",
+      "surface_form_count": 1,
+      "replacement": "+91 72 0229 8646",
+      "occurrences": 1,
+      "confidence": 0.97
+    },
+    {
+      "entity_id": "PHONE_012",
+      "type": "PHONE",
+      "source_hash": "blake2b:592ea836e60bfa095ae65cef",
+      "surface_form_count": 1,
+      "replacement": "+91 17 8297 5640",
+      "occurrences": 1,
+      "confidence": 0.97
+    },
+    {
+      "entity_id": "PHONE_013",
+      "type": "PHONE",
+      "source_hash": "blake2b:299f4f93d6a9ae1690c416cb",
+      "surface_form_count": 1,
+      "replacement": "+91-11-96532829",
+      "occurrences": 1,
+      "confidence": 0.97
+    },
+    {
+      "entity_id": "PHONE_014",
+      "type": "PHONE",
+      "source_hash": "blake2b:d79b5a402169b3efea6caf04",
+      "surface_form_count": 1,
+      "replacement": "+ 91 1242274399",
+      "occurrences": 1,
+      "confidence": 0.97
+    },
+    {
+      "entity_id": "PHONE_015",
+      "type": "PHONE",
+      "source_hash": "blake2b:20a23896026a42ad21e6aa88",
+      "surface_form_count": 1,
+      "replacement": "+91 78 8646 9250",
+      "occurrences": 1,
+      "confidence": 0.97
+    },
+    {
+      "entity_id": "PHONE_016",
+      "type": "PHONE",
+      "source_hash": "blake2b:409980ad0830984530b1aebd",
+      "surface_form_count": 1,
+      "replacement": "+91 72 1691 5805",
+      "occurrences": 1,
+      "confidence": 0.97
+    },
+    {
+      "entity_id": "PHONE_017",
+      "type": "PHONE",
+      "source_hash": "blake2b:9ef88cb4f702ad14da6be261",
+      "surface_form_count": 1,
+      "replacement": "+ 91 11504 20833",
+      "occurrences": 1,
+      "confidence": 0.97
+    },
+    {
+      "entity_id": "PHONE_018",
+      "type": "PHONE",
+      "source_hash": "blake2b:cc880124c237f041820d38f3",
+      "surface_form_count": 1,
+      "replacement": "+91 17 3820 2177",
+      "occurrences": 1,
+      "confidence": 0.97
+    },
+    {
+      "entity_id": "EMAIL_001",
+      "type": "EMAIL",
+      "source_hash": "blake2b:871ef64eff0443e1f7cadf92",
+      "surface_form_count": 1,
+      "replacement": "yuki.lambert@example.com",
+      "occurrences": 2,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_002",
+      "type": "EMAIL",
+      "source_hash": "blake2b:4e9d53fe0d11ec2819487b95",
+      "surface_form_count": 1,
+      "replacement": "omar.kulkarni@example.com",
+      "occurrences": 1,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_003",
+      "type": "EMAIL",
+      "source_hash": "blake2b:7680647f2e06576f1cdc194c",
+      "surface_form_count": 1,
+      "replacement": "divya.ingram@example.com",
+      "occurrences": 4,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_004",
+      "type": "EMAIL",
+      "source_hash": "blake2b:e17ec401a74103ed77314221",
+      "surface_form_count": 1,
+      "replacement": "paula.preston@example.com",
+      "occurrences": 2,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_005",
+      "type": "EMAIL",
+      "source_hash": "blake2b:e09a72cff4956da6c6b46b21",
+      "surface_form_count": 1,
+      "replacement": "rahul.moreau@example.com",
+      "occurrences": 4,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_006",
+      "type": "EMAIL",
+      "source_hash": "blake2b:39f5301a5e71b69c03920dfc",
+      "surface_form_count": 1,
+      "replacement": "shalini.vaughn@example.com",
+      "occurrences": 3,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_007",
+      "type": "EMAIL",
+      "source_hash": "blake2b:1c4100d3867b55bc7df11d10",
+      "surface_form_count": 1,
+      "replacement": "leila.fernandes@example.com",
+      "occurrences": 1,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_008",
+      "type": "EMAIL",
+      "source_hash": "blake2b:b0446bad60e3240afe5dc454",
+      "surface_form_count": 1,
+      "replacement": "arjun.watanabe@example.com",
+      "occurrences": 1,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_009",
+      "type": "EMAIL",
+      "source_hash": "blake2b:a7f1a91f2cd9a0694e4a01db",
+      "surface_form_count": 1,
+      "replacement": "peter.preston@example.com",
+      "occurrences": 1,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_010",
+      "type": "EMAIL",
+      "source_hash": "blake2b:6a0ce13d3186d647b0cd4600",
+      "surface_form_count": 1,
+      "replacement": "anjali.walsh@example.com",
+      "occurrences": 5,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_011",
+      "type": "EMAIL",
+      "source_hash": "blake2b:dda0df3ffadac1eae042dd11",
+      "surface_form_count": 1,
+      "replacement": "pooja.menon@example.com",
+      "occurrences": 3,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_012",
+      "type": "EMAIL",
+      "source_hash": "blake2b:818a3cb42feace6bdb9adfd9",
+      "surface_form_count": 1,
+      "replacement": "deepa.reeves@example.com",
+      "occurrences": 3,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_013",
+      "type": "EMAIL",
+      "source_hash": "blake2b:aac271b93326e3d7948374f4",
+      "surface_form_count": 1,
+      "replacement": "pooja.jenkins@example.com",
+      "occurrences": 3,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_014",
+      "type": "EMAIL",
+      "source_hash": "blake2b:671ac3f9f76dec8ae6d61a9b",
+      "surface_form_count": 1,
+      "replacement": "ritu.foster@example.com",
+      "occurrences": 3,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_015",
+      "type": "EMAIL",
+      "source_hash": "blake2b:f908e6f9719c460d21a99b59",
+      "surface_form_count": 1,
+      "replacement": "meera.bhatt6@example.com",
+      "occurrences": 3,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_016",
+      "type": "EMAIL",
+      "source_hash": "blake2b:a5597d983cf41120534ba22c",
+      "surface_form_count": 1,
+      "replacement": "oscar.norton@example.com",
+      "occurrences": 2,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_017",
+      "type": "EMAIL",
+      "source_hash": "blake2b:540c531ba54e15f765ca8646",
+      "surface_form_count": 1,
+      "replacement": "zara.hughes@example.com",
+      "occurrences": 2,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_018",
+      "type": "EMAIL",
+      "source_hash": "blake2b:36b83e58eae7284f6ab1b16b",
+      "surface_form_count": 1,
+      "replacement": "pooja.vaughn@example.com",
+      "occurrences": 1,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_019",
+      "type": "EMAIL",
+      "source_hash": "blake2b:a2ede51289734e5b2cc6efc1",
+      "surface_form_count": 1,
+      "replacement": "nisha.dsouza@example.com",
+      "occurrences": 1,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_020",
+      "type": "EMAIL",
+      "source_hash": "blake2b:ede019b2f60c1f4ea09fba43",
+      "surface_form_count": 1,
+      "replacement": "anjali.dixon@example.com",
+      "occurrences": 1,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_021",
+      "type": "EMAIL",
+      "source_hash": "blake2b:135f49cef66f23f6c1626ea8",
+      "surface_form_count": 1,
+      "replacement": "meera.sinclair@example.com",
+      "occurrences": 1,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_022",
+      "type": "EMAIL",
+      "source_hash": "blake2b:28114307f9373622b1ee4bf4",
+      "surface_form_count": 1,
+      "replacement": "chen.morgan@example.com",
+      "occurrences": 1,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_023",
+      "type": "EMAIL",
+      "source_hash": "blake2b:c12c76b7818a287ece4e4ee9",
+      "surface_form_count": 1,
+      "replacement": "deepa.moreau@example.com",
+      "occurrences": 1,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_024",
+      "type": "EMAIL",
+      "source_hash": "blake2b:3a18eda401a4ad08940bbaf8",
+      "surface_form_count": 1,
+      "replacement": "nina.morgan@example.com",
+      "occurrences": 1,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_025",
+      "type": "EMAIL",
+      "source_hash": "blake2b:db785e41118182c532457864",
+      "surface_form_count": 1,
+      "replacement": "ade.fernandes@example.com",
+      "occurrences": 1,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "EMAIL_026",
+      "type": "EMAIL",
+      "source_hash": "blake2b:2820f2d53d8fa4e2bcaad284",
+      "surface_form_count": 1,
+      "replacement": "rahul.novak@example.com",
+      "occurrences": 1,
+      "confidence": 0.99
+    },
+    {
+      "entity_id": "NATIONAL_ID_001",
+      "type": "NATIONAL_ID",
+      "source_hash": "blake2b:219c4d07c1903999fe640447",
+      "surface_form_count": 1,
+      "replacement": "20383208",
+      "occurrences": 1,
+      "confidence": 0.88
+    },
+    {
+      "entity_id": "NATIONAL_ID_002",
+      "type": "NATIONAL_ID",
+      "source_hash": "blake2b:9089692d765f633b3a3003b0",
+      "surface_form_count": 1,
+      "replacement": "43632502",
+      "occurrences": 1,
+      "confidence": 0.88
+    },
+    {
+      "entity_id": "NATIONAL_ID_003",
+      "type": "NATIONAL_ID",
+      "source_hash": "blake2b:17e04c79f33b5e5a71b9e5c3",
+      "surface_form_count": 1,
+      "replacement": "36583595",
+      "occurrences": 1,
+      "confidence": 0.88
+    },
+    {
+      "entity_id": "NATIONAL_ID_004",
+      "type": "NATIONAL_ID",
+      "source_hash": "blake2b:096f4abb1ef7556958659133",
+      "surface_form_count": 1,
+      "replacement": "30835435",
+      "occurrences": 1,
+      "confidence": 0.88
+    },
+    {
+      "entity_id": "NATIONAL_ID_005",
+      "type": "NATIONAL_ID",
+      "source_hash": "blake2b:6fb7b8ae5cb22f1d44c8c5da",
+      "surface_form_count": 1,
+      "replacement": "54859806",
+      "occurrences": 1,
+      "confidence": 0.88
+    },
+    {
+      "entity_id": "NATIONAL_ID_006",
+      "type": "NATIONAL_ID",
+      "source_hash": "blake2b:e859ed2dcd1e5c10e54fa626",
+      "surface_form_count": 1,
+      "replacement": "93471300",
+      "occurrences": 1,
+      "confidence": 0.88
+    },
+    {
+      "entity_id": "NATIONAL_ID_007",
+      "type": "NATIONAL_ID",
+      "source_hash": "blake2b:57b00298900a3b7c22ec23b4",
+      "surface_form_count": 1,
+      "replacement": "26333934",
+      "occurrences": 1,
+      "confidence": 0.88
+    },
+    {
+      "entity_id": "NATIONAL_ID_008",
+      "type": "NATIONAL_ID",
+      "source_hash": "blake2b:c559ee3d2172489901b56280",
+      "surface_form_count": 1,
+      "replacement": "36366614",
+      "occurrences": 1,
+      "confidence": 0.88
+    }
+  ],
+  "type_counts": {
+    "COMPANY": 803,
+    "ADDRESS": 54,
+    "PERSON": 210,
+    "PHONE": 36,
+    "EMAIL": 52,
+    "NATIONAL_ID": 8
+  },
+  "iterations": [
+    {
+      "iteration": 1,
+      "candidates_proposed": 1080,
+      "candidates_accepted": 794,
+      "entities": 333,
+      "replacements_applied": 794,
+      "checks": [
+        {
+          "name": "residual_leak",
+          "passed": false,
+          "severity": "error",
+          "detail": "380 occurrence(s) of 56 surface form(s) survived",
+          "metrics": {
+            "leaked_occurrences": 380.0,
+            "leaked_characters": 6314.0,
+            "character_leak_rate": 0.29589
+          },
+          "repair_hints": [
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_001",
+              "type": "COMPANY",
+              "surface_form": "Refund Bank",
+              "occurrences": 2
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_003",
+              "type": "COMPANY",
+              "surface_form": "Anchor Investors",
+              "occurrences": 10
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_008",
+              "type": "COMPANY",
+              "surface_form": "Non-GAAP Measures",
+              "occurrences": 5
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_010",
+              "type": "COMPANY",
+              "surface_form": "CareEdge Research",
+              "occurrences": 3
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_018",
+              "type": "COMPANY",
+              "surface_form": "Equity Share",
+              "occurrences": 35
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_022",
+              "type": "COMPANY",
+              "surface_form": "Split of Equity Shares",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_024",
+              "type": "COMPANY",
+              "surface_form": "Statutory Auditors",
+              "occurrences": 8
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_025",
+              "type": "COMPANY",
+              "surface_form": "Equity Shares",
+              "occurrences": 151
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_026",
+              "type": "COMPANY",
+              "surface_form": "Market Data and Currency of Presentation",
+              "occurrences": 2
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_041",
+              "type": "COMPANY",
+              "surface_form": "Supa Facility",
+              "occurrences": 12
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_044",
+              "type": "COMPANY",
+              "surface_form": "Practicing Company",
+              "occurrences": 3
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_046",
+              "type": "COMPANY",
+              "surface_form": "Market Data and Currency of",
+              "occurrences": 2
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_048",
+              "type": "COMPANY",
+              "surface_form": "Goods and Services Tax",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_051",
+              "type": "COMPANY",
+              "surface_form": "Individual Promoters",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_052",
+              "type": "COMPANY",
+              "surface_form": "Independent Directors",
+              "occurrences": 3
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_074",
+              "type": "COMPANY",
+              "surface_form": "Board of Directors",
+              "occurrences": 13
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_075",
+              "type": "COMPANY",
+              "surface_form": "Cloud Services",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_076",
+              "type": "COMPANY",
+              "surface_form": "IPO Committee",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_078",
+              "type": "COMPANY",
+              "surface_form": "Non-Institutional Investors",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_079",
+              "type": "COMPANY",
+              "surface_form": "Non-Institutional Portion",
+              "occurrences": 8
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_080",
+              "type": "COMPANY",
+              "surface_form": "Life Insurance Companies and Pension Funds",
+              "occurrences": 8
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_082",
+              "type": "COMPANY",
+              "surface_form": "First Bidder",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_083",
+              "type": "COMPANY",
+              "surface_form": "Bid cum Application Form",
+              "occurrences": 11
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_084",
+              "type": "COMPANY",
+              "surface_form": "ASBA Bidders",
+              "occurrences": 5
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_093",
+              "type": "COMPANY",
+              "surface_form": "Bid cum Application Forms",
+              "occurrences": 2
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_094",
+              "type": "COMPANY",
+              "surface_form": "ASBA Forms",
+              "occurrences": 9
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_104",
+              "type": "COMPANY",
+              "surface_form": "Retail Individual Investors",
+              "occurrences": 4
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_105",
+              "type": "COMPANY",
+              "surface_form": "Basis of Allotment",
+              "occurrences": 4
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_106",
+              "type": "COMPANY",
+              "surface_form": "Memorandum of Association",
+              "occurrences": 2
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_108",
+              "type": "COMPANY",
+              "surface_form": "Issue of Capital",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_111",
+              "type": "COMPANY",
+              "surface_form": "and National Stock Exchange of India Limited",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_115",
+              "type": "COMPANY",
+              "surface_form": "MINIMUM BID LOT WILL BE DECIDED BY OUR COMPANY",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_116",
+              "type": "COMPANY",
+              "surface_form": "UPI Bidders",
+              "occurrences": 13
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_118",
+              "type": "COMPANY",
+              "surface_form": "Audit Committee",
+              "occurrences": 2
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_119",
+              "type": "COMPANY",
+              "surface_form": "Corporate Social Responsibility Committee",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_123",
+              "type": "COMPANY",
+              "surface_form": "Independent Director(s",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_124",
+              "type": "COMPANY",
+              "surface_form": "Nomination and Remuneration Committee",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_129",
+              "type": "COMPANY",
+              "surface_form": "Risk Management Committee",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_131",
+              "type": "COMPANY",
+              "surface_form": "Board and Shareholders",
+              "occurrences": 2
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_135",
+              "type": "COMPANY",
+              "surface_form": "Anchor Investor Application Form",
+              "occurrences": 5
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_139",
+              "type": "COMPANY",
+              "surface_form": "ASBA Bidder",
+              "occurrences": 2
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_140",
+              "type": "COMPANY",
+              "surface_form": "The Anchor Investor Application Form",
+              "occurrences": 4
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_143",
+              "type": "COMPANY",
+              "surface_form": "UPI Circulars",
+              "occurrences": 7
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_144",
+              "type": "COMPANY",
+              "surface_form": "UPI Bidder",
+              "occurrences": 2
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_146",
+              "type": "COMPANY",
+              "surface_form": "Institutional Investors",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_150",
+              "type": "COMPANY",
+              "surface_form": "Systemically Important Non-Banking Financial Company",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_153",
+              "type": "COMPANY",
+              "surface_form": "Venture Capital Investors",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_165",
+              "type": "COMPANY",
+              "surface_form": "Total Equity",
+              "occurrences": 3
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "COMPANY_172",
+              "type": "COMPANY",
+              "surface_form": "Goods and Services",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "PERSON_003",
+              "type": "PERSON",
+              "surface_form": "KUSHAL SUBBAYYA HEGDE",
+              "occurrences": 2
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "PERSON_003",
+              "type": "PERSON",
+              "surface_form": "Kushal Subbayya Hegde",
+              "occurrences": 2
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "PERSON_007",
+              "type": "PERSON",
+              "surface_form": "Selling Shareholder",
+              "occurrences": 9
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "PERSON_014",
+              "type": "PERSON",
+              "surface_form": "Lokesh Shah",
+              "occurrences": 1
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "PERSON_015",
+              "type": "PERSON",
+              "surface_form": "Soumavo Sarkar",
+              "occurrences": 2
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "PERSON_037",
+              "type": "PERSON",
+              "surface_form": "WIDELY CIRCULATED MARATHI DAILY NEWSPAPER",
+              "occurrences": 3
+            },
+            {
+              "action": "force_surface_form",
+              "entity_id": "PERSON_054",
+              "type": "PERSON",
+              "surface_form": "Tax Deducted",
+              "occurrences": 1
+            }
+          ]
+        },
+        {
+          "name": "coverage",
+          "passed": true,
+          "severity": "error",
+          "detail": "794 edit(s) planned for 794 accepted span(s)",
+          "metrics": {
+            "planned_edits": 794.0,
+            "accepted_spans": 794.0,
+            "unplanned": 0.0
+          },
+          "repair_hints": []
+        },
+        {
+          "name": "structure_integrity",
+          "passed": true,
+          "severity": "error",
+          "detail": "segments 3844 -> 3844, table cells 3074 -> 3074",
+          "metrics": {
+            "source_segments": 3844.0,
+            "output_segments": 3844.0,
+            "segment_delta": 0.0,
+            "table_cell_delta": 0.0
+          },
+          "repair_hints": []
+        },
+        {
+          "name": "pseudonym_consistency",
+          "passed": true,
+          "severity": "error",
+          "detail": "1:1 entity-to-pseudonym mapping verified",
+          "metrics": {
+            "entities": 333.0,
+            "distinct_pseudonyms": 333.0,
+            "problems": 0.0
+          },
+          "repair_hints": []
+        },
+        {
+          "name": "idempotency",
+          "passed": false,
+          "severity": "warning",
+          "detail": "123 span(s) detected in output that are not known pseudonyms",
+          "metrics": {
+            "second_pass_detections": 915.0,
+            "unexpected": 123.0
+          },
+          "repair_hints": []
+        },
+        {
+          "name": "type_coverage",
+          "passed": true,
+          "severity": "info",
+          "detail": "no instances found for: SSN, CREDIT_CARD, DOB, IP_ADDRESS",
+          "metrics": {
+            "PERSON": 192.0,
+            "EMAIL": 52.0,
+            "PHONE": 36.0,
+            "COMPANY": 452.0,
+            "ADDRESS": 54.0,
+            "SSN": 0.0,
+            "CREDIT_CARD": 0.0,
+            "DOB": 0.0,
+            "IP_ADDRESS": 0.0,
+            "NATIONAL_ID": 8.0
+          },
+          "repair_hints": []
+        }
+      ],
+      "repairs_applied": [
+        "force literal replacement of a leaked COMPANY surface form (2 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (10 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (5 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (3 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (35 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (8 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (151 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (2 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (12 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (3 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (2 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (3 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (13 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (8 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (8 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (11 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (5 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (2 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (9 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (4 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (4 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (2 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (13 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (2 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (2 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (5 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (2 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (4 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (7 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (2 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (3 occurrence(s))",
+        "force literal replacement of a leaked COMPANY surface form (1 occurrence(s))",
+        "force literal replacement of a leaked PERSON surface form (2 occurrence(s))",
+        "force literal replacement of a leaked PERSON surface form (2 occurrence(s))",
+        "force literal replacement of a leaked PERSON surface form (9 occurrence(s))",
+        "force literal replacement of a leaked PERSON surface form (1 occurrence(s))",
+        "force literal replacement of a leaked PERSON surface form (2 occurrence(s))",
+        "force literal replacement of a leaked PERSON surface form (3 occurrence(s))",
+        "force literal replacement of a leaked PERSON surface form (1 occurrence(s))"
+      ],
+      "passed": false,
+      "duration_seconds": 70.059
+    },
+    {
+      "iteration": 2,
+      "candidates_proposed": 1709,
+      "candidates_accepted": 1163,
+      "entities": 331,
+      "replacements_applied": 1163,
+      "checks": [
+        {
+          "name": "residual_leak",
+          "passed": true,
+          "severity": "error",
+          "detail": "no original PII surface form found in output",
+          "metrics": {
+            "leaked_occurrences": 0.0,
+            "leaked_characters": 0.0,
+            "character_leak_rate": 0.0
+          },
+          "repair_hints": []
+        },
+        {
+          "name": "coverage",
+          "passed": true,
+          "severity": "error",
+          "detail": "1163 edit(s) planned for 1163 accepted span(s)",
+          "metrics": {
+            "planned_edits": 1163.0,
+            "accepted_spans": 1163.0,
+            "unplanned": 0.0
+          },
+          "repair_hints": []
+        },
+        {
+          "name": "structure_integrity",
+          "passed": true,
+          "severity": "error",
+          "detail": "segments 3844 -> 3844, table cells 3074 -> 3074",
+          "metrics": {
+            "source_segments": 3844.0,
+            "output_segments": 3844.0,
+            "segment_delta": 0.0,
+            "table_cell_delta": 0.0
+          },
+          "repair_hints": []
+        },
+        {
+          "name": "pseudonym_consistency",
+          "passed": true,
+          "severity": "error",
+          "detail": "1:1 entity-to-pseudonym mapping verified",
+          "metrics": {
+            "entities": 331.0,
+            "distinct_pseudonyms": 331.0,
+            "problems": 0.0
+          },
+          "repair_hints": []
+        },
+        {
+          "name": "idempotency",
+          "passed": false,
+          "severity": "warning",
+          "detail": "215 span(s) detected in output that are not known pseudonyms",
+          "metrics": {
+            "second_pass_detections": 1176.0,
+            "unexpected": 215.0
+          },
+          "repair_hints": []
+        },
+        {
+          "name": "type_coverage",
+          "passed": true,
+          "severity": "info",
+          "detail": "no instances found for: SSN, CREDIT_CARD, DOB, IP_ADDRESS",
+          "metrics": {
+            "PERSON": 210.0,
+            "EMAIL": 52.0,
+            "PHONE": 36.0,
+            "COMPANY": 803.0,
+            "ADDRESS": 54.0,
+            "SSN": 0.0,
+            "CREDIT_CARD": 0.0,
+            "DOB": 0.0,
+            "IP_ADDRESS": 0.0,
+            "NATIONAL_ID": 8.0
+          },
+          "repair_hints": []
+        }
+      ],
+      "repairs_applied": [],
+      "passed": true,
+      "duration_seconds": 86.078
+    }
+  ],
+  "accepted": true,
+  "acceptance_reason": "iteration 2: all error-severity checks passed (1163 spans, 331 entities, 0 residual leaks)",
+  "rejected_samples": [
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "org_ner",
+      "reason": "overlapped by repair_forced/COMPANY (conf 1.00 vs 0.80)",
+      "preview": "xxxxxx xxxx"
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "org_ner",
+      "reason": "overlapped by company_suffix/COMPANY (conf 0.94 vs 0.80)",
+      "preview": "xxx xxxxxxxxxxxxx xxxxxxx"
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "org_ner",
+      "reason": "overlapped by repair_forced/COMPANY (conf 1.00 vs 0.62)",
+      "preview": "xxxxxx xxxxxxxxx"
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "org_ner",
+      "reason": "overlapped by company_suffix/COMPANY (conf 0.94 vs 0.80)",
+      "preview": "xxx xxxxxxxxxxxxx xxxxxxx"
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "org_ner",
+      "reason": "overlapped by company_suffix/COMPANY (conf 0.94 vs 0.80)",
+      "preview": "xxxxxxxx xxxxx xxxxxxxxx xxxxxxx..."
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "org_ner",
+      "reason": "overlapped by company_suffix/COMPANY (conf 0.94 vs 0.80)",
+      "preview": "xxx xxxxxxxxxxxxx xxxxxxx xxxxxx..."
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "org_ner",
+      "reason": "overlapped by company_suffix/COMPANY (conf 0.94 vs 0.80)",
+      "preview": "xxx xxxxxxxxxxxxx xxxxxxx"
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "org_ner",
+      "reason": "overlapped by address_structural/ADDRESS (conf 0.90 vs 0.62)",
+      "preview": "xxxxx #"
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "PERSON",
+      "detector": "person_ner",
+      "reason": "overlapped by context_anchored/PERSON (conf 0.93 vs 0.87)",
+      "preview": "xxxxxxx xxxxxxxxx"
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "org_ner",
+      "reason": "overlapped by repair_forced/COMPANY (conf 1.00 vs 0.62)",
+      "preview": "xxxxxx xxxxxxxxx"
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "company_suffix",
+      "reason": "overlapped by address_structural/ADDRESS (conf 0.96 vs 0.94)",
+      "preview": "xxx xxxxxxxxxxxxx xxxxxxx"
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "org_ner",
+      "reason": "overlapped by address_structural/ADDRESS (conf 0.96 vs 0.80)",
+      "preview": "xxx xxxxxxxxxxxxx xxxxxxx"
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "org_ner",
+      "reason": "overlapped by address_structural/ADDRESS (conf 0.90 vs 0.62)",
+      "preview": "xxxxx #"
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "org_ner",
+      "reason": "overlapped by repair_forced/COMPANY (conf 1.00 vs 0.62)",
+      "preview": "xxx-xxxx xxxxxxxx"
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "org_ner",
+      "reason": "overlapped by company_suffix/COMPANY (conf 0.94 vs 0.62)",
+      "preview": "xxxx xxxxxxxxx xxx"
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "org_ner",
+      "reason": "overlapped by repair_forced/COMPANY (conf 1.00 vs 0.62)",
+      "preview": "xxxxxxxx xxxxxxxx"
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "org_ner",
+      "reason": "overlapped by repair_forced/COMPANY (conf 1.00 vs 0.62)",
+      "preview": "xxxxxxxx xxxxxxxx"
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "PERSON",
+      "detector": "person_ner",
+      "reason": "overlapped by repair_forced/PERSON (conf 1.00 vs 0.77)",
+      "preview": "xxxxxx xxxxxxxx xxxxx"
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "org_ner",
+      "reason": "overlapped by company_suffix/COMPANY (conf 0.94 vs 0.80)",
+      "preview": "xxxxxxxxxx xxxxxx xxxxx"
+    },
+    {
+      "decision": "Decision.REJECTED_OVERLAP",
+      "type": "COMPANY",
+      "detector": "org_ner",
+      "reason": "overlapped by company_suffix/COMPANY (conf 0.94 vs 0.80)",
+      "preview": "xxxxxxx xxxxxx xxxxx"
+    },
+    {
+      "decision": "Decision.REJECTED_NEGATIVE_CONTROL",
+      "type": "PERSON",
+      "detector": "person_ner",
+      "reason": "inside negative control 'statutory_reference'",
+      "preview": "Schedule XIII"
+    }
+  ],
+  "warnings": []
+}

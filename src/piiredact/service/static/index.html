@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PII Redactor</title>
+<style>
+  :root {
+    --ink: #16191d; --muted: #5b636e; --line: #dfe3e8;
+    --bg: #f6f7f9; --card: #ffffff; --accent: #1f4ed8; --ok: #0a7d3f; --warn: #a35b00;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 2.5rem 1.25rem; background: var(--bg); color: var(--ink);
+    font: 15px/1.55 ui-sans-serif, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 1.5rem; margin: 0 0 .35rem; letter-spacing: -.01em; }
+  .sub { color: var(--muted); margin: 0 0 1.75rem; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+    padding: 1.5rem; margin-bottom: 1rem;
+  }
+  label { display: block; font-weight: 600; margin-bottom: .4rem; font-size: .875rem; }
+  input[type=file], input[type=text] {
+    width: 100%; padding: .6rem .7rem; border: 1px solid var(--line);
+    border-radius: 7px; background: #fff; font: inherit; font-size: .9rem;
+  }
+  .row { margin-bottom: 1.1rem; }
+  .hint { color: var(--muted); font-size: .8rem; margin-top: .3rem; }
+  .actions { display: flex; gap: .6rem; flex-wrap: wrap; }
+  button {
+    padding: .6rem 1.1rem; border-radius: 7px; border: 1px solid var(--accent);
+    background: var(--accent); color: #fff; font: inherit; font-weight: 600;
+    cursor: pointer;
+  }
+  button.secondary { background: #fff; color: var(--accent); }
+  button:disabled { opacity: .55; cursor: progress; }
+  #out { display: none; }
+  .verdict { font-weight: 700; }
+  .verdict.ok { color: var(--ok); }
+  .verdict.warn { color: var(--warn); }
+  table { width: 100%; border-collapse: collapse; margin-top: .75rem; font-size: .875rem; }
+  th, td { text-align: left; padding: .4rem .5rem; border-bottom: 1px solid var(--line); }
+  td.num, th.num { text-align: right; }
+  .note {
+    font-size: .8rem; color: var(--muted); border-left: 3px solid var(--line);
+    padding-left: .8rem; margin-top: 1.25rem;
+  }
+  code { background: #eef0f3; padding: .1rem .3rem; border-radius: 4px; font-size: .85em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>PII Redactor</h1>
+  <p class="sub">
+    Replaces personal data with consistent, realistic pseudonyms, then re-reads
+    the document it produced to verify nothing survived.
+  </p>
+
+  <form class="card" id="form">
+    <div class="row">
+      <label for="file">Document</label>
+      <input type="file" id="file" name="file" accept=".docx,.md,.markdown,.txt" required>
+      <div class="hint">.docx, .md or .txt &middot; max 25&nbsp;MB &middot; not stored after processing</div>
+    </div>
+    <div class="row">
+      <label for="types">Categories (optional)</label>
+      <input type="text" id="types" name="types" placeholder="leave blank for all">
+      <div class="hint">
+        Comma-separated, e.g. <code>EMAIL,PHONE,PERSON</code>.
+      </div>
+    </div>
+    <div class="actions">
+      <button type="submit" id="go">Redact and download</button>
+      <button type="button" class="secondary" id="dry">Inspect only</button>
+    </div>
+  </form>
+
+  <div class="card" id="out"></div>
+
+  <p class="note">
+    Uploads are written to a temporary path, processed, and deleted before the
+    response returns. Nothing is retained. Regulatory identifiers (CIN, SEBI
+    registration numbers, monetary amounts, statutory references) are
+    deliberately preserved &mdash; they identify companies and filings, not people.
+  </p>
+</main>
+
+<script>
+const form = document.getElementById('form');
+const out = document.getElementById('out');
+const go = document.getElementById('go');
+const dry = document.getElementById('dry');
+
+function busy(state, label) {
+  go.disabled = dry.disabled = state;
+  go.textContent = state ? (label || 'Working…') : 'Redact and download';
+}
+
+function show(html) { out.style.display = 'block'; out.innerHTML = html; }
+
+function payload() {
+  const file = document.getElementById('file').files[0];
+  if (!file) { show('<p>Choose a file first.</p>'); return null; }
+  const data = new FormData();
+  data.append('file', file);
+  data.append('types', document.getElementById('types').value);
+  return data;
+}
+
+form.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  const data = payload();
+  if (!data) return;
+  busy(true, 'Redacting and verifying…');
+  try {
+    const response = await fetch('/redact', { method: 'POST', body: data });
+    if (!response.ok) throw new Error((await response.json()).detail || response.statusText);
+
+    const accepted = response.headers.get('X-Redaction-Accepted') === 'true';
+    const blob = await response.blob();
+    const name = (response.headers.get('content-disposition') || '')
+      .split('filename=')[1]?.replace(/"/g, '') || 'redacted';
+
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url; link.download = name; link.click();
+    URL.revokeObjectURL(url);
+
+    show(`
+      <p class="verdict ${accepted ? 'ok' : 'warn'}">
+        ${accepted ? 'Verified — 0 residual leaks' : 'Completed with warnings'}
+      </p>
+      <table>
+        <tr><th>Distinct entities</th><td class="num">${response.headers.get('X-Redaction-Entities')}</td></tr>
+        <tr><th>Occurrences replaced</th><td class="num">${response.headers.get('X-Redaction-Occurrences')}</td></tr>
+        <tr><th>Verification iterations</th><td class="num">${response.headers.get('X-Redaction-Iterations')}</td></tr>
+      </table>
+      <p class="hint">${response.headers.get('X-Redaction-Reason') || ''}</p>
+      <p class="hint">Download started: <code>${name}</code></p>`);
+  } catch (error) {
+    show(`<p class="verdict warn">Failed</p><p class="hint">${error.message}</p>`);
+  } finally { busy(false); }
+});
+
+dry.addEventListener('click', async () => {
+  const data = payload();
+  if (!data) return;
+  busy(true, 'Inspecting…');
+  try {
+    const response = await fetch('/inspect', { method: 'POST', body: data });
+    if (!response.ok) throw new Error((await response.json()).detail || response.statusText);
+    const result = await response.json();
+    const rows = Object.entries(result.detections).map(([type, value]) =>
+      `<tr><td>${type}</td><td class="num">${value.occurrences}</td><td class="num">${value.distinct}</td></tr>`
+    ).join('');
+    const absent = result.categories_with_no_instances;
+    show(`
+      <p class="verdict ok">Inspection complete — nothing was changed</p>
+      <table>
+        <tr><th>Category</th><th class="num">Occurrences</th><th class="num">Distinct</th></tr>
+        ${rows}
+      </table>
+      ${absent.length ? `<p class="hint">No instances found: ${absent.join(', ')}.
+        This is a finding, not a gap — these categories are covered by
+        negative-control tests in the evaluation suite.</p>` : ''}`);
+  } catch (error) {
+    show(`<p class="verdict warn">Failed</p><p class="hint">${error.message}</p>`);
+  } finally { busy(false); }
+});
+</script>
+</body>
+</html>

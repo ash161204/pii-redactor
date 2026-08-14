@@ -1,0 +1,52 @@
+# Regression gates. `make eval` exits non-zero when any of these is breached.
+#
+# These are the contract that stops a "small improvement" from silently
+# destroying a category. Thresholds are set slightly below the current measured
+# numbers so genuine improvement is possible without churn, but a real
+# regression fails the build.
+
+overall:
+  micro_precision_min: 0.85
+  micro_recall_min: 0.85
+  micro_f1_min: 0.85
+  # NOTE: there are two distinct leak metrics and conflating them is a mistake
+  # this config originally made.
+  #
+  #   1. DETECTION-level character leak (this gate). Ground-truth PII
+  #      characters not covered by any prediction. It is recall expressed in
+  #      characters, and it can only reach 0.0 with perfect recall - which no
+  #      detector achieves. Gating it at 0.0 is not a quality bar, it is a
+  #      permanently red build.
+  #
+  #   2. ARTIFACT-level residual leak (verification/checks.py::residual_leak).
+  #      Original PII still present in the written document *after* redaction.
+  #      This one genuinely must be zero, and it is enforced as an
+  #      error-severity check that blocks acceptance of the output, not here.
+  #
+  # The honest claim is therefore: we do not guarantee that 100% of PII is
+  # detected; we do guarantee that 100% of what is detected is removed from
+  # the artifact, and we measure both numbers separately.
+  character_leak_rate_max: 0.08
+  # False positives on the negative-control set (CIN, SEBI reg, money, URLs).
+  negative_control_fpr_max: 0.02
+
+  # Per-type precision/recall gates are skipped below this support. Gating a
+  # ratio computed from five examples measures sampling noise, not quality -
+  # one span either way moves it by 0.2. The absolute max_false_positives gate
+  # still applies at any support, because "zero" is meaningful even on a small
+  # sample.
+  per_type_min_support: 20
+
+per_type:
+  EMAIL:       {precision_min: 0.95, recall_min: 0.95}
+  PHONE:       {precision_min: 0.85, recall_min: 0.85}
+  PERSON:      {precision_min: 0.75, recall_min: 0.80}
+  COMPANY:     {precision_min: 0.70, recall_min: 0.70}
+  ADDRESS:     {precision_min: 0.70, recall_min: 0.75}
+  NATIONAL_ID: {precision_min: 0.90, recall_min: 0.90}
+  # Categories with zero instances in the corpus: precision-only gates.
+  # A single detection is a false positive by definition.
+  SSN:         {max_false_positives: 0}
+  CREDIT_CARD: {max_false_positives: 0}
+  IP_ADDRESS:  {max_false_positives: 0}
+  DOB:         {max_false_positives: 0}

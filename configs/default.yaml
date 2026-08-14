@@ -1,0 +1,76 @@
+# Default redaction policy.
+# Mechanism lives in src/; policy lives here. Changing what gets redacted
+# should never require touching Python.
+
+enabled_types:
+  - PERSON
+  - EMAIL
+  - PHONE
+  - COMPANY
+  - ADDRESS
+  - SSN
+  - CREDIT_CARD
+  - DOB
+  - IP_ADDRESS
+  - NATIONAL_ID     # DIN / PAN / Aadhaar - see models.PIIType for rationale
+
+detectors:
+  email: true
+  phone: true
+  ssn: true
+  credit_card: true
+  ip_address: true
+  dob: true
+  national_id: true
+  person_ner: true
+  org_ner: true
+  company_suffix: true
+  address: true
+  context_anchored: true
+  alias_expansion: true
+
+thresholds:
+  # Global floor. Raising this trades recall for precision.
+  confidence_min: 0.55
+  # Spans below this go to the adjudicator when one is enabled.
+  adjudicate_below: 0.70
+  person_min_tokens: 2
+
+loop:
+  max_iterations: 3
+  stop_on_no_progress: true
+  accept_with_warnings: true
+
+pseudonyms:
+  seed: "pii-redactor-default-seed"   # override with PII_PSEUDONYM_SEED
+  format_preserving: true
+  email_domain: "example.com"         # RFC 2606 reserved
+  link_derived_identifiers: true
+
+adjudicator:
+  provider: "null"          # "null" (default, offline) | "llm" | "openai"
+  model: "claude-sonnet-4-6"
+  max_candidates: 40
+  timeout_seconds: 30
+  prompt_file: "prompts/adjudicator.md"
+
+address_policy:
+  # Director residential addresses are personal data in the strict sense.
+  redact_personal: true
+  # A registered office is a matter of public record. Redacted by default
+  # because the assignment lists "physical/mailing addresses" without
+  # qualification, but separable for users who want a readable document.
+  redact_corporate: true
+
+output:
+  manifest: true
+  audit_trail: true
+  spans_export: true
+  allow_raw_pii_in_artifacts: false
+
+spacy_model: "en_core_web_sm"
+fast_path_filter: true
+negative_controls_file: "configs/policies/negative_controls.yaml"
+allowlist_file: "configs/policies/allowlist.txt"
+log_level: "INFO"
+log_format: "json"
