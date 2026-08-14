@@ -21,7 +21,5 @@ evals/reports/*.json
 
 # Exclude assignment docs and evaluation artifacts from github repo
 DEPLOYMENT.md
-PROJECT_IDEA.md
-EVALUATION_REPORT.md
 SUBMISSION.md
 ANNOTATION_GUIDELINES.md

@@ -92,7 +92,7 @@ VERIFY: re-ingest the written file ─▶ pass? ACCEPT
 
 Details and design rationale: **[PROJECT_IDEA.md](PROJECT_IDEA.md)**.
 Evaluation methodology: **[EVALUATION_REPORT.md](EVALUATION_REPORT.md)**.
-Running and deploying: **[DEPLOYMENT.md](DEPLOYMENT.md)**.
+
 
 ### Detection: hybrid, because no single technique works
 
