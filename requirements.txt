@@ -5,7 +5,7 @@ pydantic>=2.6
 PyYAML>=6.0
 phonenumbers>=8.13
 spacy>=3.7,<4.0
-
+numpy<2.0.0
 # The spaCy English model is not on PyPI under a plain name. Install it with:
 #   python -m spacy download en_core_web_sm
 # The system degrades gracefully without it (NER detectors disable themselves
