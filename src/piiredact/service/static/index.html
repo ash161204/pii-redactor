@@ -58,6 +58,11 @@
     the document it produced to verify nothing survived.
   </p>
 
+  <div class="card" style="background-color: #fff8e6; border-left: 4px solid var(--warn); color: var(--warn); margin-bottom: 1.5rem;">
+    <strong>⚠️ Notice for Web Deployment:</strong> To run on Render's 512MB free tier, the heavy AI NLP model (<code>spaCy</code>) is disabled, meaning accuracy relies on lightweight fallbacks. Furthermore, Render's <strong>100-second timeout</strong> prevents "Redact" from fully processing large documents like the 20-page assignment file over the web.<br><br>
+    <strong>For full AI accuracy and no timeouts, please run this application on your local machine!</strong>
+  </div>
+
   <form class="card" id="form">
     <div class="row">
       <label for="file">Document</label>

@@ -14,6 +14,13 @@ make eval                         # precision / recall / F1 / accuracy, with gat
 make test                         # 111 unit tests
 ```
 
+> [!WARNING]
+> **Web Deployment Notice (Render Free Tier):** If you are viewing the live web version of this tool on Render's Free Tier, please note two limitations:
+> 1. The heavy `spaCy` NLP model has been disabled to fit within the 512MB RAM limit, which slightly reduces Name and Company detection accuracy.
+> 2. Render enforces a strict **100-second timeout** on HTTP requests. Because `redact` performs a deep, multi-pass AI loop that takes ~115-130 seconds on a 20-page document, the web request will time out and fail. The `inspect` endpoint will work as it completes in ~35s. 
+> 
+> **For the full experience with maximum accuracy and no timeouts, please run the application locally!**
+
 ---
 
 ## Results on the supplied document
