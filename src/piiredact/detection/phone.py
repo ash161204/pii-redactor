@@ -26,7 +26,7 @@ pinned by unit tests: ``+ 91 20 4505 3237``, ``+91 22 40094400``,
 from __future__ import annotations
 
 import re
-from typing import Iterable
+from collections.abc import Iterable
 
 from ..logging_setup import get_logger
 from ..models import Candidate, PIIType, Segment

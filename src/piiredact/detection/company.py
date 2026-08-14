@@ -33,7 +33,7 @@ Where they overlap, the longer, higher-priority deterministic span wins - so
 from __future__ import annotations
 
 import re
-from typing import Iterable
+from collections.abc import Iterable
 
 from ..models import Candidate, PIIType, Segment
 from . import patterns as P
@@ -172,7 +172,7 @@ class OrgNerDetector(Detector):
         if not self.engine.available:
             return
         text = segment.text
-        for raw, start, end, label in self.engine.entities(text):
+        for raw, start, _end, label in self.engine.entities(text):
             if label != "ORG":
                 continue
             name = raw.strip(_TRIM)

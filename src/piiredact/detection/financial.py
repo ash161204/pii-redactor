@@ -24,7 +24,7 @@ standard test PANs).
 from __future__ import annotations
 
 import re
-from typing import Iterable
+from collections.abc import Iterable
 
 from ..models import Candidate, PIIType, Segment
 from . import patterns as P

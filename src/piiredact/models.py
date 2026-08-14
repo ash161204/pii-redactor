@@ -156,7 +156,7 @@ class Candidate(BaseModel):
     decision_reason: str = ""
 
     @model_validator(mode="after")
-    def _check_offsets(self) -> "Candidate":
+    def _check_offsets(self) -> Candidate:
         if self.end <= self.start:
             raise ValueError(f"empty or inverted span [{self.start}:{self.end}]")
         if len(self.text) != self.end - self.start:
@@ -170,7 +170,7 @@ class Candidate(BaseModel):
     def length(self) -> int:
         return self.end - self.start
 
-    def overlaps(self, other: "Candidate") -> bool:
+    def overlaps(self, other: Candidate) -> bool:
         return (
             self.segment_id == other.segment_id
             and self.start < other.end

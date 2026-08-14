@@ -42,10 +42,10 @@ from __future__ import annotations
 import re
 from collections import defaultdict
 
+from ..detection.patterns import COMPANY_SUFFIXES
 from ..ingestion.base import canonical_key
 from ..logging_setup import get_logger
 from ..models import Candidate, Entity, PIIType
-from ..detection.patterns import COMPANY_SUFFIXES
 
 log = get_logger("resolution.linker")
 

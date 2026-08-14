@@ -29,10 +29,9 @@ types: adding support for a new form layout means adding a label pattern to
 from __future__ import annotations
 
 import re
-from typing import Iterable
+from collections.abc import Iterable
 
 from ..models import Candidate, PIIType, Segment
-from . import patterns as P
 from .base import Detector
 from .person import looks_like_person
 
@@ -84,7 +83,7 @@ class ContextAnchoredDetector(Detector):
 
     # ------------------------------------------------------------------
     def _labelled_fields(self, segment: Segment, text: str) -> Iterable[Candidate]:
-        for pattern, pii_type, confidence in FIELD_LABELS:
+        for pattern, _pii_type, confidence in FIELD_LABELS:
             for match in pattern.finditer(text):
                 value_start = match.end()
                 window = text[value_start: value_start + self._VALUE_WINDOW]

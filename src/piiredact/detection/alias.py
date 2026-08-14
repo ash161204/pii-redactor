@@ -40,7 +40,7 @@ turns a common word into a redaction. Four guards:
 from __future__ import annotations
 
 import re
-from typing import Iterable
+from collections.abc import Iterable
 
 from ..logging_setup import get_logger
 from ..models import Candidate, PIIType, Segment
@@ -138,14 +138,14 @@ class AliasExpansionDetector(SecondPassDetector):
             })
             return table
 
-        for token, source in person_tokens.items():
+        for token, _source in person_tokens.items():
             if token.lower() in P.DOMAIN_STOPWORDS:
                 continue
             if not _acceptable(token, lowered, single_token=True):
                 continue
             table.setdefault(
                 token,
-                (PIIType.PERSON, 0.80, f"bare name token of a confirmed person"),
+                (PIIType.PERSON, 0.80, "bare name token of a confirmed person"),
             )
 
         # --- Company short forms ------------------------------------------
@@ -180,6 +180,4 @@ def _acceptable(alias: str, lowered_document: str, single_token: bool = False) -
     if any(ch.isdigit() for ch in alias):
         return False
     occurrences = lowered_document.count(alias.lower())
-    if occurrences == 0 or occurrences > _MAX_DOC_FREQUENCY:
-        return False
-    return True
+    return not (occurrences == 0 or occurrences > _MAX_DOC_FREQUENCY)

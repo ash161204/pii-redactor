@@ -44,7 +44,7 @@ class Span:
     def length(self) -> int:
         return self.end - self.start
 
-    def iou(self, other: "Span") -> float:
+    def iou(self, other: Span) -> float:
         if self.segment_id != other.segment_id:
             return 0.0
         overlap = min(self.end, other.end) - max(self.start, other.start)
@@ -53,7 +53,7 @@ class Span:
         union = max(self.end, other.end) - min(self.start, other.start)
         return overlap / union if union else 0.0
 
-    def overlap_chars(self, other: "Span") -> int:
+    def overlap_chars(self, other: Span) -> int:
         if self.segment_id != other.segment_id:
             return 0
         return max(0, min(self.end, other.end) - max(self.start, other.start))

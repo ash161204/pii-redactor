@@ -55,7 +55,7 @@ from typing import Any
 from ..config import Settings
 from ..ingestion.base import canonical_key, get_adapter
 from ..logging_setup import get_logger
-from ..models import Candidate, CheckResult, Document, Entity, PIIType
+from ..models import Candidate, CheckResult, Document, Entity
 from ..pseudonymize import is_pseudonym
 
 log = get_logger("verification")
@@ -120,7 +120,7 @@ def check_residual_leak(ctx: VerificationContext) -> CheckResult:
     leaked_chars = 0
     leaked_occurrences = 0
     hints: list[dict[str, Any]] = []
-    lowered = output.lower()
+    output.lower()
 
     for entity in ctx.entities:
         for form in entity.surface_forms:
@@ -266,7 +266,7 @@ def check_pseudonym_consistency(ctx: VerificationContext) -> CheckResult:
                 f"{entity.entity_id} pseudonym collides with a real entity value"
             )
 
-    for replacement, ids in by_replacement.items():
+    for _replacement, ids in by_replacement.items():
         if len(ids) > 1:
             problems.append(f"{len(ids)} entities share the pseudonym for {ids[0]}")
 

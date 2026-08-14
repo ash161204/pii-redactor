@@ -114,7 +114,7 @@ def project(document, lexicon: dict) -> list[dict]:
     spans: list[dict] = []
     for segment in document.segments:
         taken: list[tuple[int, int]] = []
-        for pattern, value, pii_type in compiled:
+        for pattern, _value, pii_type in compiled:
             for match in pattern.finditer(segment.text):
                 start, end = match.span()
                 if any(s < end and start < e for s, e in taken):

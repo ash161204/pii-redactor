@@ -45,10 +45,10 @@ from pathlib import Path
 import yaml
 
 from ..config import Settings
+from ..detection import patterns as P
 from ..logging_setup import get_logger
 from ..models import Candidate, Decision, PIIType
 from ..pseudonymize import is_pseudonym
-from ..detection import patterns as P
 
 log = get_logger("resolution.negative")
 

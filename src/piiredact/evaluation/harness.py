@@ -209,9 +209,7 @@ def check_gates(report: EvaluationReport, repo_root: Path) -> list[GateViolation
         if name not in overall:
             continue
         expected = float(overall[name])
-        if direction == "min" and actual < expected:
-            violations.append(GateViolation(name, expected, actual))
-        elif direction == "max" and actual > expected:
+        if direction == "min" and actual < expected or direction == "max" and actual > expected:
             violations.append(GateViolation(name, expected, actual))
 
     # A precision/recall gate on a handful of examples measures sampling noise,

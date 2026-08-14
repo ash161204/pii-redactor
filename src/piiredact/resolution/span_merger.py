@@ -47,7 +47,7 @@ from collections import defaultdict
 
 from ..config import Settings
 from ..logging_setup import get_logger
-from ..models import Candidate, Decision, DETERMINISTIC_TYPES
+from ..models import DETERMINISTIC_TYPES, Candidate, Decision
 
 log = get_logger("resolution.merger")
 
@@ -85,7 +85,7 @@ class SpanMerger:
         for candidate in survivors:
             by_segment[candidate.segment_id].append(candidate)
 
-        for segment_id, group in by_segment.items():
+        for _segment_id, group in by_segment.items():
             group.sort(key=lambda c: (c.start, -c.end))
             accepted.extend(self._resolve_segment(group))
 

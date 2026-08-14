@@ -62,17 +62,23 @@ import re
 import time
 import uuid
 from pathlib import Path
-from typing import Any, Callable
+from typing import Any
 
 from ..adjudication.base import Adjudicator, build_adjudicator
 from ..config import Settings
 from ..detection.alias import AliasExpansionDetector
 from ..detection.base import DetectorRegistry
-from ..ingestion.base import DocumentAdapter, get_adapter
+from ..ingestion.base import get_adapter
 from ..logging_setup import get_logger
 from ..models import (
-    Candidate, CheckResult, Decision, Document, Entity, IterationRecord,
-    PIIType, RunManifest, Segment,
+    Candidate,
+    CheckResult,
+    Decision,
+    Document,
+    Entity,
+    IterationRecord,
+    PIIType,
+    RunManifest,
 )
 from ..pseudonymize import Pseudonymizer
 from ..resolution import EntityLinker, NegativeControlGate, SpanMerger

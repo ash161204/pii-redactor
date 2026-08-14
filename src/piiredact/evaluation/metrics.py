@@ -56,7 +56,7 @@ class PRF:
     support: int = 0
 
     @classmethod
-    def from_counts(cls, tp: int, fp: int, fn: int) -> "PRF":
+    def from_counts(cls, tp: int, fp: int, fn: int) -> PRF:
         precision = tp / (tp + fp) if (tp + fp) else 0.0
         recall = tp / (tp + fn) if (tp + fn) else 0.0
         f1 = (
@@ -153,7 +153,7 @@ def evaluate(
     # --- accuracy (token level) -------------------------------------------
     gold_labels, pred_labels = token_labels(gold, predicted, segment_text)
     if gold_labels:
-        correct = sum(1 for g, p in zip(gold_labels, pred_labels) if g == p)
+        correct = sum(1 for g, p in zip(gold_labels, pred_labels, strict=False) if g == p)
         report.accuracy = round(correct / len(gold_labels), 4)
 
     # --- character leak ----------------------------------------------------

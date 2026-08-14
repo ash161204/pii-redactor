@@ -41,7 +41,7 @@ Gates applied here, in order:
 from __future__ import annotations
 
 import re
-from typing import Iterable
+from collections.abc import Iterable
 
 from ..logging_setup import get_logger
 from ..models import Candidate, PIIType, Segment
@@ -72,7 +72,7 @@ class _SpacyEngine:
     and says so.
     """
 
-    _instance: "_SpacyEngine | None" = None
+    _instance: _SpacyEngine | None = None
 
     def __init__(self, model_name: str) -> None:
         self.model_name = model_name
@@ -91,7 +91,7 @@ class _SpacyEngine:
             })
 
     @classmethod
-    def get(cls, model_name: str) -> "_SpacyEngine":
+    def get(cls, model_name: str) -> _SpacyEngine:
         if cls._instance is None or cls._instance.model_name != model_name:
             cls._instance = cls(model_name)
         return cls._instance
@@ -145,7 +145,7 @@ class PersonNerDetector(Detector):
         if not self.engine.available:
             return
         text = segment.text
-        for raw, start, end, label in self.engine.entities(text):
+        for _raw, start, end, label in self.engine.entities(text):
             if label != "PERSON":
                 continue
             for sub_start, sub_end, sub_text in self._split_and_trim(text, start, end):

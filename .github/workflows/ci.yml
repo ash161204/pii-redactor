@@ -78,9 +78,9 @@ jobs:
         run: docker build -t pii-redactor .
       - name: Smoke test the service
         run: |
-          docker run -d --name r -p 8000:8000 pii-redactor
+          docker run -d --name redactor_test -p 8000:8000 pii-redactor
           for i in $(seq 1 30); do
             curl -sf http://localhost:8000/health && break || sleep 2
           done
           curl -sf http://localhost:8000/health | grep -q '"status":"ok"'
-          docker rm -f r
+          docker rm -f redactor_test

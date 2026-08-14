@@ -43,8 +43,14 @@ from ..config import Settings
 from ..logging_setup import get_logger
 from ..models import Entity, PIIType
 from .name_bank import (
-    CITIES, COMPANY_HEADS, COMPANY_TAILS, FAMILY_NAMES, GIVEN_NAMES,
-    STATES, STREET_NAMES, STREET_TYPES,
+    CITIES,
+    COMPANY_HEADS,
+    COMPANY_TAILS,
+    FAMILY_NAMES,
+    GIVEN_NAMES,
+    STATES,
+    STREET_NAMES,
+    STREET_TYPES,
 )
 
 log = get_logger("pseudonymize")
@@ -92,7 +98,7 @@ class Pseudonymizer:
         return hashlib.blake2b(self._seed, digest_size=8).hexdigest()
 
     def _digest(self, key: str, domain: str = "") -> int:
-        raw = hmac.new(self._seed, f"{domain}|{key}".encode("utf-8"), hashlib.sha256)
+        raw = hmac.new(self._seed, f"{domain}|{key}".encode(), hashlib.sha256)
         return int.from_bytes(raw.digest()[:8], "big")
 
     def _pick(self, pool: tuple[str, ...], key: str, domain: str) -> str:

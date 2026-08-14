@@ -23,7 +23,7 @@ Two kinds of detector exist:
 from __future__ import annotations
 
 from abc import ABC, abstractmethod
-from typing import Iterable
+from collections.abc import Iterable
 
 from ..config import Settings
 from ..models import Candidate, PIIType, Segment
@@ -98,6 +98,7 @@ class DetectorRegistry:
 
     def _build(self) -> None:
         from .address import AddressDetector
+        from .alias import AliasExpansionDetector
         from .company import CompanySuffixDetector, OrgNerDetector
         from .context_anchored import ContextAnchoredDetector
         from .financial import CreditCardDetector
@@ -105,7 +106,6 @@ class DetectorRegistry:
         from .network import EmailDetector, IPAddressDetector
         from .person import PersonNerDetector
         from .phone import PhoneDetector
-        from .alias import AliasExpansionDetector
 
         toggles = self.settings.detectors
         table: list[tuple[bool, type[Detector]]] = [

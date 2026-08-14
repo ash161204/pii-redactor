@@ -158,9 +158,7 @@ class GlossaryHarvester:
         if _SUFFIX_RE.search(term):
             return False
         # A term must be capitalised to have been confusable with an entity.
-        if not any(ch.isupper() for ch in term):
-            return False
-        return True
+        return any(ch.isupper() for ch in term)
 
 
 #: Leading determiners that a detector may absorb into a span ("the Company",
